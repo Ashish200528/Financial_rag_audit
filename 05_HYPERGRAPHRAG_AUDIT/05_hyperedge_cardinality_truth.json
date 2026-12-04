@@ -1,0 +1,33 @@
+{
+  "total_hyperedges": 1029,
+  "hyperedge_types": {
+    "matched_multimodal": 33,
+    "transcript_only": 539,
+    "ppt_only": 457
+  },
+  "member_event_distribution": {
+    "1_event_singleton": 996,
+    "2_events": 15,
+    "3_events": 7,
+    "4_events": 3,
+    "5_plus_events": 8,
+    "mean_events_per_hyperedge": 1.086491739552964,
+    "median_events": 1.0,
+    "max_events": 11,
+    "min_events": 1
+  },
+  "total_node_cardinality": {
+    "mean": 4.329446064139941,
+    "median": 4.0,
+    "min": 1,
+    "max": 37,
+    "p25": 3.0,
+    "p75": 5.0,
+    "p90": 7.0,
+    "p95": 8.0,
+    "pct_ge_2_nodes": 97.27891156462584,
+    "pct_ge_3_nodes": 79.68901846452867,
+    "pct_ge_4_nodes": 57.14285714285714,
+    "pct_ge_5_nodes": 37.31778425655977
+  }
+}

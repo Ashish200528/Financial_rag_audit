@@ -1,0 +1,122 @@
+[
+  {
+    "transcript_event_id": "RAW_EVENT_000590",
+    "transcript_event_title": "Adani Logistics Limited added 34 racks to its fleet",
+    "transcript_desc": "Adani Logistics Limited added 34 racks to its existing fleet, increasing the total count of trains to 127 as of March 24 end.",
+    "ppt_event_id": "RAW_EVENT_PPT_000339",
+    "ppt_event_title": "Marine Services Business Segment Contract Wins and Tug Count Increase",
+    "ppt_desc": "The Marine services business segment won contracts in Sri Lanka, Mexico, and Oman, increasing the total count of tugs to 111.",
+    "cosine_similarity": 0.5998,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q4_EC_P003_C0010",
+    "slide_id": "ADANIPORTS-ppt_Q4-Page_4",
+    "audit_classification": "Rejected candidate link (sim < 0.70); correctly pruned by threshold gate."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000005",
+    "transcript_event_title": "Record Cargo Throughput for Ports Business",
+    "transcript_desc": "The ports business achieved a record cargo throughput of 101.4 million metric tonnes, reflecting a 12% year on year growth.",
+    "ppt_event_id": "RAW_EVENT_PPT_000056",
+    "ppt_event_title": "Coal Volume Moderation at Goa Terminal",
+    "ppt_desc": "Coal volumes at Goa terminal moderated year-over-year during the quarter.",
+    "cosine_similarity": 0.5991,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q1_EC_P004_C0012",
+    "slide_id": "ADANIPORTS-ppt_Q1-Page_50",
+    "audit_classification": "Rejected candidate link (sim < 0.70); correctly pruned by threshold gate."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000005",
+    "transcript_event_title": "Record Cargo Throughput for Ports Business",
+    "transcript_desc": "The ports business achieved a record cargo throughput of 101.4 million metric tonnes, reflecting a 12% year on year growth.",
+    "ppt_event_id": "RAW_EVENT_PPT_000046",
+    "ppt_event_title": "EBITDA Margin",
+    "ppt_desc": "APSEZ terminals at major ports & Dighi reported an EBITDA Margin of 26% in Q1 FY24.",
+    "cosine_similarity": 0.599,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q1_EC_P004_C0012",
+    "slide_id": "ADANIPORTS-ppt_Q1-Page_50",
+    "audit_classification": "Rejected candidate link (sim < 0.70); correctly pruned by threshold gate."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000008",
+    "transcript_event_title": "Mundra Port Container Handling Performance",
+    "transcript_desc": "Mundra continues to be the largest container handling port of India with 1.72 million TUs managed during the quarter, which is 12% higher than its closest competitor.",
+    "ppt_event_id": "RAW_EVENT_PPT_000056",
+    "ppt_event_title": "Coal Volume Moderation at Goa Terminal",
+    "ppt_desc": "Coal volumes at Goa terminal moderated year-over-year during the quarter.",
+    "cosine_similarity": 0.5989,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q1_EC_P004_C0012",
+    "slide_id": "ADANIPORTS-ppt_Q1-Page_50",
+    "audit_classification": "Rejected candidate link (sim < 0.70); correctly pruned by threshold gate."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000412",
+    "transcript_event_title": "Write-off due to New Tax Regime Switch",
+    "transcript_desc": "A write-off of INR455 crores occurred during the second quarter, resulting from the switch to the new tax regime in Krishnapatnam Port, a subsidiary.",
+    "ppt_event_id": "RAW_EVENT_PPT_000384",
+    "ppt_event_title": "Domestic Ports EBITDA Margin Expansion",
+    "ppt_desc": "Domestic Ports EBITDA margin expansion of 400 bps during the decade.",
+    "cosine_similarity": 0.5987,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q4_EC_P002_C0007",
+    "slide_id": "ADANIPORTS-ppt_Q4-Page_23",
+    "audit_classification": "Rejected candidate link (sim < 0.70); correctly pruned by threshold gate."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000537",
+    "transcript_event_title": "Company's Projected Cargo Growth Relative to India's Cargo Growth",
+    "transcript_desc": "The company expects to grow its cargo volume between 12% to 14%, which is projected to be \"twice or thrice\" the India cargo growth rate of 6% to 6.5%. This outlook is based on the company's operational excellence, customer base, stakeholder confidence (including shipping lines), and the strategic positioning of its port on the India coastal line. The company will assess any opportunities that arise.",
+    "ppt_event_id": "RAW_EVENT_PPT_000374",
+    "ppt_event_title": "APSEZ Cargo Throughput CAGR",
+    "ppt_desc": "Compound Annual Growth Rate (CAGR) for APSEZ Cargo throughput over a historical period.",
+    "cosine_similarity": 0.5987,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q4_EC_P012_C0138",
+    "slide_id": "ADANIPORTS-ppt_Q4-Page_21",
+    "audit_classification": "Rejected candidate link (sim < 0.70); correctly pruned by threshold gate."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000508",
+    "transcript_event_title": "Major Port Expansions",
+    "transcript_desc": "Major expansions are planned for existing ports, specifically Mundra, Damra, Hazira-Dahej combination, and on the east coast, Gangavaram and Krishnapatnam, indicating growth across these locations.",
+    "ppt_event_id": "RAW_EVENT_PPT_000457",
+    "ppt_event_title": "Dhamra Port Contribution to Volume Growth (FY23-FY24)",
+    "ppt_desc": "Dhamra port contributed 11.5 to the total volume growth from FY23 to FY24.",
+    "cosine_similarity": 0.5986,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q4_EC_P009_C0096",
+    "slide_id": "ADANIPORTS-ppt_Q4-Page_44",
+    "audit_classification": "Rejected candidate link (sim < 0.70); correctly pruned by threshold gate."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000434",
+    "transcript_event_title": "FY25 Financial and Operational Guidance",
+    "transcript_desc": "The company expects cargo volumes to increase to 460-480 million metric tons, resulting in a revenue of INR29,000 crores-INR31,000 crores. EBITDA is expected to be in the range of INR17,000 crores-INR18,000 crores. Net debt to EBITDA is expected to remain between 2.2x to 2.5x, while capex is expected to range between INR10,500 crores to INR11,500 crores for FY25.",
+    "ppt_event_id": "RAW_EVENT_PPT_000337",
+    "ppt_event_title": "Financing Commitment for Colombo Terminal",
+    "ppt_desc": "A financing commitment of USD 553 Mn was made for the Colombo terminal.",
+    "cosine_similarity": 0.5982,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q4_EC_P004_C0014",
+    "slide_id": "ADANIPORTS-ppt_Q4-Page_4",
+    "audit_classification": "Rejected candidate link (sim < 0.70); correctly pruned by threshold gate."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000491",
+    "transcript_event_title": "Good trend in port distribution across regions",
+    "transcript_desc": "A good trend is observed between the west coast and the east coast and the south ports.",
+    "ppt_event_id": "RAW_EVENT_PPT_000451",
+    "ppt_event_title": "APSEZ Cargo Volume Share Shift: Mundra vs. Non-Mundra Ports",
+    "ppt_desc": "APSEZ's Mundra port cargo volume share decreased from 46% in FY23 to 44% in FY24. Consequently, the share of Non-Mundra ports increased from 54% in FY23 to 56% in FY24. This data pertains to APSEZ India cargo volumes only (excluding Haifa).",
+    "cosine_similarity": 0.5978,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q4_EC_P008_C0083",
+    "slide_id": "ADANIPORTS-ppt_Q4-Page_41",
+    "audit_classification": "Rejected candidate link (sim < 0.70); correctly pruned by threshold gate."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000018",
+    "transcript_event_title": "Orders placed for additional bulk and container trains",
+    "transcript_desc": "Orders are already placed for another 13 bulk trains and 24 container trains.",
+    "ppt_event_id": "RAW_EVENT_PPT_000015",
+    "ppt_event_title": "Rail Volumes Performance",
+    "ppt_desc": "Rail Volumes reached 131,420 TEUs in Q1 FY24, representing an 18% year-over-year increase.",
+    "cosine_similarity": 0.5976,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q1_EC_P004_C0015",
+    "slide_id": "ADANIPORTS-ppt_Q1-Page_27",
+    "audit_classification": "Rejected candidate link (sim < 0.70); correctly pruned by threshold gate."
+  }
+]

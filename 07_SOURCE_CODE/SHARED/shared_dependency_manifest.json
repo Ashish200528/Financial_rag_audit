@@ -1,0 +1,35 @@
+[
+  {
+    "file": "bge_embedding_utility",
+    "description": "BAAI/bge-large-en-v1.5 1024-dim PyTorch dense vector encoder with L2 unit-normalization",
+    "used_by": [
+      "VectorRAG",
+      "LightRAG",
+      "Deterministic KG-RAG",
+      "Financial HyperGraphRAG"
+    ],
+    "status": "UNIVERSAL_SHARED_EMBEDDER"
+  },
+  {
+    "file": "gemini_2_5_flash_evaluator",
+    "description": "Google Vertex AI Gemini 2.5 Flash batch generation and multi-layer judge harness",
+    "used_by": [
+      "VectorRAG",
+      "LightRAG",
+      "Deterministic KG-RAG",
+      "Financial HyperGraphRAG"
+    ],
+    "status": "UNIVERSAL_SHARED_GENERATOR_AND_JUDGE"
+  },
+  {
+    "file": "ragas_evaluator_harness",
+    "description": "Standardized Faithfulness, Answer Relevancy, and Answer Correctness prompts",
+    "used_by": [
+      "VectorRAG",
+      "LightRAG",
+      "Deterministic KG-RAG",
+      "Financial HyperGraphRAG"
+    ],
+    "status": "UNIVERSAL_SHARED_EVALUATION"
+  }
+]

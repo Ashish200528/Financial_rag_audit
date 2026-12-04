@@ -1,0 +1,58 @@
+[
+  {
+    "file": "Transcript_Annotated_Financial_Events.jsonl",
+    "original_path": "RAG\\Hypergraph\\Hypergraph\\Transcript_Annotated_Financial_Events.jsonl",
+    "description": "592 Transcript Financial Events",
+    "sha256": "748f2ea1c0c6ffbd019e434a4eed36de47ca113f537448b72f9929dfce3ba55f",
+    "size_bytes": 860536
+  },
+  {
+    "file": "PPT_Annotated_Financial_Events.jsonl",
+    "original_path": "RAG\\Hypergraph\\Hypergraph\\PPT_Annotated_Financial_Events.jsonl",
+    "description": "526 Presentation Financial Events",
+    "sha256": "2bea6eae0e51028f5b1f12fc887ba1b0813b0f7c786fe531b5ba4b77fee7d9cd",
+    "size_bytes": 790780
+  },
+  {
+    "file": "relationships_threshold_070.jsonl",
+    "original_path": "RAG\\Hypergraph\\Hypergraph\\relationships_threshold_070.jsonl",
+    "description": "111 Stage 4 Cross-Modal Equivalence Links",
+    "sha256": "f314e83861d811211b832cf06f76fb689305e01487908b25bc08151faa618304",
+    "size_bytes": 33947
+  },
+  {
+    "file": "Financial_Hyperedges.jsonl",
+    "original_path": "RAG\\Hypergraph\\Hypergraph\\Financial_Hyperedges.jsonl",
+    "description": "1,029 Compiled Financial Hyperedges",
+    "sha256": "6f13ece31494a30f0fff4e5073c9c65595e530e10c99401ab1f4b41c50006e1d",
+    "size_bytes": 1010046
+  },
+  {
+    "file": "Indexed_Financial_Hyperedges.jsonl",
+    "original_path": "RAG\\Hypergraph\\Hypergraph\\Indexed_Financial_Hyperedges.jsonl",
+    "description": "1,029 Serialized Hyperedge Retrieval Text Blocks",
+    "sha256": "dca66559a5a5aa1ab6c9dd0e2fa24e1c29755c910eb0bacf33c5e5533cf53d96",
+    "size_bytes": 1256845
+  },
+  {
+    "file": "hyperedge_metadata_mapping.json",
+    "original_path": "RAG\\Hypergraph\\Hypergraph\\hyperedge_metadata_mapping.json",
+    "description": "1,029 FAISS Row-to-Hyperedge Metadata Mapping",
+    "sha256": "186fa0dbad35c332b543ddf3e12883889fa1f475f2512d3c5d0931a271ac7877",
+    "size_bytes": 418022
+  },
+  {
+    "file": "financial_hypergraph.index",
+    "original_path": "RAG\\Hypergraph\\Hypergraph\\financial_hypergraph.index",
+    "description": "FAISS IndexFlatIP Dense Vector Index (4.21 MB)",
+    "sha256": "8a7fda150d0a6b7acbd603f2817895961cbbff4cd8774534f7a705073a377a13",
+    "size_bytes": 4214829
+  },
+  {
+    "file": "hyperedge_embeddings.npy",
+    "original_path": "RAG\\Hypergraph\\Hypergraph\\hyperedge_embeddings.npy",
+    "description": "1,029 x 1024 float32 BGE Vector Embeddings (4.21 MB)",
+    "sha256": "b0f36192226a765aa526c8bfbf6e0f50bfa96bc6a18a6a983c5fc16fc5cbc9e5",
+    "size_bytes": 4214912
+  }
+]

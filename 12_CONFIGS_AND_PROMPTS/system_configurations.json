@@ -1,0 +1,61 @@
+{
+  "target_company": "Adani Ports and Special Economic Zone Limited (APSEZ)",
+  "target_period": "FY24 (Q1, Q2, Q3, Q4)",
+  "generation_model": {
+    "model_name": "gemini-2.5-flash",
+    "provider": "Google Vertex AI Batch API",
+    "temperature": 0.0,
+    "thinking_budget": 512,
+    "max_output_tokens": 4096
+  },
+  "embedding_models": {
+    "VectorRAG": {
+      "model": "BAAI/bge-large-en-v1.5",
+      "dimension": 1024,
+      "normalization": "L2 unit-norm",
+      "similarity": "Cosine Similarity"
+    },
+    "LightRAG": {
+      "model": "BAAI/bge-large-en-v1.5",
+      "dimension": 1024,
+      "normalization": "L2 unit-norm",
+      "similarity": "Cosine Similarity"
+    },
+    "Deterministic KG-RAG": {
+      "model": "BAAI/bge-large-en-v1.5",
+      "dimension": 1024,
+      "normalization": "L2 unit-norm",
+      "similarity": "Cosine Similarity (Entity Linking)"
+    },
+    "Financial HyperGraphRAG": {
+      "model": "BAAI/bge-large-en-v1.5",
+      "dimension": 1024,
+      "normalization": "L2 unit-norm",
+      "similarity": "FAISS IndexFlatIP (Cosine)"
+    }
+  },
+  "retrieval_parameters": {
+    "VectorRAG": {
+      "top_k": 5,
+      "retrieval_unit": "Atomic Document Chunk"
+    },
+    "LightRAG": {
+      "mode": "mix",
+      "top_k": 5,
+      "retrieval_unit": "Document Chunk + Subgraph"
+    },
+    "Deterministic KG-RAG": {
+      "traversal_depth": 1,
+      "top_k": 20,
+      "retrieval_unit": "Graph Event Triplet"
+    },
+    "Financial HyperGraphRAG": {
+      "top_k": 5,
+      "retrieval_unit": "Financial Hyperedge"
+    }
+  },
+  "system_prompts": {
+    "generation_system_prompt": "You are a professional financial analyst auditing Adani Ports and Special Economic Zone Limited (APSEZ) for FY24. Answer the user question strictly using only the provided evidence context. Cite source evidence pointers directly in your explanation. If evidence is insufficient for specific quarters, explicitly note the limitation.",
+    "query_understanding_system_prompt": "Extract structured financial entities, key metrics, reporting timeframes, and intent from the user query into a standardized JSON schema."
+  }
+}

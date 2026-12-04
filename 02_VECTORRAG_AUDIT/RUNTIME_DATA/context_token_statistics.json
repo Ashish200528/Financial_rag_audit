@@ -1,0 +1,47 @@
+{
+  "VectorRAG": {
+    "architecture": "VectorRAG",
+    "record_count": 115,
+    "mean_prompt_tokens": 2697.486956521739,
+    "mean_context_tokens": 2120.034782608696,
+    "median_context_tokens": 2155.0,
+    "min_context_tokens": 484,
+    "max_context_tokens": 4561,
+    "p95_context_tokens": 3801.5,
+    "mean_output_tokens": 162.6695652173913,
+    "retrieval_budget_k": 5
+  },
+  "Financial HyperGraphRAG": {
+    "architecture": "Financial HyperGraphRAG",
+    "record_count": 115,
+    "mean_context_tokens": 0.0,
+    "median_context_tokens": 0.0,
+    "min_context_tokens": 0,
+    "max_context_tokens": 0,
+    "p95_context_tokens": 0.0,
+    "mean_output_tokens": 84.88695652173914,
+    "mean_retrieved_items": 9.356521739130434
+  },
+  "LightRAG": {
+    "architecture": "LightRAG",
+    "record_count": 115,
+    "mean_context_tokens": 14713.417391304349,
+    "median_context_tokens": 14847.0,
+    "min_context_tokens": 12441,
+    "max_context_tokens": 16984,
+    "p95_context_tokens": 16535.3,
+    "mean_output_tokens": 250.40869565217392,
+    "mean_retrieved_items": 12.956521739130435
+  },
+  "Deterministic KG-RAG": {
+    "architecture": "Deterministic KG-RAG",
+    "record_count": 115,
+    "mean_context_tokens": 6991.147826086956,
+    "median_context_tokens": 6369.0,
+    "min_context_tokens": 230,
+    "max_context_tokens": 15684,
+    "p95_context_tokens": 14048.899999999998,
+    "mean_output_tokens": 157.72173913043477,
+    "mean_retrieved_items": 15.826086956521738
+  }
+}

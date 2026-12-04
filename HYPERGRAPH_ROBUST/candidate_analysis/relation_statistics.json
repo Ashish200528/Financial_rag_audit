@@ -1,0 +1,135 @@
+{
+  "atomic_events_analyzed": 1118,
+  "transcript_events": 592,
+  "ppt_events": 526,
+  "total_observations": 1880,
+  "observations_value_bearing": 1217,
+  "observations_metric_only": 605,
+  "candidate_counts_by_type": {
+    "H1_SAME_FINANCIAL_FACT": {
+      "candidates": 115,
+      "accepted": 17,
+      "rejected": 98,
+      "from_stage4_links": 111,
+      "from_exact_value_match": 4
+    },
+    "H2_TEMPORAL_TRAJECTORY": {
+      "candidate_groups_ge2q": 240,
+      "accepted": 191,
+      "rejected_ge2q": 49,
+      "single_quarter_groups_not_candidates": 1277
+    },
+    "H3_ENTITY_DIMENSION_TRAJECTORY": {
+      "accepted": 272,
+      "rejected_ge2q": 66,
+      "single_quarter_groups_not_candidates": 2319
+    }
+  },
+  "rejection_reasons": {
+    "H1": {
+      "NO_SHARED_CANON_METRIC": 79,
+      "NO_COMPATIBLE_ENTITY": 19
+    },
+    "H2": {
+      "UNIT_CONFLICT": 28,
+      "INSUFFICIENT_QUARTER_SPAN": 1277,
+      "SAME_QUARTER_VALUE_CONTRADICTION": 21
+    },
+    "H3": {
+      "INSUFFICIENT_QUARTER_SPAN": 2319,
+      "UNIT_CONFLICT": 36,
+      "SAME_QUARTER_VALUE_CONTRADICTION": 30
+    }
+  },
+  "H2_candidate_groups_by_metric_top20": {
+    "ebitda": 11,
+    "ebitda margin": 11,
+    "revenue": 10,
+    "land bank": 8,
+    "volume": 8,
+    "cargo volume share": 6,
+    "total volume": 6,
+    "pat": 5,
+    "coal volume": 4,
+    "dry cargo volume": 4,
+    "mmlp count": 4,
+    "capex": 3,
+    "cash": 3,
+    "afto rake": 2,
+    "agri rake": 2,
+    "capital expenditure": 2,
+    "cargo volume": 2,
+    "carrying capacity": 2,
+    "companie assessed": 2,
+    "container volume": 2
+  },
+  "H2_candidate_groups_by_entity_top20": {
+    "apsez": 35,
+    "<none>": 27,
+    "the company": 11,
+    "karaikal port": 11,
+    "mundra port": 9,
+    "gangavaram port": 7,
+    "dhamra port": 6,
+    "krishnapatnam port": 5,
+    "company": 5,
+    "mv msc hamburg": 4,
+    "adani portfolio": 4,
+    "msc": 4,
+    "india": 3,
+    "acmtpl (ct-4)": 3,
+    "aictpl (ct-3)": 3,
+    "apsez consolidated": 3,
+    "cma-cgm": 3,
+    "logistics segment": 3,
+    "ennore container terminal": 3,
+    "dahej port": 2
+  },
+  "H2_by_quarter_span": {
+    "2q": 143,
+    "3q": 40,
+    "4q": 8
+  },
+  "H3_by_quarter_span": {
+    "2q": 196,
+    "3q": 65,
+    "4q": 11
+  },
+  "cross_modal": {
+    "stage4_links_input": 111,
+    "stage4_links_accepted": 16,
+    "stage4_links_rejected": 95,
+    "exact_match_candidates": 4,
+    "exact_match_accepted": 1
+  },
+  "false_merge_risk": {
+    "H2_accepted_with_multi_entity_members": 99,
+    "H2_mean_false_merge_risk": 0.411,
+    "note": "fraction of trajectory members sourced from multi-entity events (ambiguous metric-entity attribution)"
+  },
+  "duplicate_event_risk": {
+    "events_in_multiple_H2_trajectories": 98,
+    "note": "an event listing multiple metrics/entities can belong to multiple trajectories (by design; provenance retained)"
+  },
+  "missing_data_impact": {
+    "events_without_any_metric": 220,
+    "events_without_numerical_facts": 453,
+    "value_bearing_obs_with_null_unit": 143,
+    "events_without_entity": 223
+  },
+  "unit_conflict_count": {
+    "H2": 28,
+    "H3": 36
+  },
+  "determinism": {
+    "llm_used": false,
+    "benchmark_used": false,
+    "embeddings_used": false,
+    "similarity_threshold_lowered": false,
+    "inputs_sha256": {
+      "transcript": "748f2ea1c0c6ffbd019e434a4eed36de47ca113f537448b72f9929dfce3ba55f",
+      "ppt": "2bea6eae0e51028f5b1f12fc887ba1b0813b0f7c786fe531b5ba4b77fee7d9cd",
+      "links": "f314e83861d811211b832cf06f76fb689305e01487908b25bc08151faa618304"
+    }
+  }
+}

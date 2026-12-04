@@ -1,0 +1,25 @@
+{
+  "gcp_project": "project-9f6b3e43-a6e6-4501-9d0",
+  "location": "us-central1",
+  "gcs_bucket": "financial-rag-gemini-2026",
+  "auth": "application_default_credentials",
+  "model": "gemini-2.5-flash",
+  "generation": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_output_tokens": 1024,
+    "response_mime_type": "application/json"
+  },
+  "normalization_version": "v1_conservative_tier0_tier1",
+  "candidate_generation_version": "v1",
+  "construction_version": "HG1_v1",
+  "hg1_build_unit": "H2_metric_entity",
+  "tier2_semantic_expansion": false,
+  "prompt_hash": "40c5674f308143f0bd0b084782dcb7442f47a852a855e857c5d5e9dd74961297",
+  "schema_hash": "b5be1b83765cc6c100fdd80a6f50381a4a25769bdda6b941a11e166fcf8d036b",
+  "input_data_sha256": {
+    "transcript": "748f2ea1c0c6ffbd019e434a4eed36de47ca113f537448b72f9929dfce3ba55f",
+    "ppt": "2bea6eae0e51028f5b1f12fc887ba1b0813b0f7c786fe531b5ba4b77fee7d9cd",
+    "links": "f314e83861d811211b832cf06f76fb689305e01487908b25bc08151faa618304"
+  }
+}

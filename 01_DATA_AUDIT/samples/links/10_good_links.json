@@ -1,0 +1,122 @@
+[
+  {
+    "transcript_event_id": "RAW_EVENT_000424",
+    "transcript_event_title": "Colombo terminal receives financing commitment from US, DFC",
+    "transcript_desc": "The Colombo terminal received a financing commitment of USD553 million from the US, DFC.",
+    "ppt_event_id": "RAW_EVENT_PPT_000337",
+    "ppt_event_title": "Financing Commitment for Colombo Terminal",
+    "ppt_desc": "A financing commitment of USD 553 Mn was made for the Colombo terminal.",
+    "cosine_similarity": 0.921,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q4_EC_P003_C0009",
+    "slide_id": "ADANIPORTS-ppt_Q4-Page_4",
+    "audit_classification": "High confidence valid cross-modal semantic alignment (Threshold >= 0.85)."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000424",
+    "transcript_event_title": "Colombo terminal receives financing commitment from US, DFC",
+    "transcript_desc": "The Colombo terminal received a financing commitment of USD553 million from the US, DFC.",
+    "ppt_event_id": "RAW_EVENT_PPT_000395",
+    "ppt_event_title": "Financing Commitment for Colombo Terminal",
+    "ppt_desc": "A financing commitment of USD 553 Mn was made for the Colombo terminal.",
+    "cosine_similarity": 0.921,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q4_EC_P003_C0009",
+    "slide_id": "ADANIPORTS-ppt_Q4-Page_31",
+    "audit_classification": "High confidence valid cross-modal semantic alignment (Threshold >= 0.85)."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000410",
+    "transcript_event_title": "Domestic Ports EBITDA Margin Expansion",
+    "transcript_desc": "Domestic ports EBITDA margin expanded by around 150 basis points to 71% during the year.",
+    "ppt_event_id": "RAW_EVENT_PPT_000384",
+    "ppt_event_title": "Domestic Ports EBITDA Margin Expansion",
+    "ppt_desc": "Domestic Ports EBITDA margin expansion of 400 bps during the decade.",
+    "cosine_similarity": 0.8983,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q4_EC_P002_C0007",
+    "slide_id": "ADANIPORTS-ppt_Q4-Page_23",
+    "audit_classification": "High confidence valid cross-modal semantic alignment (Threshold >= 0.85)."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000413",
+    "transcript_event_title": "APSEZ Cargo Handling Volume Increase",
+    "transcript_desc": "APSEZ recorded a strong 24% year-on-year increase in cargo handling volume, reaching 420 million metric tons.",
+    "ppt_event_id": "RAW_EVENT_PPT_000407",
+    "ppt_event_title": "APSEZ Overall Cargo Volumes Growth (FY24)",
+    "ppt_desc": "APSEZ's overall cargo volumes grew by 24% year-over-year to a total volume of 420 MMT in FY24.",
+    "cosine_similarity": 0.8905,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q4_EC_P002_C0008",
+    "slide_id": "ADANIPORTS-ppt_Q4-Page_33",
+    "audit_classification": "High confidence valid cross-modal semantic alignment (Threshold >= 0.85)."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000160",
+    "transcript_event_title": "FY '24 Guidance Update",
+    "transcript_desc": "APSEZ is well positioned to achieve its full year revenue and EBITDA guidance on the higher end, supported by a record cargo volume of 240 million metric tonne during the initial 7 months of FY '24.",
+    "ppt_event_id": "RAW_EVENT_PPT_000105",
+    "ppt_event_title": "FY Cargo Volumes Guidance",
+    "ppt_desc": "APSEZ provided FY guidance for cargo volumes of 370-390 MMT.",
+    "cosine_similarity": 0.8876,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q2_EC_P003_C0013",
+    "slide_id": "ADANIPORTS-ppt_Q2-Page_26",
+    "audit_classification": "High confidence valid cross-modal semantic alignment (Threshold >= 0.85)."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000422",
+    "transcript_event_title": "APSEZ completes acquisition of Gopalpur Port and Karaikal Port",
+    "transcript_desc": "APSEZ completed acquisition of Gopalpur Port and Karaikal Port, thereby increasing the total count of its India portfolio to 15.",
+    "ppt_event_id": "RAW_EVENT_PPT_000336",
+    "ppt_event_title": "Acquisition of Gopalpur and Karaikal Ports",
+    "ppt_desc": "With the acquisition of Gopalpur and Karaikal ports, the total count of ports in the India portfolio increased to 15.",
+    "cosine_similarity": 0.8865,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q4_EC_P003_C0009",
+    "slide_id": "ADANIPORTS-ppt_Q4-Page_4",
+    "audit_classification": "High confidence valid cross-modal semantic alignment (Threshold >= 0.85)."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000417",
+    "transcript_event_title": "APSEZ Domestic Cargo Volume Growth",
+    "transcript_desc": "APSEZ domestic cargo volume grew by 21%, which is around three times the growth rate of all India cargo growth.",
+    "ppt_event_id": "RAW_EVENT_PPT_000407",
+    "ppt_event_title": "APSEZ Overall Cargo Volumes Growth (FY24)",
+    "ppt_desc": "APSEZ's overall cargo volumes grew by 24% year-over-year to a total volume of 420 MMT in FY24.",
+    "cosine_similarity": 0.8752,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q4_EC_P002_C0008",
+    "slide_id": "ADANIPORTS-ppt_Q4-Page_33",
+    "audit_classification": "High confidence valid cross-modal semantic alignment (Threshold >= 0.85)."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000158",
+    "transcript_event_title": "Rail volumes increased by 25% year-on-year",
+    "transcript_desc": "Rail volumes increased by 25% year-on-year to 2,79,177 TEUs.",
+    "ppt_event_id": "RAW_EVENT_PPT_000108",
+    "ppt_event_title": "Rail Volumes Increase",
+    "ppt_desc": "Rail Volumes increased by 25% Y-o-Y.",
+    "cosine_similarity": 0.8735,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q2_EC_P003_C0012",
+    "slide_id": "ADANIPORTS-ppt_Q2-Page_27",
+    "audit_classification": "High confidence valid cross-modal semantic alignment (Threshold >= 0.85)."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000416",
+    "transcript_event_title": "APSEZ Share of Container Cargo in India",
+    "transcript_desc": "APSEZ handled 44% of the container cargo of India during the year.",
+    "ppt_event_id": "RAW_EVENT_PPT_000406",
+    "ppt_event_title": "APSEZ Market Share (FY24)",
+    "ppt_desc": "APSEZ held approximately 27% of the country's total cargo and approximately 44% of container cargo in FY24.",
+    "cosine_similarity": 0.8641,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q4_EC_P002_C0008",
+    "slide_id": "ADANIPORTS-ppt_Q4-Page_33",
+    "audit_classification": "High confidence valid cross-modal semantic alignment (Threshold >= 0.85)."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000019",
+    "transcript_event_title": "Targeting 12 MMLPs by end of current financial year",
+    "transcript_desc": "By the end of the current financial year, the company is targeting an MMLP count of 12 with the commissioning of ICD in Virochannager, Loni, and Valvada.",
+    "ppt_event_id": "RAW_EVENT_PPT_000021",
+    "ppt_event_title": "MMLP Expansion Details",
+    "ppt_desc": "The MMLP count is set to increase to 12 in FY24 with the additions of Loni ICD, Valvada ICD, and the commissioning of Virochannagar MMLP.",
+    "cosine_similarity": 0.8558,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q1_EC_P004_C0015",
+    "slide_id": "ADANIPORTS-ppt_Q1-Page_27",
+    "audit_classification": "High confidence valid cross-modal semantic alignment (Threshold >= 0.85)."
+  }
+]

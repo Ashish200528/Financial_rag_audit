@@ -1,0 +1,172 @@
+[
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S006_C0000",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_PPT",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "presentation",
+      "speaker": "Presentation Document",
+      "topic": "Financial & Operational Highlights",
+      "linked_slide_ids": [
+        "ADANIPORTS-ppt_Q1-Page_6"
+      ]
+    },
+    "text": "### Adani Ports and Special Economic Zone Ltd. [Disclaimer]\n\n**1. Explicit Financial Metrics & KPIs**\n*   U.S. Securities Act of 1933\n*   Address PIN Code: 382 421\n*   CIN: L63090GJ1998PLC034182\n*   Phone: 079-26565555\n*   Fax: 079-25555500\n\n**2. Visual Trend & Chart Analysis**\n*   N/A\n\n**3. Causal & Multi-Entity Relationships**\n*   N/A",
+    "audit_issue": "Legal disclaimer / glossary slide ingested into corpus without operational relevance."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S009_C0000",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_PPT",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "presentation",
+      "speaker": "Presentation Document",
+      "topic": "Financial & Operational Highlights",
+      "linked_slide_ids": [
+        "ADANIPORTS-ppt_Q1-Page_9"
+      ]
+    },
+    "text": "### Group Profile\n\n**1. Explicit Financial Metrics & KPIs**\n* N/A\n\n**2. Visual Trend & Chart Analysis**\n* N/A\n\n**3. Causal & Multi-Entity Relationships**\n* N/A",
+    "audit_issue": "Very sparse title/cover slide with minimal semantic information."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S013_C0000",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_PPT",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "presentation",
+      "speaker": "Presentation Document",
+      "topic": "Financial & Operational Highlights",
+      "linked_slide_ids": [
+        "ADANIPORTS-ppt_Q1-Page_13"
+      ]
+    },
+    "text": "### APSEZ: Company Profile\n\n**1. Explicit Financial Metrics & KPIs**\n* N/A\n\n**2. Visual Trend & Chart Analysis**\n* N/A\n\n**3. Causal & Multi-Entity Relationships**\n* N/A",
+    "audit_issue": "Very sparse title/cover slide with minimal semantic information."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S017_C0000",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_PPT",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "presentation",
+      "speaker": "Presentation Document",
+      "topic": "Financial & Operational Highlights",
+      "linked_slide_ids": [
+        "ADANIPORTS-ppt_Q1-Page_17"
+      ]
+    },
+    "text": "### Market leadership\n\n**1. Explicit Financial Metrics & KPIs**\n* N/A\n\n**2. Visual Trend & Chart Analysis**\n* N/A\n\n**3. Causal & Multi-Entity Relationships**\n* N/A",
+    "audit_issue": "Very sparse title/cover slide with minimal semantic information."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S039_C0000",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_PPT",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "presentation",
+      "speaker": "Presentation Document",
+      "topic": "Financial & Operational Highlights",
+      "linked_slide_ids": [
+        "ADANIPORTS-ppt_Q1-Page_39"
+      ]
+    },
+    "text": "### ESG Highlights\n\n**1. Explicit Financial Metrics & KPIs**\n* N/A\n\n**2. Visual Trend & Chart Analysis**\n* N/A\n\n**3. Causal & Multi-Entity Relationships**\n* N/A",
+    "audit_issue": "Very sparse title/cover slide with minimal semantic information."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S042_C0000",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_PPT",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "presentation",
+      "speaker": "Presentation Document",
+      "topic": "Financial & Operational Highlights",
+      "linked_slide_ids": [
+        "ADANIPORTS-ppt_Q1-Page_42"
+      ]
+    },
+    "text": "### Annexures\n\n**1. Explicit Financial Metrics & KPIs**\n* N/A\n\n**2. Visual Trend & Chart Analysis**\n* N/A\n\n**3. Causal & Multi-Entity Relationships**\n* N/A",
+    "audit_issue": "Very sparse title/cover slide with minimal semantic information."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S054_C0000",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_PPT",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "presentation",
+      "speaker": "Presentation Document",
+      "topic": "Financial & Operational Highlights",
+      "linked_slide_ids": [
+        "ADANIPORTS-ppt_Q1-Page_54"
+      ]
+    },
+    "text": "### APSEZ: Consolidated financial performance \u2013 SEBI format\n\n**1. Explicit Financial Metrics & KPIs**\n*   All figures are in crore (\u20b9 in crore)\n\n| Sr. No. | Particulars                                                                                       | Quarter Ended June 30, 2023 (Unaudited) | Quarter Ended March 31, 2023 (Unaudited, Refer Note 14) | Quarter Ended June 30, 2022 (Unaudited) | Year Ended March 31, 2023 (Audited) |\n| :------ | :--------------------------------------------------...",
+    "audit_issue": "Massive slide text dump (>4000 chars) resulting in dense unsegmented tables that exceed typical embedding context windows."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S056_C0000",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_PPT",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "presentation",
+      "speaker": "Presentation Document",
+      "topic": "Financial & Operational Highlights",
+      "linked_slide_ids": [
+        "ADANIPORTS-ppt_Q1-Page_56"
+      ]
+    },
+    "text": "### Disclaimer\n\n**1. Explicit Financial Metrics & KPIs**\n* +91 79 2555 7712\n* 1933\n\n**2. Visual Trend & Chart Analysis**\n* N/A\n\n**3. Causal & Multi-Entity Relationships**\n* Actual results may differ materially from forward-looking statements due to a number of factors, including future changes or developments in their business, their competitive environment, their ability to implement their strategies and initiatives and respond to technological changes and political, economic, regulatory and so...",
+    "audit_issue": "Legal disclaimer / glossary slide ingested into corpus without operational relevance."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q2_PPT_S006_C0000",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q2_PPT",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q2",
+      "document_type": "presentation",
+      "speaker": "Presentation Document",
+      "topic": "Financial & Operational Highlights",
+      "linked_slide_ids": [
+        "ADANIPORTS-ppt_Q2-Page_6"
+      ]
+    },
+    "text": "### Adani Ports and Special Economic Zone Ltd. - Disclaimer\n\n**1. Explicit Financial Metrics & KPIs**\n* N/A\n\n**2. Visual Trend & Chart Analysis**\n* N/A\n\n**3. Causal & Multi-Entity Relationships**\n* \"APSEZL assumes no responsibility to publicly amend, modify or revise any forward-looking statements, on the basis of any subsequent development, information or events, or otherwise.\"\n* \"Unless otherwise stated in this document, the information contained herein is based on management information and e...",
+    "audit_issue": "Legal disclaimer / glossary slide ingested into corpus without operational relevance."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q2_PPT_S009_C0000",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q2_PPT",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q2",
+      "document_type": "presentation",
+      "speaker": "Presentation Document",
+      "topic": "Financial & Operational Highlights",
+      "linked_slide_ids": [
+        "ADANIPORTS-ppt_Q2-Page_9"
+      ]
+    },
+    "text": "### Group Profile\n\n**1. Explicit Financial Metrics & KPIs**\n* N/A\n\n**2. Visual Trend & Chart Analysis**\n* N/A\n\n**3. Causal & Multi-Entity Relationships**\n* N/A",
+    "audit_issue": "Very sparse title/cover slide with minimal semantic information."
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "ks": [
+    5,
+    10,
+    20
+  ],
+  "systems": [
+    "VectorRAG",
+    "LightRAG",
+    "Deterministic KG-RAG",
+    "Financial HyperGraphRAG"
+  ],
+  "excluded": [],
+  "inputs": {
+    "benchmark": {
+      "path": "09_BENCHMARK/ADANIPORTS_Final_Benchmark.txt",
+      "sha256": "e329641a122940ac08d797060169c9624af90bdd6358d9977beba41c9358d779"
+    },
+    "vector": {
+      "path": "02_VECTORRAG_AUDIT/RUNTIME_DATA/vectorrag_115_question_trace.jsonl",
+      "sha256": "fc808eb63acacd6bb0420c0e08842b6807b80e8509673f1d466be900cfa54d03"
+    },
+    "kg": {
+      "path": "11_RESULTS/system_outputs_kgrag.jsonl",
+      "sha256": "27ca8a144c01032bf332d1f2724de11ae1115839e07209866c753e4d545fef8e"
+    },
+    "light": {
+      "path": "11_RESULTS/system_outputs_lightrag.jsonl",
+      "sha256": "46083b3f587588793135fdfa7a3128013b605c0122bca78e4c0ead158d163291"
+    },
+    "hyper": {
+      "path": "10_RUNTIME_TRACES/HYPERGRAPHRAG/hypergraph_115_retrieval_truth.jsonl",
+      "sha256": "82ddacd95743bf1fcb124d892418c0d69eef286e8463dcc8fef052a2cd19d291"
+    }
+  },
+  "canonicalization": "slide->(S,q,page); chunk->(T,q,chunk#) via C-number; verified vs VectorRAG.original_id"
+}

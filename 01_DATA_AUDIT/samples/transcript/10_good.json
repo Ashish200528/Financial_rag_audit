@@ -1,0 +1,230 @@
+[
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P003_C0010",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_EC",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "earnings_call",
+      "speaker": "Karan Adani",
+      "topic": "Overall Performance Summary",
+      "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0010",
+      "source_lineage": [
+        "ADANIPORTS-tran_Q1-p3-s21"
+      ],
+      "linked_slide_ids": [
+        "ADANIPORTS-ppt_Q1-Page_2"
+      ]
+    },
+    "text": "I am pleased to announce that APSEZ has delivered its strongest ever quarterly operating performance in Q1 of FY2024 with record quarterly cargo volumes, revenue and EBITDA and PAT despite our operational being adversely impacted for around six days due to cyclone Biparjoy at three of our ports in Gujarat that represents over 50% of APSEZ\u2019s cargo handling capacity.",
+    "audit_assessment": "High-quality semantic chunk with specific financial metrics, operational facts, and clear speaker attribution."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P003_C0011",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_EC",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "earnings_call",
+      "speaker": "Karan Adani",
+      "topic": "Financial Performance",
+      "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0011",
+      "source_lineage": [
+        "ADANIPORTS-tran_Q1-p3-s22",
+        "ADANIPORTS-tran_Q1-p3-s23",
+        "ADANIPORTS-tran_Q1-p3-s24",
+        "ADANIPORTS-tran_Q1-p3-s25",
+        "ADANIPORTS-tran_Q1-p3-s26",
+        "ADANIPORTS-tran_Q1-p3-s27",
+        "ADANIPORTS-tran_Q1-p3-s28"
+      ],
+      "linked_slide_ids": [
+        "ADANIPORTS-ppt_Q1-Page_4",
+        "ADANIPORTS-ppt_Q1-Page_2",
+        "ADANIPORTS-ppt_Q1-Page_37"
+      ]
+    },
+    "text": "Starting with financials, APSEZ delivered a record quarterly operating revenue of Rs.6248 Crores implying 24% year on year growth. EBITDA including forex impact was at Rs.3765 Crores implying 80% year on year growth, on like-to-like basis. EBITDA excluding forex impact was at Rs.3754 Crores implying 14% year on year growth on like-to-like basis. The ports EBITDA margin for the quarter is 72%, reflecting 150 basis points year on year increase. The EBITDA margin of logistics business also observed a 150 basis points increase to jump to 28%. This is higher than the listed peers in India. The profit after tax for the quarter increased by 80% year on year to Rs.2119 Crores.",
+    "audit_assessment": "High-quality semantic chunk with specific financial metrics, operational facts, and clear speaker attribution."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P004_C0012",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_EC",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "earnings_call",
+      "speaker": "Karan Adani",
+      "topic": "Ports Operational Highlights",
+      "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0012",
+      "source_lineage": [
+        "ADANIPORTS-tran_Q1-p4-s1",
+        "ADANIPORTS-tran_Q1-p4-s2",
+        "ADANIPORTS-tran_Q1-p4-s3",
+        "ADANIPORTS-tran_Q1-p4-s4",
+        "ADANIPORTS-tran_Q1-p4-s5",
+        "ADANIPORTS-tran_Q1-p4-s6",
+        "ADANIPORTS-tran_Q1-p4-s7"
+      ],
+      "linked_slide_ids": [
+        "ADANIPORTS-ppt_Q1-Page_2",
+        "ADANIPORTS-ppt_Q1-Page_26",
+        "ADANIPORTS-ppt_Q1-Page_50"
+      ]
+    },
+    "text": "Moving to operational highlights, starting with our ports business we achieved a record cargo throughput of 101.4 million metric tonnes, reflecting a 12% year on year growth. Within India, our cargo volumes grew by 8%, which is around three times the countries cargo growth rate for the quarter. The robust growth has resulted in APSEZ market share increasing by 200 basis points to 26% during the quarter. Mundra continues to be the largest container handling port of India with 1.72 million TUs managed during the quarter. This is 12% higher than its closest competitor. Three of our ports, Krishnapatnam, Dhamra, and Tuna recorded their highest ever quarterly volumes during this quarter. Our newly acquired assets, Haifa port and Karaikal port have ramped up well with monthly cargo volumes now touching 1 million metric tonne mark at both these ports.",
+    "audit_assessment": "High-quality semantic chunk with specific financial metrics, operational facts, and clear speaker attribution."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P004_C0014",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_EC",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "earnings_call",
+      "speaker": "Karan Adani",
+      "topic": "Logistics Business Performance",
+      "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0014",
+      "source_lineage": [
+        "ADANIPORTS-tran_Q1-p4-s11",
+        "ADANIPORTS-tran_Q1-p4-s12"
+      ],
+      "linked_slide_ids": [
+        "ADANIPORTS-ppt_Q1-Page_3",
+        "ADANIPORTS-ppt_Q1-Page_27"
+      ]
+    },
+    "text": "Moving to operational performance of logistics business, our overall rail volumes recorded a healthy growth of 18% year on year to 131,420 TUs. The bulk cargo transported also increased by a strong 40% year on year to 4.35 million metric tonnes.",
+    "audit_assessment": "High-quality semantic chunk with specific financial metrics, operational facts, and clear speaker attribution."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P004_C0016",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_EC",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "earnings_call",
+      "speaker": "Karan Adani",
+      "topic": "FY2024 Guidance",
+      "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0016",
+      "source_lineage": [
+        "ADANIPORTS-tran_Q1-p4-s19"
+      ],
+      "linked_slide_ids": [
+        "ADANIPORTS-ppt_Q1-Page_26"
+      ]
+    },
+    "text": "Finally, the guidance of FY2024 with cargo volume of 100 plus million metric tonne in Q1 we are confident of meeting our cargo volume and financial guidance for FY2024 provided in May at the time of full year results.",
+    "audit_assessment": "High-quality semantic chunk with specific financial metrics, operational facts, and clear speaker attribution."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P005_C0022",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_EC",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "earnings_call",
+      "speaker": "Karan Adani",
+      "topic": "General Commentary",
+      "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0022",
+      "source_lineage": [
+        "ADANIPORTS-tran_Q1-p5-s1"
+      ],
+      "linked_slide_ids": []
+    },
+    "text": "So, this year's capex guidance already takes into account the 5 million square feet and for the remaining we would look at roughly Rs.1800 to 2000 per square feet as a ballpark figure to compute the capex.",
+    "audit_assessment": "High-quality semantic chunk with specific financial metrics, operational facts, and clear speaker attribution."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P005_C0023",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_EC",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "earnings_call",
+      "speaker": "Sumit Kishore",
+      "topic": "General Commentary",
+      "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0023",
+      "source_lineage": [
+        "ADANIPORTS-tran_Q1-p5-s2",
+        "ADANIPORTS-tran_Q1-p5-s3",
+        "ADANIPORTS-tran_Q1-p5-s4"
+      ],
+      "linked_slide_ids": []
+    },
+    "text": "My second question is also in logistics. Could you help disaggregate the logistics rail volumes of 131,420 into exim and domestic and basically what has been the here on volume growth? Is the exim imbalance situation expected to improve for rail container business in the balance fiscal?",
+    "audit_assessment": "High-quality semantic chunk with specific financial metrics, operational facts, and clear speaker attribution."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P005_C0024",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_EC",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "earnings_call",
+      "speaker": "Karan Adani",
+      "topic": "General Commentary",
+      "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0024",
+      "source_lineage": [
+        "ADANIPORTS-tran_Q1-p5-s5",
+        "ADANIPORTS-tran_Q1-p5-s6",
+        "ADANIPORTS-tran_Q1-p5-s7"
+      ],
+      "linked_slide_ids": []
+    },
+    "text": "Roughly 90% of our volume is exim, 10% is domestic and we mainly run Mundra and Patli and Kila Raipur as the circuits and we have a very balanced route right now. We do not see any imbalance as an issue. In essence, we have actually seen more efficiencies coming in with the double stack counts increasing and especially with the DFC getting commissioned, we have seen the efficiency factors improving significantly.",
+    "audit_assessment": "High-quality semantic chunk with specific financial metrics, operational facts, and clear speaker attribution."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P006_C0039",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_EC",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "earnings_call",
+      "speaker": "Achal Lohade",
+      "topic": "General Commentary",
+      "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0039",
+      "source_lineage": [
+        "ADANIPORTS-tran_Q1-p6-s10",
+        "ADANIPORTS-tran_Q1-p6-s11",
+        "ADANIPORTS-tran_Q1-p6-s12"
+      ],
+      "linked_slide_ids": []
+    },
+    "text": "Yes, good evening. Thank you for the opportunity. The first question I had was we have touched 100 million tonnes plus in this quarter and I see that we are still maintaining 370 to 390 guidance can you help us understand, are you expecting any decline from here on or we have been bit more extra conservatory out here, any particular cargo or port where you see pressure on the volumes?",
+    "audit_assessment": "High-quality semantic chunk with specific financial metrics, operational facts, and clear speaker attribution."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P006_C0040",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_EC",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "earnings_call",
+      "speaker": "Karan Adani",
+      "topic": "General Commentary",
+      "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0040",
+      "source_lineage": [
+        "ADANIPORTS-tran_Q1-p6-s13",
+        "ADANIPORTS-tran_Q1-p6-s14"
+      ],
+      "linked_slide_ids": [
+        "ADANIPORTS-ppt_Q1-Page_33",
+        "ADANIPORTS-ppt_Q1-Page_34"
+      ]
+    },
+    "text": "So far, we have not seen any pressures in the volume. You would have seen the July number also reflects the similar sort of growth that we are continuing so we do not foresee any slowdown as of right now.",
+    "audit_assessment": "High-quality semantic chunk with specific financial metrics, operational facts, and clear speaker attribution."
+  }
+]

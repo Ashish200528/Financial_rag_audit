@@ -1,0 +1,192 @@
+[
+  {
+    "question_id": "Q002",
+    "question": "What were the primary drivers behind the improvement in revenue realization per tonne during fiscal year 2024?",
+    "generated_answer": "Answer: The provided evidence does not contain information regarding the primary drivers behind the improvement in revenue realization per tonne during fiscal year 2024. While there is mention of revenue growth aligning with cargo growth for the logistics business and a reduction in billing for agri silos contracts in Q4 FY24, the specific drivers for an *improvement* in revenue realization per tonne are not detailed.\n\nEvidence Sufficiency: Insufficient. The provided evidence discusses cargo volume growth drivers and overall revenue growth in relation to cargo growth, but it does not specify the drivers for an improvement in revenue realization per tonne.\n\nSupporting Evidence: ADANIPORTS_FY24_Q4_EC_P005_C0037",
+    "ground_truth_answer": "The improvement in revenue realization was supported by a 30% jump in ports business revenue and a 19% increase in logistics business revenue during fiscal year 2024. A focus on operational efficiencies led to the domestic port EBITDA margin expanding by approximately 150 basis points to 71%, driven by better sweating of assets which increased capacity utilization from 56% in FY23 to 67% in FY24. Margin expansion in the ports business during the first half of the year was explicitly attributed to \"improved realization and operating efficiencies.\" The company's business model, focusing on end-to-end service, strategic partnerships, and leveraging its port network, was also cited as a factor yielding these results.",
+    "stated_sufficiency": "Insufficient. The provided evidence discusses cargo volume growth drivers and overall revenue growth in relation to cargo growth, but it does not specify the drivers for an improvement in revenue realization per tonne.",
+    "retrieved_chunk_ids": [
+      "ADANIPORTS_FY24_Q3_EC_P003_C0021",
+      "ADANIPORTS_FY24_Q4_PPT_S045_C0000",
+      "ADANIPORTS_FY24_Q4_PPT_S046_C0000",
+      "ADANIPORTS_FY24_Q4_EC_P005_C0037",
+      "ADANIPORTS_FY24_Q3_PPT_S041_C0000"
+    ],
+    "answer_relevancy": 0.0,
+    "faithfulness": 1.0,
+    "answer_correctness": 0.3148932793955248,
+    "evidence_sufficiency_l2b": "Insufficient",
+    "forensic_diagnosis": "Model executed faithful abstention or conservative partial response due to context insufficiency; RAGAS generated low-similarity reverse question."
+  },
+  {
+    "question_id": "Q003",
+    "question": "What were the primary drivers behind APSEZ's domestic cargo volume growth outpacing India's national average by nearly three times during fiscal year 2024?",
+    "generated_answer": "Answer: The retrieved evidence confirms that APSEZ's domestic cargo volume growth significantly outpaced India's national average during fiscal year 2024, growing at approximately three times the national rate (Evidence 1, Evidence 3). For the full year FY24, APSEZ recorded a 24% year-on-year increase in cargo handling volume at 420 million metric tons, with growth across dry bulk (29% year-on-year), container (20% year-on-year), and liquids and gas (15% year-on-year) (Evidence 1). Ten of APSEZ's ports in India recorded lifetime high cargo volumes, and its flagship port, Mundra, handled 180 million metric tons, a 16% year-on-year jump (Evidence 1). Mundra also handled 7.4 million TEUs, and its container terminal CT3 handled 3.1 million TEUs, the highest ever annual container cargo volume by any terminal in India (Evidence 1). APSEZ's market share increased by 200 basis points to 26% during Q1 FY24 (Evidence 3).\n\nHowever, the provided evidence does not explicitly detail the primary drivers *explaining why* APSEZ's growth rate was three times higher than the national average.\n\nEvidence Sufficiency: Partial. The evidence confirms the extent of APSEZ's outperformance but does not explicitly state the primary drivers for this outperformance.\n\nSupporting Evidence: ADANIPORTS_FY24_Q4_EC_P002_C0008, ADANIPORTS_FY24_Q1_EC_P004_C0012",
+    "ground_truth_answer": "In fiscal year 2024, APSEZ's logistics business recorded a 19% year-over-year increase in rail volumes to around 0.6 million TEUs and a 40% rise in GPWIS bulk volumes to 20.1 million metric tons. This growth was supported by significant asset additions, including an increase in the total train count from 93 to 127, the expansion of Multi-Modal Logistics Parks (MMLPs) from 9 to 12, and the launch of a new trucking business with 900 trucks to provide last-mile connectivity. The company improved its port asset utilization from 56% in FY23 to 67% in FY24, which helped expand the domestic port EBITDA margin by approximately 150 basis points to 71%. Ten of the company's ports recorded their lifetime high cargo volumes during the year, with Mundra Port handling 180 MMT, a 16% year-over-year increase. Strategic partnerships with key customers contributed to a \"sticky cargo\" share of 54% as of the first nine months of FY24. Consequently, APSEZ handled approximately 27% of India's total cargo and 44% of its container cargo in FY24.",
+    "stated_sufficiency": "Partial. The evidence confirms the extent of APSEZ's outperformance but does not explicitly state the primary drivers for this outperformance.",
+    "retrieved_chunk_ids": [
+      "ADANIPORTS_FY24_Q4_EC_P002_C0008",
+      "ADANIPORTS_FY24_Q2_EC_P003_C0011",
+      "ADANIPORTS_FY24_Q1_EC_P004_C0012",
+      "ADANIPORTS_FY24_Q2_EC_P003_C0013",
+      "ADANIPORTS_FY24_Q3_PPT_S024_C0000"
+    ],
+    "answer_relevancy": 0.0,
+    "faithfulness": 0.8333333333333334,
+    "answer_correctness": 0.31513179476821807,
+    "evidence_sufficiency_l2b": "Insufficient",
+    "forensic_diagnosis": "Model executed faithful abstention or conservative partial response due to context insufficiency; RAGAS generated low-similarity reverse question."
+  },
+  {
+    "question_id": "Q005",
+    "question": "Following the successful MSC joint venture at the Ennore container terminal, what is the company's next target for 'sticky cargo' as a percentage of total container volumes?",
+    "generated_answer": "Answer: The provided evidence confirms the joint venture with MSC for the Ennore container terminal, with MSC holding a 49% stake as of 2023. While the evidence provides historical and current 'sticky cargo' percentages, including 56% for FY24, it does not explicitly state a specific future target for 'sticky cargo' as a percentage of total container volumes following this joint venture.\n\nEvidence Sufficiency: Partial. The evidence confirms the MSC joint venture at the Ennore container terminal and provides historical and current 'sticky cargo' percentages. However, it does not explicitly state a *next target* for 'sticky cargo' percentage.\n\nSupporting Evidence: ADANIPORTS_FY24_Q4_PPT_S027_C0000, ADANIPORTS_FY24_Q3_EC_P002_C0007, ADANIPORTS_FY24_Q4_EC_P003_C0009",
+    "ground_truth_answer": "The provided evidence does not state a specific future target for 'sticky cargo' as a percentage of total container volumes. The latest reported figure is 56% for FY24, which increased from 49% in FY22 and 54% in FY23.",
+    "stated_sufficiency": "Partial. The evidence confirms the MSC joint venture at the Ennore container terminal and provides historical and current 'sticky cargo' percentages. However, it does not explicitly state a *next target* for 'sticky cargo' percentage.",
+    "retrieved_chunk_ids": [
+      "ADANIPORTS_FY24_Q1_PPT_S021_C0000",
+      "ADANIPORTS_FY24_Q2_PPT_S021_C0000",
+      "ADANIPORTS_FY24_Q4_EC_P003_C0009",
+      "ADANIPORTS_FY24_Q4_PPT_S027_C0000",
+      "ADANIPORTS_FY24_Q3_EC_P002_C0007"
+    ],
+    "answer_relevancy": 0.0,
+    "faithfulness": 1.0,
+    "answer_correctness": 0.7008124093197745,
+    "evidence_sufficiency_l2b": "Partially Sufficient",
+    "forensic_diagnosis": "Model executed faithful abstention or conservative partial response due to context insufficiency; RAGAS generated low-similarity reverse question."
+  },
+  {
+    "question_id": "Q007",
+    "question": "What were the primary drivers for the deceleration in liquid cargo volumes during the second half of FY2024, which moderated the segment's full-year growth?",
+    "generated_answer": "Answer:\nDuring Q4 FY24, Crude + Gas cargo experienced a decline of -0.2, which was explicitly noted as a \"decline seen in... crude+gas cargo category\" for the quarter (ADANIPORTS_FY24_Q4_PPT_S045_C0000). This decline in Q4 FY24 contributed to the full-year FY24 growth for Crude + Gas being +4.7 (ADANIPORTS_FY24_Q4_PPT_S046_C0000), which was slightly lower than the +4.9 growth observed for 9M FY24 (ADANIPORTS_FY24_Q3_PPT_S041_C0000). The provided evidence identifies the specific cargo type and period of decline but does not specify the underlying drivers for this deceleration.\n\nEvidence Sufficiency:\nPartial. The evidence identifies that Crude + Gas cargo declined in Q4 FY24, contributing to a moderation of full-year growth, but it does not provide the specific reasons or drivers for this decline.\n\nSupporting Evidence:\nADANIPORTS_FY24_Q4_PPT_S045_C0000, ADANIPORTS_FY24_Q4_PPT_S046_C0000, ADANIPORTS_FY24_Q3_PPT_S041_C0000",
+    "ground_truth_answer": "The provided evidence does not contain information explaining the primary drivers for the deceleration in liquid cargo volume growth during the second half of FY2024. The documents confirm the year-over-year growth rates for the Liquid & Gas segment were 21% for H1 FY24, 16% for Q3 FY24, and 15% for the full fiscal year, but do not offer a causal explanation for the slowdown in the growth rate.",
+    "stated_sufficiency": "Partial. The evidence identifies that Crude + Gas cargo declined in Q4 FY24, contributing to a moderation of full-year growth, but it does not provide the specific reasons or drivers for this decline.",
+    "retrieved_chunk_ids": [
+      "ADANIPORTS_FY24_Q3_EC_P003_C0021",
+      "ADANIPORTS_FY24_Q4_PPT_S046_C0000",
+      "ADANIPORTS_FY24_Q2_PPT_S038_C0000",
+      "ADANIPORTS_FY24_Q4_PPT_S045_C0000",
+      "ADANIPORTS_FY24_Q3_PPT_S041_C0000"
+    ],
+    "answer_relevancy": 0.0,
+    "faithfulness": 0.6363636363636364,
+    "answer_correctness": 0.46588202299782633,
+    "evidence_sufficiency_l2b": "Insufficient",
+    "forensic_diagnosis": "Model executed faithful abstention or conservative partial response due to context insufficiency; RAGAS generated low-similarity reverse question."
+  },
+  {
+    "question_id": "Q008",
+    "question": "As domestic port utilization increased to 67% in FY24, what level of EBITDA margin do you anticipate achieving as you approach optimal capacity in the coming years?",
+    "generated_answer": "Answer: The provided evidence states that the Domestic Ports EBITDA margin was 71% in FY24, expanding by approximately 150 basis points during the year. However, the evidence does not contain information regarding the domestic port utilization rate for FY24, nor does it provide any anticipated EBITDA margin levels as port utilization approaches optimal capacity in the coming years.\n\nEvidence Sufficiency: Insufficient. The provided evidence does not contain information about the domestic port utilization rate for FY24 or anticipated EBITDA margins at optimal capacity in future years.\n\nSupporting Evidence: ADANIPORTS_FY24_Q4_PPT_S023_C0000, ADANIPORTS_FY24_Q4_EC_P002_C0007",
+    "ground_truth_answer": "In FY24, the domestic ports business achieved an EBITDA margin of 71%, an expansion of approximately 150 basis points over the prior year. This margin improvement was driven by better asset utilization, as capacity utilization increased from 56% in FY23 to 67% in FY24. The domestic ports segment's EBITDA margin was 70% in FY23. The evidence does not provide a specific anticipated EBITDA margin level for optimal capacity utilization.",
+    "stated_sufficiency": "Insufficient. The provided evidence does not contain information about the domestic port utilization rate for FY24 or anticipated EBITDA margins at optimal capacity in future years.",
+    "retrieved_chunk_ids": [
+      "ADANIPORTS_FY24_Q4_PPT_S023_C0000",
+      "ADANIPORTS_FY24_Q3_PPT_S026_C0000",
+      "ADANIPORTS_FY24_Q1_PPT_S024_C0000",
+      "ADANIPORTS_FY24_Q2_PPT_S024_C0000",
+      "ADANIPORTS_FY24_Q4_EC_P002_C0007"
+    ],
+    "answer_relevancy": 0.0,
+    "faithfulness": 1.0,
+    "answer_correctness": 0.684556886196943,
+    "evidence_sufficiency_l2b": "Insufficient",
+    "forensic_diagnosis": "Model executed faithful abstention or conservative partial response due to context insufficiency; RAGAS generated low-similarity reverse question."
+  },
+  {
+    "question_id": "Q011",
+    "question": "What is the company's long-term target for the share of 'sticky cargo' in its overall volume mix?",
+    "generated_answer": "Answer: The provided evidence does not contain information regarding the company's long-term target for the share of 'sticky cargo' in its overall volume mix. The evidence only presents historical data and trends for sticky cargo percentages.\n\nEvidence Sufficiency: Insufficient. The provided evidence details historical sticky cargo percentages but does not state a future long-term target.\n\nSupporting Evidence: ADANIPORTS_FY24_Q1_PPT_S021_C0000, ADANIPORTS_FY24_Q2_PPT_S021_C0000, ADANIPORTS_FY24_Q4_PPT_S027_C0000, ADANIPORTS_FY24_Q3_PPT_S022_C0000, ADANIPORTS_FY24_Q3_EC_P003_C0021",
+    "ground_truth_answer": "The share of 'sticky cargo' in Adani Ports' (APSEZ) total cargo volume increased from 49% in FY22 to 56% in FY24. In absolute terms, sticky cargo volume grew from 155 MMT to 230 MMT during this period, while total cargo volume increased from 312 MMT to 408 MMT. The provided evidence does not state a specific long-term target for the share of 'sticky cargo' in the company's overall volume mix.",
+    "stated_sufficiency": "Insufficient. The provided evidence details historical sticky cargo percentages but does not state a future long-term target.",
+    "retrieved_chunk_ids": [
+      "ADANIPORTS_FY24_Q1_PPT_S021_C0000",
+      "ADANIPORTS_FY24_Q2_PPT_S021_C0000",
+      "ADANIPORTS_FY24_Q4_PPT_S027_C0000",
+      "ADANIPORTS_FY24_Q3_PPT_S022_C0000",
+      "ADANIPORTS_FY24_Q3_EC_P003_C0021"
+    ],
+    "answer_relevancy": 0.0,
+    "faithfulness": 0.5,
+    "answer_correctness": 0.6166213415324227,
+    "evidence_sufficiency_l2b": "Insufficient",
+    "forensic_diagnosis": "Model executed faithful abstention or conservative partial response due to context insufficiency; RAGAS generated low-similarity reverse question."
+  },
+  {
+    "question_id": "Q014",
+    "question": "What is the company's long-term target for the cargo volume distribution between its East and West Coast operations?",
+    "generated_answer": "Answer: The provided evidence indicates a strategic trend of increasing the East Coast's share of cargo volume relative to the West Coast to mitigate business risks. The West Coast's share decreased from 100% in FY13 to 61% in FY23 and further to 57% in FY24 (and 9M FY24), while the East Coast's share increased from 0% to 39% in FY23 and to 43% in FY24 (and 9M FY24) for APSEZ domestic cargo volumes. However, the evidence does not explicitly state a specific long-term target percentage for the cargo volume distribution between its East and West Coast operations.\n\nEvidence Sufficiency: Partial. The evidence shows a clear trend and strategy for geographical diversification but does not specify a long-term target percentage for the East and West Coast cargo distribution.\n\nSupporting Evidence: ADANIPORTS_FY24_Q1_PPT_S020_C0000, ADANIPORTS_FY24_Q2_PPT_S020_C0000, ADANIPORTS_FY24_Q4_PPT_S041_C0000, ADANIPORTS_FY24_Q3_PPT_S036_C0000",
+    "ground_truth_answer": "The company's strategic goal is to achieve \"East Coast - West Coast Parity\" in its cargo volume distribution, having increased the East Coast's share of domestic cargo from 0% in FY14 to 43% in FY24. This strategy is part of creating a \"balanced mix\" of ports to mitigate concentration risk. In FY24, the cargo split was 57% for the West Coast and 43% for the East Coast, a change from 61% West and 39% East in FY23. The company's infrastructure includes an equal number of ports and terminals on both coasts, with 7 on the west and 7 on the east.",
+    "stated_sufficiency": "Partial. The evidence shows a clear trend and strategy for geographical diversification but does not specify a long-term target percentage for the East and West Coast cargo distribution.",
+    "retrieved_chunk_ids": [
+      "ADANIPORTS_FY24_Q1_PPT_S020_C0000",
+      "ADANIPORTS_FY24_Q2_PPT_S020_C0000",
+      "ADANIPORTS_FY24_Q4_PPT_S041_C0000",
+      "ADANIPORTS_FY24_Q4_EC_P013_C0141",
+      "ADANIPORTS_FY24_Q3_PPT_S036_C0000"
+    ],
+    "answer_relevancy": 0.0,
+    "faithfulness": 1.0,
+    "answer_correctness": 0.7639636845254089,
+    "evidence_sufficiency_l2b": "Insufficient",
+    "forensic_diagnosis": "Model executed faithful abstention or conservative partial response due to context insufficiency; RAGAS generated low-similarity reverse question."
+  },
+  {
+    "question_id": "Q015",
+    "question": "What is the expected normalized EBITDA margin for the Logistics segment once the new assets added in FY24 are fully integrated and stabilized?",
+    "generated_answer": "Answer: The provided evidence does not contain information regarding the expected normalized EBITDA margin for the Logistics segment once new assets added in FY24 are fully integrated and stabilized. The evidence provides historical and current Logistics EBITDA margins, including 29% in Q3 FY24 and 26% in FY24, and notes that the increase is partly due to commissioned silo capacity.\n\nEvidence Sufficiency: Insufficient.\nSupporting Evidence: ADANIPORTS_FY24_Q3_EC_P009_C0100, ADANIPORTS_FY24_Q4_PPT_S023_C0000",
+    "ground_truth_answer": "The EBITDA margin for the Logistics business was 28% in Q1 FY24, 29% for H1 FY24, and 28% in Q3 FY24. For the full fiscal year FY24, the Logistics segment's EBITDA margin was 26%. The provided evidence does not contain a specific forecast or guidance for the normalized EBITDA margin after the new assets are fully integrated.",
+    "stated_sufficiency": "Insufficient.",
+    "retrieved_chunk_ids": [
+      "ADANIPORTS_FY24_Q3_EC_P009_C0100",
+      "ADANIPORTS_FY24_Q1_PPT_S024_C0000",
+      "ADANIPORTS_FY24_Q3_PPT_S026_C0000",
+      "ADANIPORTS_FY24_Q4_PPT_S023_C0000",
+      "ADANIPORTS_FY24_Q2_PPT_S024_C0000"
+    ],
+    "answer_relevancy": 0.0,
+    "faithfulness": 0.875,
+    "answer_correctness": 0.7451894594328652,
+    "evidence_sufficiency_l2b": "Insufficient",
+    "forensic_diagnosis": "Model executed faithful abstention or conservative partial response due to context insufficiency; RAGAS generated low-similarity reverse question."
+  },
+  {
+    "question_id": "Q016",
+    "question": "What market or operational dynamics influenced rail TEU volume performance during the second half of fiscal year 2024?",
+    "generated_answer": "Answer: The provided evidence indicates that quarterly rail volumes grew by 17% year-over-year to 157,904 TEUs in Q3 FY24. For the first nine months of FY24, rail volume growth was +22%. However, the evidence does not explicitly detail the specific market or operational dynamics that influenced this rail TEU volume performance during the second half of fiscal year 2024.\n\nEvidence Sufficiency: Partial. The evidence provides rail TEU volume performance for Q3 FY24 and 9M FY24, which includes part of the second half of FY24. However, it does not explicitly state the market or operational dynamics that influenced this performance during that period.\n\nSupporting Evidence: ADANIPORTS_FY24_Q3_PPT_S004_C0000",
+    "ground_truth_answer": "In Q3 FY24, rail TEU volume grew 17% year-over-year to 157,904 TEUs, while GPWIS volumes increased 53% to 5.29 million metric tons. During this period, Adani Logistics added 12 rakes, bringing its total fleet to 116, and increased its Multi-Modal Logistics Parks (MMLPs) to 11 with the commissioning of the Valvada ICD. For the full fiscal year 2024, total rail volume reached approximately 0.6 million TEUs (+19% YoY), supported by the addition of 34 rakes throughout the year, which brought the total fleet to 127 trains. The MMLP network expanded to 12 parks with the commissioning of the Virochannagar MMLP, and a new trucking business with 900 trucks was launched to provide last-mile connectivity.",
+    "stated_sufficiency": "Partial. The evidence provides rail TEU volume performance for Q3 FY24 and 9M FY24, which includes part of the second half of FY24. However, it does not explicitly state the market or operational dynamics that influenced this performance during that period.",
+    "retrieved_chunk_ids": [
+      "ADANIPORTS_FY24_Q3_EC_P007_C0081",
+      "ADANIPORTS_FY24_Q1_EC_P005_C0023",
+      "ADANIPORTS_FY24_Q3_PPT_S004_C0000",
+      "ADANIPORTS_FY24_Q1_PPT_S027_C0000",
+      "ADANIPORTS_FY24_Q1_EC_P004_C0014"
+    ],
+    "answer_relevancy": 0.0,
+    "faithfulness": 1.0,
+    "answer_correctness": 0.32049326179963117,
+    "evidence_sufficiency_l2b": "Partially Sufficient",
+    "forensic_diagnosis": "Model executed faithful abstention or conservative partial response due to context insufficiency; RAGAS generated low-similarity reverse question."
+  },
+  {
+    "question_id": "Q019",
+    "question": "What is the expected timeline to achieve East-West capacity parity, considering the planned FY25 capital expenditures for the eastern ports?",
+    "generated_answer": "Answer: The provided evidence indicates a historical trend of increasing East Coast cargo volume share, moving from 0% in FY13 to 39% in FY23, demonstrating a shift towards geographical diversification (ADANIPORTS_FY24_Q2_PPT_S020_C0000, ADANIPORTS_FY24_Q1_PPT_S020_C0000). For FY25, Adani Ports and Special Economic Zone (APSEZ) has planned capital expenditures for domestic ports totaling INR 5,500 Crores, which includes investments in eastern ports such as Gangavaram (yard mechanization, e-GSUs), Dhamra (railway doubling, berth construction), and Krishnapatnam (GSUs, Berth 5 mechanization) (ADANIPORTS_FY24_Q4_PPT_S057_C0000). However, the evidence does not specify an expected timeline to achieve East-West capacity parity, nor does it quantify the impact of the planned FY25 capital expenditures on this specific goal.\n\nEvidence Sufficiency: Partial. The evidence provides historical trends for East-West cargo volume share and details of FY25 capital expenditures for eastern ports, but it does not provide an explicit timeline for achieving East-West capacity parity.\n\nSupporting Evidence: ADANIPORTS_FY24_Q2_PPT_S020_C0000, ADANIPORTS_FY24_Q1_PPT_S020_C0000, ADANIPORTS_FY24_Q4_PPT_S057_C0000",
+    "ground_truth_answer": "APSEZ's total port capacity is approximately 627 MMT, distributed as ~355 MMT on the West Coast and ~272 MMT on the East Coast. The company has a stated objective of \"achieving east-west coast parity.\" For FY25, a total of 5,500 INR Cr in capital expenditure is planned for domestic ports, which includes funding for berth construction at Dhamra, yard mechanization at Gangavaram, and Berth 5 mechanization at Krishnapatnam on the East Coast. Concurrently, the FY25 capex also allocates funds for West Coast projects, including berth construction at Hazira and new equipment and systems at Mundra. The provided evidence does not specify an expected timeline for achieving East-West capacity parity.",
+    "stated_sufficiency": "Partial. The evidence provides historical trends for East-West cargo volume share and details of FY25 capital expenditures for eastern ports, but it does not provide an explicit timeline for achieving East-West capacity parity.",
+    "retrieved_chunk_ids": [
+      "ADANIPORTS_FY24_Q2_PPT_S020_C0000",
+      "ADANIPORTS_FY24_Q1_PPT_S020_C0000",
+      "ADANIPORTS_FY24_Q4_EC_P004_C0014",
+      "ADANIPORTS_FY24_Q4_PPT_S057_C0000",
+      "ADANIPORTS_FY24_Q2_EC_P011_C0139"
+    ],
+    "answer_relevancy": 0.0,
+    "faithfulness": 0.8095238095238095,
+    "answer_correctness": 0.5908216528549981,
+    "evidence_sufficiency_l2b": "Insufficient",
+    "forensic_diagnosis": "Model executed faithful abstention or conservative partial response due to context insufficiency; RAGAS generated low-similarity reverse question."
+  }
+]

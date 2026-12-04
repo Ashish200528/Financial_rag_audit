@@ -1,0 +1,65 @@
+[
+  {
+    "file": "RAG\\Hypergraph\\Hypergraph\\Stage6A_Financial_Hyperedge_Construction.ipynb",
+    "description": "Stage 6A Hyperedge Construction Notebook",
+    "sha256": "adf9aa8e9f8ba29a2b499dac0fa25874180f4c8f420631da76ed5213e8e83950",
+    "size_bytes": 26765,
+    "status": "FINAL"
+  },
+  {
+    "file": "RAG\\Hypergraph\\Hypergraph\\Stage6B_Financial_Hyperedge_Indexing.ipynb",
+    "description": "Stage 6B Hyperedge Indexing Notebook",
+    "sha256": "dc3bf81de0f1c2e98e95cad145fafb9a127e56a6b7dec73a68471654e296d6c2",
+    "size_bytes": 19943,
+    "status": "FINAL"
+  },
+  {
+    "file": "RAG\\Hypergraph\\Hypergraph\\run_stage6a_pipeline.py",
+    "description": "Stage 6A Standalone Hyperedge Pipeline",
+    "sha256": "229f3871679d4a3e81443a754d171ea271089813fd199943e0420b97c96b7f96",
+    "size_bytes": 15250,
+    "status": "FINAL"
+  },
+  {
+    "file": "RAG\\Hypergraph\\Hypergraph\\run_stage6b_pipeline.py",
+    "description": "Stage 6B Standalone BGE Indexing Pipeline",
+    "sha256": "05f741c24c3c5eb1a5a05b3818ce4b7e2fad324af5fd858c53e8ef8678b14a79",
+    "size_bytes": 12175,
+    "status": "FINAL"
+  },
+  {
+    "file": "RAG\\Hypergraph\\Hypergraph\\Stage6C_Full_Benchmark\\run_stage6c_full_benchmark.py",
+    "description": "Stage 6C Two-Pass Benchmark Generation Script",
+    "sha256": "905859eaabe40aa412245973886cf5488376afd3bc76af43ae3349829f10316e",
+    "size_bytes": 27954,
+    "status": "FINAL"
+  },
+  {
+    "file": "RAG\\Hypergraph\\Hypergraph\\Stage7_Layer1_Evaluation\\run_stage7a_layer1.py",
+    "description": "Stage 7A Layer 1 IR Evaluation Script",
+    "sha256": "ec7a582b81ba00111005027e8ca74147c4029823973a6c93828a6e97cb2782ef",
+    "size_bytes": 12244,
+    "status": "FINAL"
+  },
+  {
+    "file": "RAG\\Hypergraph\\Hypergraph\\Stage7_Layer2_Evaluation\\run_stage7b_layer2.py",
+    "description": "Stage 7B Layer 2 Context Evaluation Script",
+    "sha256": "d0a44930e4e009f4dafae874d1fa04e0baa1bb8d4ba4e508d5d361613787859c",
+    "size_bytes": 17591,
+    "status": "FINAL"
+  },
+  {
+    "file": "RAG\\Hypergraph\\Hypergraph\\Stage7_Layer3_Evaluation\\run_stage7c_layer3.py",
+    "description": "Stage 7C Layer 3 RAGAS Evaluation Script",
+    "sha256": "19e3db5c5a8f54c767f4215ab0bb333a00246ab89b755092a899095b60a8acfd",
+    "size_bytes": 11364,
+    "status": "FINAL"
+  },
+  {
+    "file": "RAG\\Hypergraph\\Hypergraph\\Stage7_Layer4_Evaluation\\run_stage7d_layer4.py",
+    "description": "Stage 7D Layer 4 Topology & Telemetry Script",
+    "sha256": "2dc9d623358825941e4232514cc2966ffbcc0223ca5aab57ac538d890df684ae",
+    "size_bytes": 14007,
+    "status": "FINAL"
+  }
+]

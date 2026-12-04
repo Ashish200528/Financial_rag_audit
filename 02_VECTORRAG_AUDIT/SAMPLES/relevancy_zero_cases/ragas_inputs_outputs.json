@@ -1,0 +1,176 @@
+{
+  "evaluation_methodology": "RAGAS v0.2.x Answer Relevancy (Reverse-Question Generation via Cosine Similarity)",
+  "zero_relevancy_case_sample": {
+    "question_id": "Q002",
+    "question": "What were the primary drivers behind the improvement in revenue realization per tonne during fiscal year 2024?",
+    "generated_answer": "Answer: The provided evidence does not contain information regarding the primary drivers behind the improvement in revenue realization per tonne during fiscal year 2024. While there is mention of revenue growth aligning with cargo growth for the logistics business and a reduction in billing for agri silos contracts in Q4 FY24, the specific drivers for an *improvement* in revenue realization per tonne are not detailed.\n\nEvidence Sufficiency: Insufficient. The provided evidence discusses cargo volume growth drivers and overall revenue growth in relation to cargo growth, but it does not specify the drivers for an improvement in revenue realization per tonne.\n\nSupporting Evidence: ADANIPORTS_FY24_Q4_EC_P005_C0037",
+    "ground_truth_answer": "The improvement in revenue realization was supported by a 30% jump in ports business revenue and a 19% increase in logistics business revenue during fiscal year 2024. A focus on operational efficiencies led to the domestic port EBITDA margin expanding by approximately 150 basis points to 71%, driven by better sweating of assets which increased capacity utilization from 56% in FY23 to 67% in FY24. Margin expansion in the ports business during the first half of the year was explicitly attributed to \"improved realization and operating efficiencies.\" The company's business model, focusing on end-to-end service, strategic partnerships, and leveraging its port network, was also cited as a factor yielding these results.",
+    "stated_sufficiency": "Insufficient. The provided evidence discusses cargo volume growth drivers and overall revenue growth in relation to cargo growth, but it does not specify the drivers for an improvement in revenue realization per tonne.",
+    "retrieved_chunk_ids": [
+      "ADANIPORTS_FY24_Q3_EC_P003_C0021",
+      "ADANIPORTS_FY24_Q4_PPT_S045_C0000",
+      "ADANIPORTS_FY24_Q4_PPT_S046_C0000",
+      "ADANIPORTS_FY24_Q4_EC_P005_C0037",
+      "ADANIPORTS_FY24_Q3_PPT_S041_C0000"
+    ],
+    "answer_relevancy": 0.0,
+    "faithfulness": 1.0,
+    "answer_correctness": 0.3148932793955248,
+    "evidence_sufficiency_l2b": "Insufficient",
+    "forensic_diagnosis": "Model executed faithful abstention or conservative partial response due to context insufficiency; RAGAS generated low-similarity reverse question."
+  },
+  "nonzero_relevancy_case_sample": {
+    "question_id": "Q001",
+    "question": "Beyond the significant reduction in forex losses, what were the primary drivers of your underlying operational EBITDA growth in fiscal year 2024?",
+    "gold_evidence_count": 21,
+    "gold_chunk_ids": [
+      "ADANIPORTS_Q4_CHUNK_0007",
+      "ADANIPORTS_Q2_CHUNK_0009",
+      "ADANIPORTS_Q1_CHUNK_0011",
+      "ADANIPORTS_Q2_CHUNK_0007",
+      "ADANIPORTS_Q3_CHUNK_0006"
+    ],
+    "gold_slide_ids": [
+      "ADANIPORTS-ppt_Q4-Page_23",
+      "ADANIPORTS-ppt_Q2-Page_4",
+      "ADANIPORTS-ppt_Q2-Page_26",
+      "ADANIPORTS-ppt_Q1-Page_2",
+      "ADANIPORTS-ppt_Q1-Page_4",
+      "ADANIPORTS-ppt_Q4-Page_51",
+      "ADANIPORTS-ppt_Q1-Page_37",
+      "ADANIPORTS-ppt_Q4-Page_3",
+      "ADANIPORTS-ppt_Q2-Page_3",
+      "ADANIPORTS-ppt_Q2-Page_45",
+      "ADANIPORTS-ppt_Q3-Page_4",
+      "ADANIPORTS-ppt_Q2-Page_46",
+      "ADANIPORTS-ppt_Q3-Page_3",
+      "ADANIPORTS-ppt_Q3-Page_45",
+      "ADANIPORTS-ppt_Q4-Page_2",
+      "ADANIPORTS-ppt_Q2-Page_2"
+    ],
+    "retrieved_chunk_ids": [
+      "ADANIPORTS_FY24_Q4_PPT_S051_C0000",
+      "ADANIPORTS_FY24_Q3_PPT_S026_C0000",
+      "ADANIPORTS_FY24_Q2_PPT_S024_C0000",
+      "ADANIPORTS_FY24_Q1_PPT_S037_C0000",
+      "ADANIPORTS_FY24_Q1_PPT_S024_C0000"
+    ],
+    "retrieved_chunks_detailed": [
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q4_PPT_S051_C0000",
+        "original_id": "ADANIPORTS-ppt_Q4-Page_51",
+        "score": 0.7094751858970525,
+        "is_gold_hit": true,
+        "text": "### APSEZ: Key segment wise Operating revenue & EBITDA \u2013 FY24\n\n**1. Explicit Financial Metrics & KPIs**\n*   All figures are Year-on-Year (YoY) and in INR Cr.\n\n*   **Ports Segment**\n    *   **FY23:**\n        *   Revenue: 17,304\n        *   EBIDTA: 12,039\n        *   EBIDTA (%): 70%\n    *   **FY24:**\n        *   Revenue: 20,972\n        *   EBIDTA: 14,907\n        *   EBIDTA (%): 71%\n\n*   **Logistics Segment**\n    *   **FY23:**\n        *   Revenue: 1,744\n        *   EBIDTA: 487\n        *   EBIDTA (%): 28%\n    *   **FY24:**\n        *   Revenue: 2,079\n        *   EBIDTA: 540\n        *   EBIDTA (%): 26%\n\n*   **SEZ & Port Development Segment**\n    *   **FY23:**\n        *   Revenue: 412\n        *   EBIDTA: 203\n        *   EBIDTA (%): 49%\n    *   **FY24:**\n        *   Revenue: 413\n        *   EBIDTA: 98\n        *   EBIDTA (%): 24%\n\n*   **International Ports Segment**\n    *   **FY23:**\n        *   Revenue: 1,308\n        *   EBIDTA: 107\n        *   EBIDTA (%): 8%\n    *   **FY24:**\n        *   Revenue: 3,152\n        *   EBIDTA: 339\n        *   EBIDTA (%): 11%\n\n*   **Footnote:** EBITDA excludes forex loss of INR 113 cr. in FY24 vs. forex loss of INR 1,886 cr. in FY23;\n\n**2. Visual Trend & Chart Analysis**\nThe slide presents four separate bar charts, one for each key segment: Ports, Logistics, SEZ & Port Development, and International Ports. Each chart compares financial performance for FY23 and FY24.\n\n*   **Chart Elements:**\n    *   The x-axis represents the fiscal years (FY23 and FY24).\n    *   The y-axis represents the financial value in INR Cr.\n    *   Grey bars represent Revenue.\n    *   Dark blue bars represent EBITDA.\n    *   A yellow line with data points represents the EBITDA margin (EBIDTA (%)).\n\n*   **Trends Shown:**\n    *   **Ports:** Both Revenue and EBITDA show growth from FY23 to FY24. The EBITDA margin increased slightly from 70% to 71%.\n    *   **Logistics:** Both Revenue and EBITDA show growth from FY23 to FY24. The EBITDA margin decreased from 28% to 26%.\n    *   **SEZ & Port Development:** Revenue is nearly flat between FY23 and FY24. EBITDA shows a significant decrease, and the EBITDA margin falls sharply from 49% to 24%.\n    *   **International Ports:** Both Revenue and EBITDA show significant growth from FY23 to FY24. The EBITDA margin increased from 8% to 11%.\n\n**3. Causal & Multi-Entity Relationships**\nN/A",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q4_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q4",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q4-Page_51"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q3_PPT_S026_C0000",
+        "original_id": "ADANIPORTS-ppt_Q3-Page_26",
+        "score": 0.7065446007526722,
+        "is_gold_hit": false,
+        "text": "### APSEZ: EBITDA margin expansion across both ports and logistics business\n\n**1. Explicit Financial Metrics & KPIs**\n*   **Ports EBITDA (Rs Cr)**\n    *   FY13: 1,865\n    *   FY18: 5,144\n    *   FY23: 12,039\n    *   CAGR: 20%\n*   **Logistics EBITDA (Rs Cr)**\n    *   FY18: 76\n    *   FY23: 487\n    *   CAGR: 45%\n*   **Ports EBITDA Margin %**\n    *   FY13: 68%\n    *   FY18: 70%\n    *   FY23: 70%\n*   **Logistics EBITDA Margin %**\n    *   FY18: 9%\n    *   FY23: 28%\n*   **Key Highlights from Text**\n    *   Ports EBITDA has grown at 20% CAGR during the decade.\n    *   Ports EBITDA margin expansion of 200 bps.\n    *   Logistics EBITDA has increased at CAGR of 45% during the past 5 years.\n    *   Logistics EBITDA margin expansion of 20%.\n*   **Footnote:** EBITDA is excluding forex gain/loss; Logistics segment reporting was not done during FY13.\n*   **Page Number:** 20\n\n**2. Visual Trend & Chart Analysis**\nThe slide presents four bar charts to illustrate the performance of APSEZ's Ports and Logistics businesses.\n\n*   **Ports EBITDA (Rs Cr):** This chart shows the growth of Ports EBITDA over the fiscal years FY13, FY18, and FY23. The vertical axis represents EBITDA in Rs Cr. The bars show a clear upward trend, increasing from Rs 1,865 Cr in FY13 to Rs 5,144 Cr in FY18, and further to Rs 12,039 Cr in FY23. An arrow points from the FY13 bar to the FY23 bar, indicating a 20% CAGR over this period.\n\n*   **Logistics EBITDA (Rs Cr):** This chart displays the growth of Logistics EBITDA between FY18 and FY23. The vertical axis represents EBITDA in Rs Cr. The bars show significant growth from Rs 76 Cr in FY18 to Rs 487 Cr in FY23. An arrow indicates a 45% CAGR between these two periods.\n\n*   **Ports EBITDA Margin %:** This chart tracks the Ports EBITDA margin for FY13, FY18, and FY23. The vertical axis is the margin percentage. The margin increased from 68% in FY13 to 70% in FY18, and remained stable at 70% in FY23.\n\n*   **Logistics EBITDA Margin %:** This chart shows the Logistics EBITDA margin for FY18 and FY23. The vertical axis is the margin percentage. The margin expanded significantly from 9% in FY18 to 28% in FY23.\n\n**3. Causal & Multi-Entity Relationships**\n*   Ports EBITDA has grown at 20% CAGR during the decade, with EBITDA margin expansion of 200 bps.\n*   Logistics EBITDA has increased at CAGR of 45% during past 5 years, with EBITDA margin expansion of 20%.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q3_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q3",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q3-Page_26"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q2_PPT_S024_C0000",
+        "original_id": "ADANIPORTS-ppt_Q2-Page_24",
+        "score": 0.7020382495441748,
+        "is_gold_hit": false,
+        "text": "### APSEZ: EBITDA margin expansion across both ports and logistics business\n\n**1. Explicit Financial Metrics & KPIs**\n*   **Ports Business Metrics:**\n    *   EBITDA CAGR (during the decade): 20%\n    *   EBITDA margin expansion: 200 bps\n    *   **Ports EBITDA (Rs Cr)**\n| Fiscal Year | EBITDA (Rs Cr) |\n| :--- | :--- |\n| FY13 | 1,865 |\n| FY18 | 5,144 |\n| FY23 | 12,039 |\n\n    *   **Ports EBITDA Margin %**\n| Fiscal Year | EBITDA Margin % |\n| :--- | :--- |\n| FY13 | 68% |\n| FY18 | 70% |\n| FY23 | 70% |\n\n*   **Logistics Business Metrics:**\n    *   EBITDA CAGR (during past 5 years): 45%\n    *   EBITDA margin expansion: 20%\n    *   **Logistics EBITDA (Rs Cr)**\n| Fiscal Year | EBITDA (Rs Cr) |\n| :--- | :--- |\n| FY18 | 76 |\n| FY23 | 487 |\n\n    *   **Logistics EBITDA Margin %**\n| Fiscal Year | EBITDA Margin % |\n| :--- | :--- |\n| FY18 | 9% |\n| FY23 | 28% |\n\n*   **Slide Footnotes:**\n    *   \"EBITDA is excluding forex gain/loss; Logistics segment reporting was not done during FY13\"\n\n**2. Visual Trend & Chart Analysis**\n*   **Ports EBITDA (Rs Cr):** This bar chart shows the growth of Ports EBITDA in Rupees Crore for fiscal years FY13, FY18, and FY23. The y-axis ranges from 0 to 14,000. The chart displays a consistent upward trend, starting at 1,865 in FY13, rising to 5,144 in FY18, and reaching 12,039 in FY23. An arrow indicates a 20% Compound Annual Growth Rate (CAGR) over the period.\n\n*   **Logistics EBITDA (Rs Cr):** This bar chart illustrates the growth of Logistics EBITDA in Rupees Crore for FY18 and FY23. The y-axis ranges from 0 to 600. The chart shows significant growth from 76 in FY18 to 487 in FY23. An arrow highlights a 45% CAGR over this 5-year period.\n\n*   **Ports EBITDA Margin %:** This bar chart presents the Ports EBITDA Margin as a percentage for FY13, FY18, and FY23. The y-axis ranges from 67% to 70%. The margin increased from 68% in FY13 to 70% in FY18 and remained stable at 70% in FY23.\n\n*   **Logistics EBITDA Margin %:** This bar chart shows the Logistics EBITDA Margin as a percentage for FY18 and FY23. The y-axis ranges from 0% to 30%. The chart indicates a substantial margin expansion, growing from 9% in FY18 to 28% in FY23.\n\n**3. Causal & Multi-Entity Relationships**\n*   N/A",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q2_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q2",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q2-Page_24"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S037_C0000",
+        "original_id": "ADANIPORTS-ppt_Q1-Page_37",
+        "score": 0.701997364714995,
+        "is_gold_hit": true,
+        "text": "### APSEZ: Key segment wise Operating revenue & EBITDA \u2013 Q1 FY24\n\n**1. Explicit Financial Metrics & KPIs**\n*   All figures are Year-over-Year (YoY) and in INR Cr.\n*   Slide Number: 31\n\n| Segment | Period | Revenue (INR Cr) | EBITDA (INR Cr) | EBITDA (%) |\n| :--- | :--- | :--- | :--- | :--- |\n| **Ports** | Q1 FY23 | 4,510 | 3,170 | 70% |\n| | Q1 FY24 | 4,911 | 3,524 | 72% |\n| **Logistics** | Q1 FY23 | 360 | 96 | 27% |\n| | Q1 FY24 | 507 | 142 | 28% |\n| **SEZ & Port Development** | Q1 FY23 | 16 | 6 | 39% |\n| | Q1 FY24 | 49 | 5 | 10% |\n| **International Ports** | Q1 FY23 | 153 | 14 | 9% |\n| | Q1 FY24 | 760 | 79 | 10% |\n\n*   **Footnote:** EBITDA excludes forex gain of INR 11 cr. in Q1 FY24 vs. forex loss of INR 1,201 cr. in Q1 FY23.\n\n**2. Visual Trend & Chart Analysis**\nThe slide presents four separate grouped bar charts, each representing a key business segment: Ports, Logistics, SEZ & Port Development, and International Ports.\n\nFor each chart:\n*   The x-axis displays two periods for comparison: Q1 FY23 and Q1 FY24.\n*   The y-axis represents values in INR Cr.\n*   Grey bars represent 'Revenue' and dark blue bars represent 'EBITDA'.\n*   A yellow line connecting data points above the bars shows the 'EBITDA (%)' for each period.\n\n**Visual Trends by Segment:**\n*   **Ports:** Revenue and EBITDA both increased from Q1 FY23 to Q1 FY24. The EBITDA margin also increased from 70% to 72%.\n*   **Logistics:** Revenue and EBITDA both increased from Q1 FY23 to Q1 FY24. The EBITDA margin also slightly increased from 27% to 28%.\n*   **SEZ & Port Development:** Revenue increased significantly from Q1 FY23 to Q1 FY24. However, EBITDA slightly decreased, and the EBITDA margin dropped sharply from 39% to 10%.\n*   **International Ports:** Revenue and EBITDA both showed substantial growth from Q1 FY23 to Q1 FY24. The EBITDA margin slightly increased from 9% to 10%.\n\n**3. Causal & Multi-Entity Relationships**\n*   The slide includes an explanatory note stating: \"EBITDA excludes forex gain of INR 11 cr. in Q1 FY24 vs. forex loss of INR 1,201 cr. in Q1 FY23;\". This explains the basis of the EBITDA calculation by highlighting the exclusion of foreign exchange impacts.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q1_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q1",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q1-Page_37"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S024_C0000",
+        "original_id": "ADANIPORTS-ppt_Q1-Page_24",
+        "score": 0.7017761966278449,
+        "is_gold_hit": false,
+        "text": "### APSEZ: EBITDA margin expansion across both ports and logistics business\n\n**1. Explicit Financial Metrics & KPIs**\n*   **Ports EBITDA (Rs Cr)**\n    *   FY13: 1,865\n    *   FY18: 5,144\n    *   FY23: 12,039\n    *   CAGR: 20%\n*   **Logistics EBITDA (Rs Cr)**\n    *   FY18: 76\n    *   FY23: 487\n    *   CAGR: 45%\n*   **Ports EBITDA Margin %**\n    *   FY13: 68%\n    *   FY18: 70%\n    *   FY23: 70%\n*   **Logistics EBITDA Margin %**\n    *   FY18: 9%\n    *   FY23: 28%\n*   **Summary Points:**\n    *   Ports EBITDA has grown at 20% CAGR during the decade, with EBITDA margin expansion of 200 bps.\n    *   Logistics EBITDA has increased at CAGR of 45% during past 5 years, with EBITDA margin expansion of 20%.\n*   **Footnote:** EBITDA is excluding forex gain/loss; Logistics segment reporting was not done during FY13.\n*   **Page Number:** 18\n\n**2. Visual Trend & Chart Analysis**\n*   **Chart 1: Ports EBITDA (Rs Cr)**\n    *   This is a bar chart showing Ports EBITDA in Rs Cr for the fiscal years FY13, FY18, and FY23.\n    *   The Y-axis ranges from 0 to 14,000.\n    *   The chart shows a strong upward trend, growing from 1,865 in FY13 to 5,144 in FY18, and further to 12,039 in FY23.\n    *   An upward sloping arrow indicates a 20% CAGR over the period.\n\n*   **Chart 2: Logistics EBITDA (Rs Cr)**\n    *   This is a bar chart showing Logistics EBITDA in Rs Cr for fiscal years FY18 and FY23.\n    *   The Y-axis ranges from 0 to 600.\n    *   The chart shows a significant increase from 76 in FY18 to 487 in FY23.\n    *   An upward sloping arrow indicates a 45% CAGR over the period.\n\n*   **Chart 3: Ports EBITDA Margin %**\n    *   This is a bar chart displaying the Ports EBITDA Margin percentage for FY13, FY18, and FY23.\n    *   The Y-axis ranges from 67% to 70%.\n    *   The chart shows the margin increasing from 68% in FY13 to 70% in FY18, where it remained in FY23.\n\n*   **Chart 4: Logistics EBITDA Margin %**\n    *   This is a bar chart showing the Logistics EBITDA Margin percentage for FY18 and FY23.\n    *   The Y-axis ranges from 0% to 30%.\n    *   The chart shows a substantial margin expansion from 9% in FY18 to 28% in FY23.\n\n**3. Causal & Multi-Entity Relationships**\n*   The footnote states, \"Logistics segment reporting was not done during FY13,\" which explains the absence of FY13 data for the logistics business.\n*   The slide states that \"Ports EBITDA has grown at 20% CAGR during the decade, with EBITDA margin expansion of 200 bps\".\n*   The slide also states that \"Logistics EBITDA has increased at CAGR of 45% during past 5 years, with EBITDA margin expansion of 20%\".",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q1_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q1",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q1-Page_24"
+          ]
+        }
+      }
+    ],
+    "hits_in_top5": [
+      "ADANIPORTS-ppt_Q4-Page_51",
+      "ADANIPORTS-ppt_Q1-Page_37"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 0.09523809523809523,
+    "hit_rate_at_5": 1.0,
+    "mrr_at_5": 1.0,
+    "prompt_tokens": 4458,
+    "context_tokens": 3880,
+    "output_tokens": 173,
+    "generated_answer": "The primary drivers of underlying operational EBITDA growth in fiscal year 2024, excluding forex impacts, were:\n\n*   **Ports Segment:** EBITDA increased from INR 12,039 Cr in FY23 to INR 14,907 Cr in FY24.\n*   **Logistics Segment:** EBITDA increased from INR 487 Cr in FY23 to INR 540 Cr in FY24.\n*   **International Ports Segment:** EBITDA increased from INR 107 Cr in FY23 to INR 339 Cr in FY24.\n\nEBITDA figures for FY24 and FY23 exclude forex loss of INR 113 Cr and INR 1,886 Cr, respectively.\n\nEvidence Sufficiency: Complete\nSupporting Evidence: ADANIPORTS_FY24_Q4_PPT_S051_C0000",
+    "ground_truth_answer": "Underlying operational EBITDA grew 24% year-over-year to INR 15,864 crore, driven primarily by the ports business which contributed INR 15,246 crore. The domestic ports' EBITDA margin expanded by approximately 150 basis points to 71%, a result of improved asset utilization, with capacity utilization increasing from 56% in FY23 to 67% in FY24. The logistics business contributed INR 540 crore in EBITDA, while the international ports segment's EBITDA grew from INR 107 crore to INR 339 crore. This performance was supported by a 28% year-over-year growth in operating revenue to INR 26,711 crore, which was driven by a 30% jump in the ports business and a 19% increase in the logistics business. In contrast, the SEZ & Port Development segment's EBITDA declined from INR 203 crore in FY23 to INR 98 crore in FY24.",
+    "evidence_sufficiency": "Insufficient",
+    "faithfulness": 0.9,
+    "answer_relevancy": 0.89917099190603,
+    "answer_correctness": 0.45179560161256277,
+    "bertscore_f1": 0.8665,
+    "bge_cosine_similarity": 0.8697
+  },
+  "diagnostic_summary": "In zero-relevancy cases, the model accurately declares that retrieved context does not contain the answer. The reverse-question generated by RAGAS from an abstention sentence has near-zero cosine similarity with the user question, resulting in a 0.0 score."
+}

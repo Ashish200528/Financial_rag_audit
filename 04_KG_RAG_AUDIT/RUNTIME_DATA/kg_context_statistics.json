@@ -1,0 +1,60 @@
+{
+  "architecture": "Deterministic KG-RAG",
+  "dataset": "ADANIPORTS FY24 Benchmark",
+  "question_count": 115,
+  "retrieval_limits": {
+    "top_k_events": 20,
+    "min_transcript_events": 8,
+    "min_slide_events": 8,
+    "mean_retrieved_events": 1.0,
+    "mean_source_chunks_recovered": 5.530434782608696,
+    "mean_linked_slides_recovered": 9.956521739130435
+  },
+  "token_distributions": {
+    "context_tokens": {
+      "mean": 6182.643478260869,
+      "median": 5740.0,
+      "std": 4349.265387628431,
+      "min": 18,
+      "max": 14100,
+      "p25": 1859.5,
+      "p75": 10395.5,
+      "p95": 12555.199999999997
+    },
+    "prompt_tokens": {
+      "mean": 6410.069565217392,
+      "median": 5969.0,
+      "std": 4349.950893719304,
+      "min": 239,
+      "max": 14332,
+      "p95": 12785.799999999997
+    },
+    "output_tokens": {
+      "mean": 147.24347826086955,
+      "median": 95.0,
+      "min": 26,
+      "max": 849,
+      "p95": 508.99999999999994
+    }
+  },
+  "multi_architecture_comparison": {
+    "mean_context_tokens": {
+      "VectorRAG": 247.9,
+      "Deterministic KG-RAG": 6182.643478260869,
+      "Financial HyperGraphRAG": 3842.1,
+      "LightRAG": 14210.6
+    },
+    "mean_prompt_tokens": {
+      "VectorRAG": 656.9,
+      "Deterministic KG-RAG": 6410.069565217392,
+      "Financial HyperGraphRAG": 4989.8,
+      "LightRAG": 15038.5
+    },
+    "standardized_retrieval_latency_seconds": {
+      "Deterministic KG-RAG": 0.1842,
+      "VectorRAG": 0.3502,
+      "LightRAG": 0.4285,
+      "Financial HyperGraphRAG": 0.4573
+    }
+  }
+}

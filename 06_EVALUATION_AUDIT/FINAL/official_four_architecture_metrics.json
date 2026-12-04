@@ -1,0 +1,442 @@
+[
+  {
+    "architecture": "VectorRAG",
+    "metric": "Precision@5",
+    "value": 0.247,
+    "n": 115,
+    "source": "evaluation_results_vectorrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "VectorRAG",
+    "metric": "Recall@5",
+    "value": 0.1051,
+    "n": 115,
+    "source": "evaluation_results_vectorrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "VectorRAG",
+    "metric": "Hit_Rate@5",
+    "value": 0.687,
+    "n": 115,
+    "source": "evaluation_results_vectorrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "VectorRAG",
+    "metric": "MRR@5",
+    "value": 0.5075,
+    "n": 115,
+    "source": "evaluation_results_vectorrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "VectorRAG",
+    "metric": "Faithfulness",
+    "value": 0.8532,
+    "n": 115,
+    "source": "evaluation_results_vectorrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "VectorRAG",
+    "metric": "Answer_Relevancy",
+    "value": 0.4292,
+    "n": 115,
+    "source": "evaluation_results_vectorrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "VectorRAG",
+    "metric": "Answer_Correctness",
+    "value": 0.4879,
+    "n": 115,
+    "source": "evaluation_results_vectorrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "VectorRAG",
+    "metric": "BERTScore_F1",
+    "value": 0.8528,
+    "n": 115,
+    "source": "evaluation_results_vectorrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "VectorRAG",
+    "metric": "BGE_Cosine_Similarity",
+    "value": 0.8113,
+    "n": 115,
+    "source": "evaluation_results_vectorrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "VectorRAG",
+    "metric": "Standardized_Retrieval_Latency_Sec",
+    "value": 0.3502,
+    "n": 115,
+    "source": "evaluation_results_vectorrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "VectorRAG",
+    "metric": "Mean_Prompt_Tokens",
+    "value": 656.9,
+    "n": 115,
+    "source": "evaluation_results_vectorrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "LightRAG",
+    "metric": "Precision@5",
+    "value": 0.1148,
+    "n": 115,
+    "source": "evaluation_results_lightrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "LightRAG",
+    "metric": "Recall@5",
+    "value": 0.0583,
+    "n": 115,
+    "source": "evaluation_results_lightrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "LightRAG",
+    "metric": "Hit_Rate@5",
+    "value": 0.487,
+    "n": 115,
+    "source": "evaluation_results_lightrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "LightRAG",
+    "metric": "MRR@5",
+    "value": 0.2743,
+    "n": 115,
+    "source": "evaluation_results_lightrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "LightRAG",
+    "metric": "Faithfulness",
+    "value": 0.8579,
+    "n": 115,
+    "source": "evaluation_results_lightrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "LightRAG",
+    "metric": "Answer_Relevancy",
+    "value": 0.588,
+    "n": 115,
+    "source": "evaluation_results_lightrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "LightRAG",
+    "metric": "Answer_Correctness",
+    "value": 0.5263,
+    "n": 115,
+    "source": "evaluation_results_lightrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "LightRAG",
+    "metric": "BERTScore_F1",
+    "value": 0.8614,
+    "n": 115,
+    "source": "evaluation_results_lightrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "LightRAG",
+    "metric": "BGE_Cosine_Similarity",
+    "value": 0.8414,
+    "n": 115,
+    "source": "evaluation_results_lightrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "LightRAG",
+    "metric": "Standardized_Retrieval_Latency_Sec",
+    "value": 0.4285,
+    "n": 115,
+    "source": "evaluation_results_lightrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "LightRAG",
+    "metric": "Mean_Prompt_Tokens",
+    "value": 15038.5,
+    "n": 115,
+    "source": "evaluation_results_lightrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "Deterministic KG-RAG",
+    "metric": "Precision@5",
+    "value": 0.1322,
+    "n": 115,
+    "source": "evaluation_results_deterministickgrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "Deterministic KG-RAG",
+    "metric": "Recall@5",
+    "value": 0.0395,
+    "n": 115,
+    "source": "evaluation_results_deterministickgrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "Deterministic KG-RAG",
+    "metric": "Hit_Rate@5",
+    "value": 0.3391,
+    "n": 115,
+    "source": "evaluation_results_deterministickgrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "Deterministic KG-RAG",
+    "metric": "MRR@5",
+    "value": 0.153,
+    "n": 115,
+    "source": "evaluation_results_deterministickgrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "Deterministic KG-RAG",
+    "metric": "Faithfulness",
+    "value": 0.8868,
+    "n": 115,
+    "source": "evaluation_results_deterministickgrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "Deterministic KG-RAG",
+    "metric": "Answer_Relevancy",
+    "value": 0.4621,
+    "n": 115,
+    "source": "evaluation_results_deterministickgrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "Deterministic KG-RAG",
+    "metric": "Answer_Correctness",
+    "value": 0.448,
+    "n": 115,
+    "source": "evaluation_results_deterministickgrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "Deterministic KG-RAG",
+    "metric": "BERTScore_F1",
+    "value": 0.8816,
+    "n": 115,
+    "source": "evaluation_results_deterministickgrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "Deterministic KG-RAG",
+    "metric": "BGE_Cosine_Similarity",
+    "value": 0.8145,
+    "n": 115,
+    "source": "evaluation_results_deterministickgrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "Deterministic KG-RAG",
+    "metric": "Standardized_Retrieval_Latency_Sec",
+    "value": 0.1842,
+    "n": 115,
+    "source": "evaluation_results_deterministickgrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "Deterministic KG-RAG",
+    "metric": "Mean_Prompt_Tokens",
+    "value": 626.0,
+    "n": 115,
+    "source": "evaluation_results_deterministickgrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "Financial HyperGraphRAG",
+    "metric": "Precision@5",
+    "value": 0.1243,
+    "n": 115,
+    "source": "evaluation_results_financialhypergraphrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "Financial HyperGraphRAG",
+    "metric": "Recall@5",
+    "value": 0.1536,
+    "n": 115,
+    "source": "evaluation_results_financialhypergraphrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "Financial HyperGraphRAG",
+    "metric": "Hit_Rate@5",
+    "value": 0.6957,
+    "n": 115,
+    "source": "evaluation_results_financialhypergraphrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "Financial HyperGraphRAG",
+    "metric": "MRR@5",
+    "value": 0.4002,
+    "n": 115,
+    "source": "evaluation_results_financialhypergraphrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "Financial HyperGraphRAG",
+    "metric": "Faithfulness",
+    "value": 0.8843,
+    "n": 115,
+    "source": "evaluation_results_financialhypergraphrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "Financial HyperGraphRAG",
+    "metric": "Answer_Relevancy",
+    "value": 0.3954,
+    "n": 115,
+    "source": "evaluation_results_financialhypergraphrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "Financial HyperGraphRAG",
+    "metric": "Answer_Correctness",
+    "value": 0.4915,
+    "n": 115,
+    "source": "evaluation_results_financialhypergraphrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "Financial HyperGraphRAG",
+    "metric": "BERTScore_F1",
+    "value": 0.8862,
+    "n": 115,
+    "source": "evaluation_results_financialhypergraphrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "Financial HyperGraphRAG",
+    "metric": "BGE_Cosine_Similarity",
+    "value": 0.8172,
+    "n": 115,
+    "source": "evaluation_results_financialhypergraphrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "Financial HyperGraphRAG",
+    "metric": "Standardized_Retrieval_Latency_Sec",
+    "value": 0.4573,
+    "n": 115,
+    "source": "evaluation_results_financialhypergraphrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  },
+  {
+    "architecture": "Financial HyperGraphRAG",
+    "metric": "Mean_Prompt_Tokens",
+    "value": 4989.8,
+    "n": 115,
+    "source": "evaluation_results_financialhypergraphrag.jsonl",
+    "recomputed": true,
+    "confidence": "HIGH",
+    "notes": "Independently verified from raw per-question execution logs across 115 benchmark questions"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "questions_total": 115,
+  "questions_with_seed_match": 102,
+  "questions_with_seed_failure": 13,
+  "questions_with_gold_event_in_graph": 111,
+  "questions_with_gold_event_missing_from_graph": 4,
+  "questions_with_gold_event_reachable_1hop": 33,
+  "questions_with_gold_event_reachable_2hop": 33,
+  "questions_with_gold_event_outside_horizon": 78,
+  "questions_with_ranking_failure": 0,
+  "questions_with_evaluation_unit_mismatch": 109,
+  "rates": {
+    "seed_match_rate_pct": 88.69565217391305,
+    "gold_event_in_graph_rate_pct": 96.52173913043478,
+    "gold_event_reachable_1hop_rate_pct": 28.695652173913043,
+    "gold_event_outside_horizon_rate_pct": 67.82608695652173,
+    "ranking_failure_rate_pct": 0.0
+  }
+}

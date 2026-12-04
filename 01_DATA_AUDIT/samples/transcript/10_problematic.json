@@ -1,0 +1,208 @@
+[
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P003_C0000",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_EC",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "earnings_call",
+      "speaker": "Moderator",
+      "topic": "Conference Call Introduction and Logistics",
+      "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0000",
+      "source_lineage": [
+        "ADANIPORTS-tran_Q1-p3-s1",
+        "ADANIPORTS-tran_Q1-p3-s2",
+        "ADANIPORTS-tran_Q1-p3-s3",
+        "ADANIPORTS-tran_Q1-p3-s4"
+      ],
+      "linked_slide_ids": []
+    },
+    "text": "Ladies and gentlemen, good day and welcome to the Adani Ports & SEZ Limited Q1 FY2023 Earnings Conference Call hosted by ICICI Securities. As a reminder, all participant lines will be in listen-only mode, and there will be an opportunity for you to ask questions after the presentation concludes. Should you need assistance during the conference call, please signal an operator by pressing \u2018*\u2019 then \u20180\u2019 on your touchtone phone. Please note that this conference is being recorded.",
+    "audit_issue": "Procedural noise / greeting chunk retained in corpus without filtering."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P003_C0001",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_EC",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "earnings_call",
+      "speaker": "Moderator",
+      "topic": "Handover to Moderator",
+      "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0001",
+      "source_lineage": [
+        "ADANIPORTS-tran_Q1-p3-s5",
+        "ADANIPORTS-tran_Q1-p3-s6"
+      ],
+      "linked_slide_ids": []
+    },
+    "text": "I now hand the conference over to Mr. Mohit Kumar from ICICI Securities. Thank you and over to you, sir.",
+    "audit_issue": "Procedural noise / greeting chunk retained in corpus without filtering."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P003_C0002",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_EC",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "earnings_call",
+      "speaker": "Mohit Kumar",
+      "topic": "Introduction and Welcome",
+      "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0002",
+      "source_lineage": [
+        "ADANIPORTS-tran_Q1-p3-s7",
+        "ADANIPORTS-tran_Q1-p3-s8"
+      ],
+      "linked_slide_ids": []
+    },
+    "text": "Thank you Aman. I welcome you all to the Q1 FY2024 Earnings Con Call of Adani Port & SEZ.",
+    "audit_issue": "Procedural noise / greeting chunk retained in corpus without filtering."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P003_C0005",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_EC",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "earnings_call",
+      "speaker": "Charanjit Singh",
+      "topic": "Welcome and Introduction",
+      "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0005",
+      "source_lineage": [
+        "ADANIPORTS-tran_Q1-p3-s13"
+      ],
+      "linked_slide_ids": []
+    },
+    "text": "Thank you Mohit and good evening, everyone and warm welcome and thanks for taking out the time to join our call.",
+    "audit_issue": "Procedural noise / greeting chunk retained in corpus without filtering."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P003_C0009",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_EC",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "earnings_call",
+      "speaker": "Karan Adani",
+      "topic": "Introduction",
+      "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0009",
+      "source_lineage": [
+        "ADANIPORTS-tran_Q1-p3-s19",
+        "ADANIPORTS-tran_Q1-p3-s20"
+      ],
+      "linked_slide_ids": [
+        "ADANIPORTS-ppt_Q1-Page_55",
+        "ADANIPORTS-ppt_Q1-Page_53",
+        "ADANIPORTS-ppt_Q1-Page_2",
+        "ADANIPORTS-ppt_Q1-Page_27"
+      ]
+    },
+    "text": "Thank you Charanjit. Good evening, everybody and welcome to the Q1 FY2024 conference call to discuss the operational and financial performance of APSEZ.",
+    "audit_issue": "Procedural noise / greeting chunk retained in corpus without filtering."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P004_C0017",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_EC",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "earnings_call",
+      "speaker": "Karan Adani",
+      "topic": "Closing",
+      "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0017",
+      "source_lineage": [
+        "ADANIPORTS-tran_Q1-p4-s20"
+      ],
+      "linked_slide_ids": []
+    },
+    "text": "We can now open the forum for Q&A.",
+    "audit_issue": "Extremely short chunk (<40 chars), lack of substantive context or conversational fragment."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P004_C0018",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_EC",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "earnings_call",
+      "speaker": "Moderator",
+      "topic": "General Commentary",
+      "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0018",
+      "source_lineage": [
+        "ADANIPORTS-tran_Q1-p4-s21",
+        "ADANIPORTS-tran_Q1-p4-s22",
+        "ADANIPORTS-tran_Q1-p4-s23",
+        "ADANIPORTS-tran_Q1-p4-s24"
+      ],
+      "linked_slide_ids": []
+    },
+    "text": "Thank you very much. We will now begin the question-and-answer session. The first question is from the line of Sumit Kishore from Axis Capital. Please go ahead.",
+    "audit_issue": "Procedural noise / greeting chunk retained in corpus without filtering."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P005_C0026",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_EC",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "earnings_call",
+      "speaker": "Karan Adani",
+      "topic": "General Commentary",
+      "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0026",
+      "source_lineage": [
+        "ADANIPORTS-tran_Q1-p5-s9"
+      ],
+      "linked_slide_ids": [
+        "ADANIPORTS-ppt_Q1-Page_53"
+      ]
+    },
+    "text": "Yes, that is right.",
+    "audit_issue": "Extremely short chunk (<40 chars), lack of substantive context or conversational fragment."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P005_C0028",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_EC",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "earnings_call",
+      "speaker": "Karan Adani",
+      "topic": "General Commentary",
+      "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0028",
+      "source_lineage": [
+        "ADANIPORTS-tran_Q1-p5-s11"
+      ],
+      "linked_slide_ids": []
+    },
+    "text": "That is right to conclude.",
+    "audit_issue": "Extremely short chunk (<40 chars), lack of substantive context or conversational fragment."
+  },
+  {
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P005_C0029",
+    "metadata": {
+      "doc_id": "ADANIPORTS_FY24_Q1_EC",
+      "company": "ADANIPORTS",
+      "year": "FY24",
+      "quarter": "Q1",
+      "document_type": "earnings_call",
+      "speaker": "Sumit Kishore",
+      "topic": "General Commentary",
+      "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0029",
+      "source_lineage": [
+        "ADANIPORTS-tran_Q1-p5-s12"
+      ],
+      "linked_slide_ids": []
+    },
+    "text": "Thank you and wish you all the best.",
+    "audit_issue": "Extremely short chunk (<40 chars), lack of substantive context or conversational fragment."
+  }
+]

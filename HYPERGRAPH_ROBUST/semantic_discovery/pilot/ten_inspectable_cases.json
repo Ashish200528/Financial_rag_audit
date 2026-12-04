@@ -1,0 +1,468 @@
+[
+ {
+  "candidate_key": "H2:6af0cf84fa1ac34a",
+  "pilot_category": "H2_full_year_4q",
+  "relation_type": "H2_TEMPORAL_TRAJECTORY",
+  "canonical_metric": "capex",
+  "canonical_entity": "<none>",
+  "dimension": null,
+  "quarters": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4"
+  ],
+  "members": [
+   {
+    "event_id": "RAW_EVENT_000023",
+    "modality": "transcript",
+    "quarter": "Q1",
+    "raw_metric": "capex",
+    "raw_entities": [],
+    "value": null,
+    "unit": "UNKNOWN",
+    "source_id": "ADANIPORTS_FY24_Q1_EC_P005_C0022",
+    "desc": "The capital expenditure (capex) guidance for this year already accounts for 5 million square feet. For the remaining area, a ballpark figure of Rs.1800 to 2000 "
+   },
+   {
+    "event_id": "RAW_EVENT_000111",
+    "modality": "transcript",
+    "quarter": "Q1",
+    "raw_metric": "capex",
+    "raw_entities": [],
+    "value": 4500.0,
+    "unit": "crores",
+    "source_id": "ADANIPORTS_FY24_Q1_EC_P013_C0113",
+    "desc": "A question was raised to clarify if there are new elements building into the capex guidance or if it represents the same capital allocation previously discussed"
+   },
+   {
+    "event_id": "RAW_EVENT_000181",
+    "modality": "transcript",
+    "quarter": "Q2",
+    "raw_metric": "capex",
+    "raw_entities": [],
+    "value": null,
+    "unit": "UNKNOWN",
+    "source_id": "ADANIPORTS_FY24_Q2_EC_P005_C0036",
+    "desc": "An inquiry was made regarding a potential revision to the full year FY '24 capex guidance of INR45 billion, noting that the first half capex was approximately I"
+   },
+   {
+    "event_id": "RAW_EVENT_000240",
+    "modality": "transcript",
+    "quarter": "Q2",
+    "raw_metric": "capex",
+    "raw_entities": [],
+    "value": null,
+    "unit": "UNKNOWN",
+    "source_id": "ADANIPORTS_FY24_Q2_EC_P010_C0111",
+    "desc": "Advances of capital expenditure (capex) have come down drastically."
+   },
+   {
+    "event_id": "RAW_EVENT_000243",
+    "modality": "transcript",
+    "quarter": "Q2",
+    "raw_metric": "capex",
+    "raw_entities": [],
+    "value": null,
+    "unit": "UNKNOWN",
+    "source_id": "ADANIPORTS_FY24_Q2_EC_P010_C0113",
+    "desc": "A question was asked regarding the full-year capital expenditure (capex) guidance on a consolidated basis for the current year."
+   },
+   {
+    "event_id": "RAW_EVENT_000329",
+    "modality": "transcript",
+    "quarter": "Q3",
+    "raw_metric": "capex",
+    "raw_entities": [],
+    "value": null,
+    "unit": "UNKNOWN",
+    "source_id": "ADANIPORTS_FY24_Q3_EC_P004_C0038",
+    "desc": "Question on how to think about capex (organic, inorganic, within India, outside India) over the next 12 months."
+   },
+   {
+    "event_id": "RAW_EVENT_000357",
+    "modality": "transcript",
+    "quarter": "Q3",
+    "raw_metric": "capex",
+    "raw_entities": [],
+    "value": null,
+    "unit": "UNKNOWN",
+    "source_id": "ADANIPORTS_FY24_Q3_EC_P007_C0070",
+    "desc": "A question was posed regarding the capital expenditure (capex) guidance for the current year."
+   },
+   {
+    "event_id": "RAW_EVENT_000388",
+    "modality": "transcript",
+    "quarter": "Q3",
+    "raw_metric": "capex",
+    "raw_entities": [],
+    "value": null,
+    "unit": "UNKNOWN",
+    "source_id": "ADANIPORTS_FY24_Q3_EC_P010_C0116",
+    "desc": "The overall logistics business's EBITDA and the value of the company are not reflecting the amount of capex being spent."
+   },
+   {
+    "event_id": "RAW_EVENT_000440",
+    "modality": "transcript",
+    "quarter": "Q4",
+    "raw_metric": "capex",
+    "raw_entities": [],
+    "value": null,
+    "unit": "UNKNOWN",
+    "source_id": "ADANIPORTS_FY24_Q4_EC_P004_C0026",
+    "desc": "An inquiry was made regarding the capital expenditure (capex) guided for FY '25, specifically asking for elaboration on the key areas for this capex spending."
+   }
+  ]
+ },
+ {
+  "candidate_key": "H2:3822d6f4b13a68df",
+  "pilot_category": "H2_multi_entity_high_risk",
+  "relation_type": "H2_TEMPORAL_TRAJECTORY",
+  "canonical_metric": "agrisilo capacity",
+  "canonical_entity": "apsez",
+  "dimension": null,
+  "quarters": [
+   "Q3",
+   "Q4"
+  ],
+  "members": [
+   {
+    "event_id": "RAW_EVENT_PPT_000254",
+    "modality": "presentation",
+    "quarter": "Q3",
+    "raw_metric": "Agrisilo capacity",
+    "raw_entities": [
+     "APSEZ",
+     "Samstipur Agrisilos",
+     "Darbangha Agrisilos"
+    ],
+    "value": 1.2,
+    "unit": "mmt",
+    "source_id": "ADANIPORTS-ppt_Q3-Page_29",
+    "desc": "APSEZ's total Agrisilo capacity is estimated to reach 1.2 MMT by the end of FY24 with the addition of Samstipur and Darbangha Agrisilos."
+   },
+   {
+    "event_id": "RAW_EVENT_PPT_000405",
+    "modality": "presentation",
+    "quarter": "Q4",
+    "raw_metric": "Agrisilo capacity",
+    "raw_entities": [
+     "APSEZ",
+     "Samastipur",
+     "Darbhanga"
+    ],
+    "value": 1.2,
+    "unit": "mmt",
+    "source_id": "ADANIPORTS-ppt_Q4-Page_32",
+    "desc": "APSEZ's total Agrisilo capacity increased to 1.2 MMT with the addition of Samastipur and Darbhanga agrisilos."
+   }
+  ]
+ },
+ {
+  "candidate_key": "H2:e6f3f9215d576f18",
+  "pilot_category": "H2_multi_entity_high_risk",
+  "relation_type": "H2_TEMPORAL_TRAJECTORY",
+  "canonical_metric": "award",
+  "canonical_entity": "aictpl",
+  "dimension": null,
+  "quarters": [
+   "Q2",
+   "Q3"
+  ],
+  "members": [
+   {
+    "event_id": "RAW_EVENT_PPT_000131",
+    "modality": "presentation",
+    "quarter": "Q2",
+    "raw_metric": "awards",
+    "raw_entities": [
+     "AICTPL",
+     "Maritime Awards"
+    ],
+    "value": null,
+    "unit": "count",
+    "source_id": "ADANIPORTS-ppt_Q2-Page_30",
+    "desc": "AICTPL won two awards at the 7th Edition of Maritime Awards."
+   },
+   {
+    "event_id": "RAW_EVENT_PPT_000274",
+    "modality": "presentation",
+    "quarter": "Q3",
+    "raw_metric": "awards",
+    "raw_entities": [
+     "AICTPL"
+    ],
+    "value": null,
+    "unit": "count",
+    "source_id": "ADANIPORTS-ppt_Q3-Page_33",
+    "desc": "AICTPL won two awards."
+   }
+  ]
+ },
+ {
+  "candidate_key": "H2:99c2ed837cc6493d",
+  "pilot_category": "H2_generic_or_empty_entity",
+  "relation_type": "H2_TEMPORAL_TRAJECTORY",
+  "canonical_metric": "afto rake",
+  "canonical_entity": "<none>",
+  "dimension": null,
+  "quarters": [
+   "Q1",
+   "Q2"
+  ],
+  "members": [
+   {
+    "event_id": "RAW_EVENT_PPT_000018",
+    "modality": "presentation",
+    "quarter": "Q1",
+    "raw_metric": "AFTO rakes",
+    "raw_entities": [],
+    "value": 3.0,
+    "unit": "UNKNOWN",
+    "source_id": "ADANIPORTS-ppt_Q1-Page_27",
+    "desc": "A total of 95 rakes were operated during Q1 FY24, comprising 43 Container, 42 GPWIS, 7 Agri, and 3 AFTO rakes."
+   },
+   {
+    "event_id": "RAW_EVENT_PPT_000113",
+    "modality": "presentation",
+    "quarter": "Q2",
+    "raw_metric": "AFTO rakes",
+    "raw_entities": [],
+    "value": 3.0,
+    "unit": "rakes",
+    "source_id": "ADANIPORTS-ppt_Q2-Page_27",
+    "desc": "Total Rakes were 104 at the end of H1, comprising 50 Container, 44 GPWIS, 7 Agri, and 3 AFTO rakes."
+   }
+  ]
+ },
+ {
+  "candidate_key": "H2:db53a36a274b8e0a",
+  "pilot_category": "H2_clean_2q",
+  "relation_type": "H2_TEMPORAL_TRAJECTORY",
+  "canonical_metric": "afto rake",
+  "canonical_entity": "apsez",
+  "dimension": null,
+  "quarters": [
+   "Q3",
+   "Q4"
+  ],
+  "members": [
+   {
+    "event_id": "RAW_EVENT_PPT_000249",
+    "modality": "presentation",
+    "quarter": "Q3",
+    "raw_metric": "AFTO rakes",
+    "raw_entities": [
+     "APSEZ"
+    ],
+    "value": 3.0,
+    "unit": "UNKNOWN",
+    "source_id": "ADANIPORTS-ppt_Q3-Page_29",
+    "desc": "APSEZ's total rakes count increased to 116, comprising 55 container rakes, 51 GPWIS rakes, 7 Agri rakes, and 3 AFTO rakes."
+   },
+   {
+    "event_id": "RAW_EVENT_PPT_000401",
+    "modality": "presentation",
+    "quarter": "Q4",
+    "raw_metric": "AFTO rakes",
+    "raw_entities": [
+     "APSEZ"
+    ],
+    "value": 3.0,
+    "unit": "rakes",
+    "source_id": "ADANIPORTS-ppt_Q4-Page_32",
+    "desc": "APSEZ's total rakes count increased to 127 in FY24 from 93 as of FY23 end. The breakdown includes 63 container rakes, 54 GPWIS rakes, 7 Agri rakes, and 3 AFTO r"
+   }
+  ]
+ },
+ {
+  "candidate_key": "H3:63e15cafb833496f",
+  "pilot_category": "H3_entity_dimension",
+  "relation_type": "H3_ENTITY_DIMENSION_TRAJECTORY",
+  "canonical_metric": "afto rake",
+  "canonical_entity": "<none>",
+  "dimension": "operations",
+  "quarters": [
+   "Q1",
+   "Q2"
+  ],
+  "members": [
+   {
+    "event_id": "RAW_EVENT_PPT_000018",
+    "modality": "presentation",
+    "quarter": "Q1",
+    "raw_metric": "AFTO rakes",
+    "raw_entities": [],
+    "value": 3.0,
+    "unit": "UNKNOWN",
+    "source_id": "ADANIPORTS-ppt_Q1-Page_27",
+    "desc": "A total of 95 rakes were operated during Q1 FY24, comprising 43 Container, 42 GPWIS, 7 Agri, and 3 AFTO rakes."
+   },
+   {
+    "event_id": "RAW_EVENT_PPT_000113",
+    "modality": "presentation",
+    "quarter": "Q2",
+    "raw_metric": "AFTO rakes",
+    "raw_entities": [],
+    "value": 3.0,
+    "unit": "rakes",
+    "source_id": "ADANIPORTS-ppt_Q2-Page_27",
+    "desc": "Total Rakes were 104 at the end of H1, comprising 50 Container, 44 GPWIS, 7 Agri, and 3 AFTO rakes."
+   }
+  ]
+ },
+ {
+  "candidate_key": "H1:86ad4dd40a69ad69",
+  "pilot_category": "H1_accepted",
+  "relation_type": "H1_SAME_FINANCIAL_FACT",
+  "canonical_metric": "cargo volume",
+  "canonical_entity": "apsez",
+  "dimension": null,
+  "quarters": null,
+  "members": [
+   {
+    "event_id": "RAW_EVENT_000134",
+    "modality": "transcript",
+    "quarter": "Q2",
+    "raw_metric": "cargo volumes",
+    "raw_entities": [
+     "APSEZ"
+    ],
+    "value": null,
+    "unit": "UNKNOWN",
+    "source_id": "ADANIPORTS_FY24_Q2_EC_P002_C0007",
+    "desc": "APSEZ delivered its strongest ever half yearly result with record cargo volumes, revenue and EBITDA."
+   },
+   {
+    "event_id": "RAW_EVENT_PPT_000103",
+    "modality": "presentation",
+    "quarter": "Q2",
+    "raw_metric": "Cargo Volumes",
+    "raw_entities": [
+     "APSEZ"
+    ],
+    "value": 200.0,
+    "unit": "mmt",
+    "source_id": "ADANIPORTS-ppt_Q2-Page_26",
+    "desc": "APSEZ crossed 200 MMT mark volumes within six-months."
+   }
+  ]
+ },
+ {
+  "candidate_key": "H1:ab1341c18c98ba38",
+  "pilot_category": "H1_semantic_variant_rejected",
+  "relation_type": "H1_SAME_FINANCIAL_FACT",
+  "canonical_metric": null,
+  "canonical_entity": null,
+  "dimension": null,
+  "quarters": null,
+  "members": [
+   {
+    "event_id": "RAW_EVENT_000005",
+    "modality": "transcript",
+    "quarter": "Q1",
+    "raw_metric": null,
+    "raw_entities": [
+     "ports business"
+    ],
+    "value": null,
+    "unit": "UNKNOWN",
+    "source_id": "ADANIPORTS_FY24_Q1_EC_P004_C0012",
+    "desc": "The ports business achieved a record cargo throughput of 101.4 million metric tonnes, reflecting a 12% year on year growth."
+   },
+   {
+    "event_id": "RAW_EVENT_PPT_000047",
+    "modality": "presentation",
+    "quarter": "Q1",
+    "raw_metric": null,
+    "raw_entities": [],
+    "value": null,
+    "unit": "UNKNOWN",
+    "source_id": "ADANIPORTS-ppt_Q1-Page_50",
+    "desc": "Dry cargo volume increased from 5.6 MMT in Q1 FY23 to 6.3 MMT in Q1 FY24."
+   }
+  ]
+ },
+ {
+  "candidate_key": "H1:0cabf1d5442ab321",
+  "pilot_category": "H1_semantic_variant_rejected",
+  "relation_type": "H1_SAME_FINANCIAL_FACT",
+  "canonical_metric": null,
+  "canonical_entity": null,
+  "dimension": null,
+  "quarters": null,
+  "members": [
+   {
+    "event_id": "RAW_EVENT_000006",
+    "modality": "transcript",
+    "quarter": "Q1",
+    "raw_metric": null,
+    "raw_entities": [
+     "India"
+    ],
+    "value": null,
+    "unit": "UNKNOWN",
+    "source_id": "ADANIPORTS_FY24_Q1_EC_P004_C0012",
+    "desc": "Within India, cargo volumes grew by 8%, which is around three times the country's cargo growth rate for the quarter."
+   },
+   {
+    "event_id": "RAW_EVENT_PPT_000047",
+    "modality": "presentation",
+    "quarter": "Q1",
+    "raw_metric": null,
+    "raw_entities": [],
+    "value": null,
+    "unit": "UNKNOWN",
+    "source_id": "ADANIPORTS-ppt_Q1-Page_50",
+    "desc": "Dry cargo volume increased from 5.6 MMT in Q1 FY23 to 6.3 MMT in Q1 FY24."
+   }
+  ]
+ },
+ {
+  "candidate_key": "H2:cb12727b680bf913",
+  "pilot_category": "H2_metric_semantic_variant_context",
+  "relation_type": "H2_TEMPORAL_TRAJECTORY",
+  "canonical_metric": "container volume",
+  "canonical_entity": "<none>",
+  "dimension": null,
+  "quarters": [
+   "Q2",
+   "Q3"
+  ],
+  "members": [
+   {
+    "event_id": "RAW_EVENT_000251",
+    "modality": "transcript",
+    "quarter": "Q2",
+    "raw_metric": "container volumes",
+    "raw_entities": [],
+    "value": null,
+    "unit": "UNKNOWN",
+    "source_id": "ADANIPORTS_FY24_Q2_EC_P010_C0121",
+    "desc": "An analyst's question regarding the outlook for key cargo categories, specifically container volumes, for calendar year '24."
+   },
+   {
+    "event_id": "RAW_EVENT_000252",
+    "modality": "transcript",
+    "quarter": "Q2",
+    "raw_metric": "container volumes",
+    "raw_entities": [],
+    "value": null,
+    "unit": "UNKNOWN",
+    "source_id": "ADANIPORTS_FY24_Q2_EC_P010_C0121",
+    "desc": "An analyst's observation about the general perception that container volumes are likely to be subdued due to challenges in global trade and a probable slowdown "
+   },
+   {
+    "event_id": "RAW_EVENT_000403",
+    "modality": "transcript",
+    "quarter": "Q3",
+    "raw_metric": "container volume",
+    "raw_entities": [],
+    "value": null,
+    "unit": "UNKNOWN",
+    "source_id": "ADANIPORTS_FY24_Q3_EC_P011_C0134",
+    "desc": "10% of the total container volume moves through a specific route, and while not the full 10% will be impacted, a part of it can be impacted."
+   }
+  ]
+ }
+]

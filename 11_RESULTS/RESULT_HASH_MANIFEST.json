@@ -1,0 +1,79 @@
+[
+  {
+    "file": "evaluation_results_vectorrag.jsonl",
+    "original_path": "Final results\\ADANIPORTS\\evaluation_results_vectorrag.jsonl",
+    "description": "VectorRAG Master 115 Evaluation Records",
+    "sha256": "9dcf526605e0195e6a33066627412b6d3eb3e83b8242c25d51b92f080a24fb45",
+    "size_bytes": 176912
+  },
+  {
+    "file": "evaluation_results_lightrag.jsonl",
+    "original_path": "Final results\\ADANIPORTS\\evaluation_results_lightrag.jsonl",
+    "description": "LightRAG Master 115 Evaluation Records",
+    "sha256": "bf2c0e6416ab0a0ae285838cc859bca44709bfc24f56a779f59e1f18036edd05",
+    "size_bytes": 195102
+  },
+  {
+    "file": "evaluation_results_kgrag.jsonl",
+    "original_path": "Final results\\ADANIPORTS\\evaluation_results_kgrag.jsonl",
+    "description": "Deterministic KG-RAG Master 115 Evaluation Records",
+    "sha256": "c64982c0ca55c758e9200aa543ecba8d2288c7b2902f6e101b249292c0d56bea",
+    "size_bytes": 95311
+  },
+  {
+    "file": "evaluation_results_hypergraphrag.jsonl",
+    "original_path": "Final results\\ADANIPORTS\\evaluation_results_hypergraphrag.jsonl",
+    "description": "Financial HyperGraphRAG Master 115 Evaluation Records",
+    "sha256": "5a5182602bd940ea2e475bbc75d099d8044737f8343df863c1d680dc8be2bb0d",
+    "size_bytes": 123242
+  },
+  {
+    "file": "system_outputs_vectorrag.jsonl",
+    "original_path": "Final results\\ADANIPORTS\\system_outputs_vectorrag.jsonl",
+    "description": "VectorRAG 115 Generated System Outputs",
+    "sha256": "9698194223960d0e383f4912fbc24e5c74adc2c55d55bda9c11b0ae22ede9554",
+    "size_bytes": 282913
+  },
+  {
+    "file": "system_outputs_lightrag.jsonl",
+    "original_path": "Final results\\ADANIPORTS\\system_outputs_lightrag.jsonl",
+    "description": "LightRAG 115 Generated System Outputs",
+    "sha256": "46083b3f587588793135fdfa7a3128013b605c0122bca78e4c0ead158d163291",
+    "size_bytes": 19797660
+  },
+  {
+    "file": "system_outputs_kgrag.jsonl",
+    "original_path": "Final results\\ADANIPORTS\\system_outputs_kgrag.jsonl",
+    "description": "Deterministic KG-RAG 115 Generated System Outputs",
+    "sha256": "27ca8a144c01032bf332d1f2724de11ae1115839e07209866c753e4d545fef8e",
+    "size_bytes": 2809016
+  },
+  {
+    "file": "system_outputs_hypergraphrag.jsonl",
+    "original_path": "Final results\\ADANIPORTS\\system_outputs_hypergraphrag.jsonl",
+    "description": "Financial HyperGraphRAG 115 Generated System Outputs",
+    "sha256": "eee2fba0d10823a9752becaa32b77f3b59693c966c834f985cba11c6fcdad18c",
+    "size_bytes": 175713
+  },
+  {
+    "file": "official_four_architecture_metrics.json",
+    "original_path": "EVALUATION_AUDIT\\FINAL\\official_four_architecture_metrics.json",
+    "description": "Authoritative 4-Architecture Evaluation Metrics JSON",
+    "sha256": "629309d648a99f7e973fe7b81a873dfc9767ee487726cf1162165490d294378e",
+    "size_bytes": 14923
+  },
+  {
+    "file": "official_four_architecture_metrics.csv",
+    "original_path": "EVALUATION_AUDIT\\FINAL\\official_four_architecture_metrics.csv",
+    "description": "Authoritative 4-Architecture Evaluation Metrics CSV",
+    "sha256": "76c49327924dbb43f7d85769ec93f53e1306acc75350c82e5f1c18154b4c8cb9",
+    "size_bytes": 8208
+  },
+  {
+    "file": "12_recomputed_results.json",
+    "original_path": "EVALUATION_AUDIT\\12_recomputed_results.json",
+    "description": "Independently Recomputed Metrics & Paired Statistical Tests",
+    "sha256": "df045c720d178cfcc5f77dc071336202d6e0bd9d9793c68503aac505e8fb3d00",
+    "size_bytes": 11394
+  }
+]

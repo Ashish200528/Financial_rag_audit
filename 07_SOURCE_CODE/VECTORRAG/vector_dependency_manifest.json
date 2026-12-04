@@ -1,0 +1,16 @@
+[
+  {
+    "file": "RAG\\ADANIPORTS\\Vector Rag Pipeline (Gemini).ipynb",
+    "description": "Vector Rag Pipeline Notebook",
+    "sha256": "c0f6d2e0fb2665e79a68c06ee69ac15a0d2a7c91288cbb70c3564230575363cd",
+    "size_bytes": 1307453,
+    "status": "FINAL"
+  },
+  {
+    "file": "RAG\\ADANIPORTS\\Embedding_generation.ipynb",
+    "description": "Embedding Generation Notebook",
+    "sha256": "1bfee9d43c7170a563ea2c526ec4647e14a2c7e159a46c4f3d8cf53e3a1e8f9e",
+    "size_bytes": 73919,
+    "status": "FINAL"
+  }
+]

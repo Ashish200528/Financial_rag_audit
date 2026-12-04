@@ -1,0 +1,44 @@
+[
+  {
+    "file": "RAG\\LightRAG\\examples\\corpus\\LightRAG Evaluation (Layer 1).ipynb",
+    "description": "LightRAG Pipeline & Evaluation Notebook",
+    "sha256": "c9809703ec269f87fd17c45057a24a920a815b12988b3983832835be336f97b5",
+    "size_bytes": 557325,
+    "status": "FINAL"
+  },
+  {
+    "file": "RAG\\LightRAG\\lightrag\\lightrag.py",
+    "description": "Core LightRAG Class Implementation",
+    "sha256": "dffa8abd0620c3a96f3f54ff0223135208429cbebbc926db6300c7541ddb2702",
+    "size_bytes": 202297,
+    "status": "FINAL"
+  },
+  {
+    "file": "RAG\\LightRAG\\lightrag\\operate.py",
+    "description": "LightRAG Graph & Retrieval Operations",
+    "sha256": "8940bb8705120b3d58b8cf4b04d7997c7ce1ff91723957496b5e7c775014254c",
+    "size_bytes": 244474,
+    "status": "FINAL"
+  },
+  {
+    "file": "RAG\\LightRAG\\lightrag\\utils.py",
+    "description": "LightRAG Helper Utilities",
+    "sha256": "2adc7c0ea60201e2aee9740c5356473567bae7ecde67a3601cee1c6fd844bcc0",
+    "size_bytes": 203921,
+    "status": "FINAL"
+  },
+  {
+    "file": "RAG\\LightRAG\\lightrag\\base.py",
+    "description": "LightRAG Base Classes & Schemas",
+    "sha256": "2d3e53bd409123a7dfeb1e1a0e67e7ec57429804fe8ccca6d905a481b53a37bd",
+    "size_bytes": 38651,
+    "status": "FINAL"
+  },
+  {
+    "file": "RAG\\LightRAG\\lightrag\\prompt.py",
+    "description": "LightRAG System Prompts",
+    "sha256": "53091759fa2515d4d27eceef240160e212cda5551747b7a6d3d5d4054c35afb3",
+    "size_bytes": 43624,
+    "status": "FINAL"
+  }
+]

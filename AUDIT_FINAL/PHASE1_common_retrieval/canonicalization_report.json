@@ -1,0 +1,182 @@
+{
+  "A_vectorrag_hits_reproduced_at5": {
+    "match": 115,
+    "mismatch": 0,
+    "examples": []
+  },
+  "B_hyper_recall_reproduced_untruncated": {
+    "label": "hyper recall_at_5 == our untruncated recall",
+    "field": "recall_at_5",
+    "K": 1000000000,
+    "metric": "recall",
+    "match": 115,
+    "mismatch": 0,
+    "skipped": 0,
+    "examples": []
+  },
+  "C_hyper_hitrate_reproduced_untruncated": {
+    "label": "hyper hit_rate_at_5 == our untruncated hit_rate",
+    "field": "hit_rate_at_5",
+    "K": 1000000000,
+    "metric": "hit_rate",
+    "match": 115,
+    "mismatch": 0,
+    "skipped": 0,
+    "examples": []
+  },
+  "D_kg_recall_reproduced_at5": {
+    "label": "kg recall_at_5 == our recall@5",
+    "field": "recall_at_5",
+    "K": 5,
+    "metric": "recall",
+    "match": 78,
+    "mismatch": 37,
+    "skipped": 0,
+    "examples": [
+      {
+        "qid": "Q001",
+        "ours": 0.0952,
+        "reported": 0.0476
+      },
+      {
+        "qid": "Q002",
+        "ours": 0.1053,
+        "reported": 0.0526
+      },
+      {
+        "qid": "Q003",
+        "ours": 0.0,
+        "reported": 0.0385
+      },
+      {
+        "qid": "Q005",
+        "ours": 0.0909,
+        "reported": 0.1818
+      },
+      {
+        "qid": "Q007",
+        "ours": 0.1053,
+        "reported": 0.0
+      },
+      {
+        "qid": "Q010",
+        "ours": 0.0476,
+        "reported": 0.0952
+      },
+      {
+        "qid": "Q012",
+        "ours": 0.0,
+        "reported": 0.1765
+      },
+      {
+        "qid": "Q013",
+        "ours": 0.0952,
+        "reported": 0.1429
+      }
+    ]
+  },
+  "E_light_precision_reproduced_at5": {
+    "label": "light precision_at_5 == our precision@5",
+    "field": "precision_at_5",
+    "K": 5,
+    "metric": "precision",
+    "match": 107,
+    "mismatch": 8,
+    "skipped": 0,
+    "examples": [
+      {
+        "qid": "Q006",
+        "ours": 0.2,
+        "reported": 0.0
+      },
+      {
+        "qid": "Q021",
+        "ours": 0.0,
+        "reported": 0.2
+      },
+      {
+        "qid": "Q027",
+        "ours": 0.2,
+        "reported": 0.0
+      },
+      {
+        "qid": "Q066",
+        "ours": 0.2,
+        "reported": 0.0
+      },
+      {
+        "qid": "Q073",
+        "ours": 0.4,
+        "reported": 0.2
+      },
+      {
+        "qid": "Q082",
+        "ours": 0.0,
+        "reported": 0.2
+      },
+      {
+        "qid": "Q090",
+        "ours": 0.4,
+        "reported": 0.2
+      },
+      {
+        "qid": "Q104",
+        "ours": 0.2,
+        "reported": 0.0
+      }
+    ]
+  },
+  "F_light_recall_reproduced_at5": {
+    "label": "light recall_at_5 == our recall@5",
+    "field": "recall_at_5",
+    "K": 5,
+    "metric": "recall",
+    "match": 107,
+    "mismatch": 8,
+    "skipped": 0,
+    "examples": [
+      {
+        "qid": "Q006",
+        "ours": 0.0476,
+        "reported": 0.0
+      },
+      {
+        "qid": "Q021",
+        "ours": 0.0,
+        "reported": 0.0588
+      },
+      {
+        "qid": "Q027",
+        "ours": 0.1,
+        "reported": 0.0
+      },
+      {
+        "qid": "Q066",
+        "ours": 0.0833,
+        "reported": 0.0
+      },
+      {
+        "qid": "Q073",
+        "ours": 0.3333,
+        "reported": 0.1667
+      },
+      {
+        "qid": "Q082",
+        "ours": 0.0,
+        "reported": 0.0909
+      },
+      {
+        "qid": "Q090",
+        "ours": 0.2,
+        "reported": 0.1
+      },
+      {
+        "qid": "Q104",
+        "ours": 0.0526,
+        "reported": 0.0
+      }
+    ]
+  },
+  "unmatched_ids_count": 0,
+  "unmatched_ids_sample": []
+}

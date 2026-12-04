@@ -1,0 +1,122 @@
+[
+  {
+    "transcript_event_id": "RAW_EVENT_000518",
+    "transcript_event_title": "Increase in SEZ Land Bank and Adherence to Long-Term Plan",
+    "transcript_desc": "The company has been increasing its land bank on SEZ across its ports, including Mundra, Krishnapatnam, and Kattapalli. The long-term plan for this is progressing as previously explained.",
+    "ppt_event_id": "RAW_EVENT_PPT_000366",
+    "ppt_event_title": "Dhamra Industrial Zone Land Bank",
+    "ppt_desc": "APSEZ operates the Dhamra Industrial Zone, which has a land bank of 2,000+ Ha. All land figures are approximate and include Port, SEZ, and Non-SEZ areas.",
+    "cosine_similarity": 0.7292,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q4_EC_P010_C0117",
+    "slide_id": "ADANIPORTS-ppt_Q4-Page_17",
+    "audit_classification": "Borderline link (near 0.70 threshold boundary); risk of loose semantic association or metric mismatch."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000302",
+    "transcript_event_title": "APSEZ Cargo Handling Milestone",
+    "transcript_desc": "APSEZ handled 300 million metric tons of cargo in a record time of 266 days, breaking its previous record of 329 days in FY '23.",
+    "ppt_event_id": "RAW_EVENT_PPT_000257",
+    "ppt_event_title": "APSEZ Container Cargo Growth",
+    "ppt_desc": "Container cargo grew by 23%.",
+    "cosine_similarity": 0.7266,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q3_EC_P002_C0007",
+    "slide_id": "ADANIPORTS-ppt_Q3-Page_30",
+    "audit_classification": "Borderline link (near 0.70 threshold boundary); risk of loose semantic association or metric mismatch."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000418",
+    "transcript_event_title": "Ports Recording Lifetime High Cargo Volumes",
+    "transcript_desc": "Ten of APSEZ's ports from the India portfolio recorded their lifetime high cargo volumes for the year.",
+    "ppt_event_id": "RAW_EVENT_PPT_000409",
+    "ppt_event_title": "Domestic Port Highest Cargo Volumes (FY24)",
+    "ppt_desc": "10 domestic ports recorded their highest ever cargo volumes in FY24.",
+    "cosine_similarity": 0.725,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q4_EC_P002_C0008",
+    "slide_id": "ADANIPORTS-ppt_Q4-Page_33",
+    "audit_classification": "Borderline link (near 0.70 threshold boundary); risk of loose semantic association or metric mismatch."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000145",
+    "transcript_event_title": "Net debt-to-EBITDA ratio improved to 2.8x",
+    "transcript_desc": "Net debt-to-EBITDA ratio has improved to 2.8x from 3.1x as on March '23.",
+    "ppt_event_id": "RAW_EVENT_PPT_000158",
+    "ppt_event_title": "Gross Debt, Net Debt & Average Maturity as of Mar'2023",
+    "ppt_desc": "Gross Debt was 49,819 INR Cr, Net Debt was 39,989 INR Cr, and Average Maturity was 5.5 years as of March 2023.",
+    "cosine_similarity": 0.7246,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q2_EC_P002_C0009",
+    "slide_id": "ADANIPORTS-ppt_Q2-Page_45",
+    "audit_classification": "Borderline link (near 0.70 threshold boundary); risk of loose semantic association or metric mismatch."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000145",
+    "transcript_event_title": "Net debt-to-EBITDA ratio improved to 2.8x",
+    "transcript_desc": "Net debt-to-EBITDA ratio has improved to 2.8x from 3.1x as on March '23.",
+    "ppt_event_id": "RAW_EVENT_PPT_000159",
+    "ppt_event_title": "Gross Debt, Net Debt & Average Maturity as of Sep'23",
+    "ppt_desc": "Gross Debt was 47,177 INR Cr, Net Debt was 38,696 INR Cr, and Average Maturity was 5.1 years as of September 2023.",
+    "cosine_similarity": 0.7245,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q2_EC_P002_C0009",
+    "slide_id": "ADANIPORTS-ppt_Q2-Page_45",
+    "audit_classification": "Borderline link (near 0.70 threshold boundary); risk of loose semantic association or metric mismatch."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000589",
+    "transcript_event_title": "Adani Logistics Limited added warehouses in Indore and Mumbai",
+    "transcript_desc": "Adani Logistics Limited added warehouses in Indore and Mumbai, bringing the total warehousing capacity to 2.4 million square feet.",
+    "ppt_event_id": "RAW_EVENT_PPT_000404",
+    "ppt_event_title": "APSEZ Warehousing Capacity",
+    "ppt_desc": "APSEZ's total warehousing capacity is approximately 2.4 Mn Sq. Ft., with additions in NRC and Indore. Construction at Palwal (Phase 1) of approximately 0.2 mn Sq. Ft. was completed.",
+    "cosine_similarity": 0.7235,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q4_EC_P003_C0010",
+    "slide_id": "ADANIPORTS-ppt_Q4-Page_32",
+    "audit_classification": "Borderline link (near 0.70 threshold boundary); risk of loose semantic association or metric mismatch."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000009",
+    "transcript_event_title": "Highest Ever Quarterly Volumes at Krishnapatnam, Dhamra, and Tuna Ports",
+    "transcript_desc": "Three ports, Krishnapatnam, Dhamra, and Tuna, recorded their highest ever quarterly volumes during this quarter.",
+    "ppt_event_id": "RAW_EVENT_PPT_000053",
+    "ppt_event_title": "Volume Increase at Tuna Terminal",
+    "ppt_desc": "The overall volume increase is primarily due to an increase in minerals and coal cargo at Tuna Terminal.",
+    "cosine_similarity": 0.7228,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q1_EC_P004_C0012",
+    "slide_id": "ADANIPORTS-ppt_Q1-Page_50",
+    "audit_classification": "Borderline link (near 0.70 threshold boundary); risk of loose semantic association or metric mismatch."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000135",
+    "transcript_event_title": "APSEZ Lifetime High Monthly Volume in October",
+    "transcript_desc": "APSEZ recorded its lifetime high monthly volume of 37 million metric tonnes in October.",
+    "ppt_event_id": "RAW_EVENT_PPT_000103",
+    "ppt_event_title": "Cargo Volumes Crossed 200 MMT Mark",
+    "ppt_desc": "APSEZ crossed 200 MMT mark volumes within six-months.",
+    "cosine_similarity": 0.7221,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q2_EC_P002_C0007",
+    "slide_id": "ADANIPORTS-ppt_Q2-Page_26",
+    "audit_classification": "Borderline link (near 0.70 threshold boundary); risk of loose semantic association or metric mismatch."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000588",
+    "transcript_event_title": "Adani Logistics Limited commissioned three new logistic parks",
+    "transcript_desc": "During FY24, Adani Logistics Limited commissioned three logistic parks, increasing the total number of MMLPs from 9 at the start of the year to 12.",
+    "ppt_event_id": "RAW_EVENT_PPT_000403",
+    "ppt_event_title": "APSEZ Multi-Modal Logistics Parks (MMLPs) Count",
+    "ppt_desc": "APSEZ's total MMLP count reached 12 with the addition of Loni ICD, Valvada ICD, and Virochannagar MMLP.",
+    "cosine_similarity": 0.7203,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q4_EC_P003_C0010",
+    "slide_id": "ADANIPORTS-ppt_Q4-Page_32",
+    "audit_classification": "Borderline link (near 0.70 threshold boundary); risk of loose semantic association or metric mismatch."
+  },
+  {
+    "transcript_event_id": "RAW_EVENT_000487",
+    "transcript_event_title": "Growth Across Business Segments",
+    "transcript_desc": "The company has grown across various areas including coal, cargo, container, liquid, new LPG, and new LNG this year.",
+    "ppt_event_id": "RAW_EVENT_PPT_000462",
+    "ppt_event_title": "Contribution to Volume Change by Cargo Type (FY23 to FY24)",
+    "ppt_desc": "Contribution to total volume change from FY23 to FY24 by various cargo types: Container (25.8), Coastal Coal (14.7), Exim Coal (18.0), Coking Coal (2.2), Minerals (17.4), Fertilizers (-0.8), Agri (-1.1), Other Dry (-0.6), Crude + Gas (4.7), Other Liquid (0.4), and RO - RO (0.2).",
+    "cosine_similarity": 0.7149,
+    "transcript_chunk_id": "ADANIPORTS_FY24_Q4_EC_P008_C0081",
+    "slide_id": "ADANIPORTS-ppt_Q4-Page_46",
+    "audit_classification": "Borderline link (near 0.70 threshold boundary); risk of loose semantic association or metric mismatch."
+  }
+]

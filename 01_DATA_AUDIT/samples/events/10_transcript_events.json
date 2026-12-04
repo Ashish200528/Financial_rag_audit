@@ -1,0 +1,796 @@
+[
+  {
+    "event_id": "RAW_EVENT_000001",
+    "source_type": "transcript",
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P003_C0003",
+    "company": "ADANIPORTS",
+    "quarter": "Q1",
+    "year": "FY24",
+    "speaker": "Mohit Kumar",
+    "linked_slide_ids": [],
+    "source_lineage": [
+      "ADANIPORTS-tran_Q1-p3-s9"
+    ],
+    "event_type": "Leadership",
+    "event_title": "Key Management Personnel Present",
+    "description": "Key management personnel present include Mr. Karan Adani, CEO and Whole-Time Director; Mr. Subrata Tripathy, CEO of Ports Business; Mr. Sushant Kumar Mishra, CEO, Adani Logistics; Mr. D Muthukumaran, CFO of Adani ports; and Mr. Charanjit Singh, Head of Investor Relations and ESG.",
+    "entities": [
+      {
+        "name": "Karan Adani",
+        "category": "Person",
+        "role": "CEO and Whole-Time Director"
+      },
+      {
+        "name": "Subrata Tripathy",
+        "category": "Person",
+        "role": "CEO of Ports Business"
+      },
+      {
+        "name": "Sushant Kumar Mishra",
+        "category": "Person",
+        "role": "CEO, Adani Logistics"
+      },
+      {
+        "name": "D Muthukumaran",
+        "category": "Person",
+        "role": "CFO of Adani ports"
+      },
+      {
+        "name": "Charanjit Singh",
+        "category": "Person",
+        "role": "Head of Investor Relations and ESG"
+      },
+      {
+        "name": "Adani Ports",
+        "category": "Company",
+        "role": "Company"
+      },
+      {
+        "name": "Adani Logistics",
+        "category": "Company",
+        "role": "Company"
+      },
+      {
+        "name": "Ports Business",
+        "category": "Business Unit",
+        "role": "Business Unit"
+      },
+      {
+        "name": "Investor Relations and ESG",
+        "category": "Other",
+        "role": "Department"
+      }
+    ],
+    "financial_attributes": [],
+    "time": {
+      "quarter": null,
+      "year": null,
+      "period": "Today",
+      "tense": "present"
+    },
+    "extraction": {
+      "confidence": 1.0
+    }
+  },
+  {
+    "event_id": "RAW_EVENT_000002",
+    "source_type": "transcript",
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P003_C0010",
+    "company": "ADANIPORTS",
+    "quarter": "Q1",
+    "year": "FY24",
+    "speaker": "Karan Adani",
+    "linked_slide_ids": [
+      "ADANIPORTS-ppt_Q1-Page_2"
+    ],
+    "source_lineage": [
+      "ADANIPORTS-tran_Q1-p3-s21"
+    ],
+    "event_type": "Operational Performance",
+    "event_title": "APSEZ Achieves Strongest Ever Quarterly Operating Performance with Record Metrics in Q1 FY2024",
+    "description": "APSEZ delivered its strongest ever quarterly operating performance in Q1 of FY2024, achieving record quarterly cargo volumes, revenue, EBITDA, and PAT.",
+    "entities": [
+      {
+        "name": "APSEZ",
+        "category": "Company",
+        "role": "performer"
+      },
+      {
+        "name": "Q1 of FY2024",
+        "category": "Time Period",
+        "role": "period"
+      },
+      {
+        "name": "cargo volumes",
+        "category": "Financial Metric",
+        "role": "metric"
+      },
+      {
+        "name": "revenue",
+        "category": "Financial Metric",
+        "role": "metric"
+      },
+      {
+        "name": "EBITDA",
+        "category": "Financial Metric",
+        "role": "metric"
+      },
+      {
+        "name": "PAT",
+        "category": "Financial Metric",
+        "role": "metric"
+      }
+    ],
+    "financial_attributes": [
+      {
+        "metric": "cargo volumes",
+        "value": null,
+        "unit": null,
+        "change": "record",
+        "change_type": "increase"
+      },
+      {
+        "metric": "revenue",
+        "value": null,
+        "unit": null,
+        "change": "record",
+        "change_type": "increase"
+      },
+      {
+        "metric": "EBITDA",
+        "value": null,
+        "unit": null,
+        "change": "record",
+        "change_type": "increase"
+      },
+      {
+        "metric": "PAT",
+        "value": null,
+        "unit": null,
+        "change": "record",
+        "change_type": "increase"
+      }
+    ],
+    "time": {
+      "quarter": "Q1",
+      "year": 2024,
+      "period": "quarterly",
+      "tense": "past"
+    },
+    "extraction": {
+      "confidence": 1.0
+    }
+  },
+  {
+    "event_id": "RAW_EVENT_000003",
+    "source_type": "transcript",
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P003_C0010",
+    "company": "ADANIPORTS",
+    "quarter": "Q1",
+    "year": "FY24",
+    "speaker": "Karan Adani",
+    "linked_slide_ids": [
+      "ADANIPORTS-ppt_Q1-Page_2"
+    ],
+    "source_lineage": [
+      "ADANIPORTS-tran_Q1-p3-s21"
+    ],
+    "event_type": "Operational Performance",
+    "event_title": "APSEZ Operations Adversely Impacted by Cyclone Biparjoy in Q1 FY2024",
+    "description": "APSEZ's operations were adversely impacted for around six days due to cyclone Biparjoy at three of its ports in Gujarat, which represent over 50% of APSEZ\u2019s cargo handling capacity.",
+    "entities": [
+      {
+        "name": "APSEZ",
+        "category": "Company",
+        "role": "impacted entity"
+      },
+      {
+        "name": "cyclone Biparjoy",
+        "category": "Other",
+        "role": "cause"
+      },
+      {
+        "name": "six days",
+        "category": "Time Period",
+        "role": "duration of impact"
+      },
+      {
+        "name": "three of our ports",
+        "category": "Asset",
+        "role": "impacted asset"
+      },
+      {
+        "name": "Gujarat",
+        "category": "Geography",
+        "role": "location"
+      },
+      {
+        "name": "50%",
+        "category": "Percentage",
+        "role": "percentage of capacity"
+      },
+      {
+        "name": "cargo handling capacity",
+        "category": "Other",
+        "role": "operational metric"
+      }
+    ],
+    "financial_attributes": [
+      {
+        "metric": "operational impact duration",
+        "value": "around six",
+        "unit": "days",
+        "change": null,
+        "change_type": null
+      },
+      {
+        "metric": "impacted cargo handling capacity",
+        "value": "over 50",
+        "unit": "%",
+        "change": null,
+        "change_type": null
+      }
+    ],
+    "time": {
+      "quarter": "Q1",
+      "year": 2024,
+      "period": null,
+      "tense": "past"
+    },
+    "extraction": {
+      "confidence": 1.0
+    }
+  },
+  {
+    "event_id": "RAW_EVENT_000004",
+    "source_type": "transcript",
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P003_C0011",
+    "company": "ADANIPORTS",
+    "quarter": "Q1",
+    "year": "FY24",
+    "speaker": "Karan Adani",
+    "linked_slide_ids": [
+      "ADANIPORTS-ppt_Q1-Page_4",
+      "ADANIPORTS-ppt_Q1-Page_2",
+      "ADANIPORTS-ppt_Q1-Page_37"
+    ],
+    "source_lineage": [
+      "ADANIPORTS-tran_Q1-p3-s22",
+      "ADANIPORTS-tran_Q1-p3-s23",
+      "ADANIPORTS-tran_Q1-p3-s24",
+      "ADANIPORTS-tran_Q1-p3-s25",
+      "ADANIPORTS-tran_Q1-p3-s26",
+      "ADANIPORTS-tran_Q1-p3-s27",
+      "ADANIPORTS-tran_Q1-p3-s28"
+    ],
+    "event_type": "Financial Metric",
+    "event_title": "APSEZ Reports Record Quarterly Operating Revenue and Strong Profit Growth",
+    "description": "APSEZ delivered a record quarterly operating revenue of Rs.6248 Crores, implying 24% year on year growth. EBITDA including forex impact was at Rs.3765 Crores, implying 80% year on year growth, on a like-to-like basis. EBITDA excluding forex impact was at Rs.3754 Crores, implying 14% year on year growth on a like-to-like basis. The ports EBITDA margin for the quarter is 72%, reflecting 150 basis points year on year increase. The EBITDA margin of logistics business also observed a 150 basis points increase to jump to 28%, which is higher than the listed peers in India. The profit after tax for the quarter increased by 80% year on year to Rs.2119 Crores.",
+    "entities": [
+      {
+        "name": "APSEZ",
+        "category": "Company",
+        "role": "Reporting Entity"
+      },
+      {
+        "name": "operating revenue",
+        "category": "Financial Metric",
+        "role": "Key Metric"
+      },
+      {
+        "name": "EBITDA including forex impact",
+        "category": "Financial Metric",
+        "role": "Key Metric"
+      },
+      {
+        "name": "EBITDA excluding forex impact",
+        "category": "Financial Metric",
+        "role": "Key Metric"
+      },
+      {
+        "name": "ports EBITDA margin",
+        "category": "Financial Metric",
+        "role": "Key Metric"
+      },
+      {
+        "name": "logistics business EBITDA margin",
+        "category": "Financial Metric",
+        "role": "Key Metric"
+      },
+      {
+        "name": "profit after tax",
+        "category": "Financial Metric",
+        "role": "Key Metric"
+      },
+      {
+        "name": "India",
+        "category": "Geography",
+        "role": "Market"
+      }
+    ],
+    "financial_attributes": [
+      {
+        "metric": "operating revenue",
+        "value": 6248,
+        "unit": "Crores",
+        "change": 24,
+        "change_type": "year on year growth"
+      },
+      {
+        "metric": "EBITDA including forex impact",
+        "value": 3765,
+        "unit": "Crores",
+        "change": 80,
+        "change_type": "year on year growth"
+      },
+      {
+        "metric": "EBITDA excluding forex impact",
+        "value": 3754,
+        "unit": "Crores",
+        "change": 14,
+        "change_type": "year on year growth"
+      },
+      {
+        "metric": "ports EBITDA margin",
+        "value": 72,
+        "unit": "Percentage",
+        "change": 150,
+        "change_type": "basis points year on year increase"
+      },
+      {
+        "metric": "logistics business EBITDA margin",
+        "value": 28,
+        "unit": "Percentage",
+        "change": 150,
+        "change_type": "basis points increase"
+      },
+      {
+        "metric": "profit after tax",
+        "value": 2119,
+        "unit": "Crores",
+        "change": 80,
+        "change_type": "year on year increase"
+      }
+    ],
+    "time": {
+      "quarter": null,
+      "year": null,
+      "period": "quarterly",
+      "tense": "past"
+    },
+    "extraction": {
+      "confidence": 1.0
+    }
+  },
+  {
+    "event_id": "RAW_EVENT_000005",
+    "source_type": "transcript",
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P004_C0012",
+    "company": "ADANIPORTS",
+    "quarter": "Q1",
+    "year": "FY24",
+    "speaker": "Karan Adani",
+    "linked_slide_ids": [
+      "ADANIPORTS-ppt_Q1-Page_2",
+      "ADANIPORTS-ppt_Q1-Page_26",
+      "ADANIPORTS-ppt_Q1-Page_50"
+    ],
+    "source_lineage": [
+      "ADANIPORTS-tran_Q1-p4-s1",
+      "ADANIPORTS-tran_Q1-p4-s2",
+      "ADANIPORTS-tran_Q1-p4-s3",
+      "ADANIPORTS-tran_Q1-p4-s4",
+      "ADANIPORTS-tran_Q1-p4-s5",
+      "ADANIPORTS-tran_Q1-p4-s6",
+      "ADANIPORTS-tran_Q1-p4-s7"
+    ],
+    "event_type": "Operational Performance",
+    "event_title": "Record Cargo Throughput for Ports Business",
+    "description": "The ports business achieved a record cargo throughput of 101.4 million metric tonnes, reflecting a 12% year on year growth.",
+    "entities": [
+      {
+        "name": "ports business",
+        "category": "Business Unit",
+        "role": "business_unit"
+      },
+      {
+        "name": "101.4 million metric tonnes",
+        "category": "Financial Metric",
+        "role": "value"
+      },
+      {
+        "name": "12%",
+        "category": "Percentage",
+        "role": "change"
+      },
+      {
+        "name": "year on year",
+        "category": "Time Period",
+        "role": "period"
+      }
+    ],
+    "financial_attributes": [
+      {
+        "metric": "Cargo Throughput",
+        "value": 101.4,
+        "unit": "million metric tonnes",
+        "change": 12,
+        "change_type": "year on year growth"
+      }
+    ],
+    "time": {
+      "quarter": null,
+      "year": null,
+      "period": null,
+      "tense": "past"
+    },
+    "extraction": {
+      "confidence": 1.0
+    }
+  },
+  {
+    "event_id": "RAW_EVENT_000006",
+    "source_type": "transcript",
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P004_C0012",
+    "company": "ADANIPORTS",
+    "quarter": "Q1",
+    "year": "FY24",
+    "speaker": "Karan Adani",
+    "linked_slide_ids": [
+      "ADANIPORTS-ppt_Q1-Page_2",
+      "ADANIPORTS-ppt_Q1-Page_26",
+      "ADANIPORTS-ppt_Q1-Page_50"
+    ],
+    "source_lineage": [
+      "ADANIPORTS-tran_Q1-p4-s1",
+      "ADANIPORTS-tran_Q1-p4-s2",
+      "ADANIPORTS-tran_Q1-p4-s3",
+      "ADANIPORTS-tran_Q1-p4-s4",
+      "ADANIPORTS-tran_Q1-p4-s5",
+      "ADANIPORTS-tran_Q1-p4-s6",
+      "ADANIPORTS-tran_Q1-p4-s7"
+    ],
+    "event_type": "Operational Performance",
+    "event_title": "India Cargo Volume Growth",
+    "description": "Within India, cargo volumes grew by 8%, which is around three times the country's cargo growth rate for the quarter.",
+    "entities": [
+      {
+        "name": "India",
+        "category": "Geography",
+        "role": "location"
+      },
+      {
+        "name": "cargo volumes",
+        "category": "Financial Metric",
+        "role": "metric"
+      },
+      {
+        "name": "8%",
+        "category": "Percentage",
+        "role": "growth_rate"
+      },
+      {
+        "name": "three times",
+        "category": "Other",
+        "role": "comparison_multiplier"
+      },
+      {
+        "name": "country's cargo growth rate",
+        "category": "Financial Metric",
+        "role": "comparison_metric"
+      },
+      {
+        "name": "the quarter",
+        "category": "Time Period",
+        "role": "period"
+      }
+    ],
+    "financial_attributes": [
+      {
+        "metric": "Cargo Volume Growth",
+        "value": 8,
+        "unit": "%",
+        "change": null,
+        "change_type": null
+      }
+    ],
+    "time": {
+      "quarter": null,
+      "year": null,
+      "period": "the quarter",
+      "tense": "past"
+    },
+    "extraction": {
+      "confidence": 1.0
+    }
+  },
+  {
+    "event_id": "RAW_EVENT_000007",
+    "source_type": "transcript",
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P004_C0012",
+    "company": "ADANIPORTS",
+    "quarter": "Q1",
+    "year": "FY24",
+    "speaker": "Karan Adani",
+    "linked_slide_ids": [
+      "ADANIPORTS-ppt_Q1-Page_2",
+      "ADANIPORTS-ppt_Q1-Page_26",
+      "ADANIPORTS-ppt_Q1-Page_50"
+    ],
+    "source_lineage": [
+      "ADANIPORTS-tran_Q1-p4-s1",
+      "ADANIPORTS-tran_Q1-p4-s2",
+      "ADANIPORTS-tran_Q1-p4-s3",
+      "ADANIPORTS-tran_Q1-p4-s4",
+      "ADANIPORTS-tran_Q1-p4-s5",
+      "ADANIPORTS-tran_Q1-p4-s6",
+      "ADANIPORTS-tran_Q1-p4-s7"
+    ],
+    "event_type": "Operational Performance",
+    "event_title": "APSEZ Market Share Increase",
+    "description": "APSEZ market share increased by 200 basis points to 26% during the quarter.",
+    "entities": [
+      {
+        "name": "APSEZ",
+        "category": "Company",
+        "role": "company"
+      },
+      {
+        "name": "market share",
+        "category": "Financial Metric",
+        "role": "metric"
+      },
+      {
+        "name": "200 basis points",
+        "category": "Other",
+        "role": "change_value"
+      },
+      {
+        "name": "26%",
+        "category": "Percentage",
+        "role": "value"
+      },
+      {
+        "name": "the quarter",
+        "category": "Time Period",
+        "role": "period"
+      }
+    ],
+    "financial_attributes": [
+      {
+        "metric": "Market Share",
+        "value": 26,
+        "unit": "%",
+        "change": 200,
+        "change_type": "basis points increase"
+      }
+    ],
+    "time": {
+      "quarter": null,
+      "year": null,
+      "period": "the quarter",
+      "tense": "past"
+    },
+    "extraction": {
+      "confidence": 1.0
+    }
+  },
+  {
+    "event_id": "RAW_EVENT_000008",
+    "source_type": "transcript",
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P004_C0012",
+    "company": "ADANIPORTS",
+    "quarter": "Q1",
+    "year": "FY24",
+    "speaker": "Karan Adani",
+    "linked_slide_ids": [
+      "ADANIPORTS-ppt_Q1-Page_2",
+      "ADANIPORTS-ppt_Q1-Page_26",
+      "ADANIPORTS-ppt_Q1-Page_50"
+    ],
+    "source_lineage": [
+      "ADANIPORTS-tran_Q1-p4-s1",
+      "ADANIPORTS-tran_Q1-p4-s2",
+      "ADANIPORTS-tran_Q1-p4-s3",
+      "ADANIPORTS-tran_Q1-p4-s4",
+      "ADANIPORTS-tran_Q1-p4-s5",
+      "ADANIPORTS-tran_Q1-p4-s6",
+      "ADANIPORTS-tran_Q1-p4-s7"
+    ],
+    "event_type": "Operational Performance",
+    "event_title": "Mundra Port Container Handling Performance",
+    "description": "Mundra continues to be the largest container handling port of India with 1.72 million TUs managed during the quarter, which is 12% higher than its closest competitor.",
+    "entities": [
+      {
+        "name": "Mundra",
+        "category": "Business Unit",
+        "role": "port"
+      },
+      {
+        "name": "India",
+        "category": "Geography",
+        "role": "location"
+      },
+      {
+        "name": "1.72 million TUs",
+        "category": "Financial Metric",
+        "role": "volume"
+      },
+      {
+        "name": "the quarter",
+        "category": "Time Period",
+        "role": "period"
+      },
+      {
+        "name": "12%",
+        "category": "Percentage",
+        "role": "comparison_percentage"
+      },
+      {
+        "name": "closest competitor",
+        "category": "Other",
+        "role": "competitor"
+      }
+    ],
+    "financial_attributes": [
+      {
+        "metric": "Container Handling Volume",
+        "value": 1.72,
+        "unit": "million TUs",
+        "change": 12,
+        "change_type": "higher than competitor"
+      }
+    ],
+    "time": {
+      "quarter": null,
+      "year": null,
+      "period": "the quarter",
+      "tense": "past"
+    },
+    "extraction": {
+      "confidence": 1.0
+    }
+  },
+  {
+    "event_id": "RAW_EVENT_000009",
+    "source_type": "transcript",
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P004_C0012",
+    "company": "ADANIPORTS",
+    "quarter": "Q1",
+    "year": "FY24",
+    "speaker": "Karan Adani",
+    "linked_slide_ids": [
+      "ADANIPORTS-ppt_Q1-Page_2",
+      "ADANIPORTS-ppt_Q1-Page_26",
+      "ADANIPORTS-ppt_Q1-Page_50"
+    ],
+    "source_lineage": [
+      "ADANIPORTS-tran_Q1-p4-s1",
+      "ADANIPORTS-tran_Q1-p4-s2",
+      "ADANIPORTS-tran_Q1-p4-s3",
+      "ADANIPORTS-tran_Q1-p4-s4",
+      "ADANIPORTS-tran_Q1-p4-s5",
+      "ADANIPORTS-tran_Q1-p4-s6",
+      "ADANIPORTS-tran_Q1-p4-s7"
+    ],
+    "event_type": "Operational Performance",
+    "event_title": "Highest Ever Quarterly Volumes at Krishnapatnam, Dhamra, and Tuna Ports",
+    "description": "Three ports, Krishnapatnam, Dhamra, and Tuna, recorded their highest ever quarterly volumes during this quarter.",
+    "entities": [
+      {
+        "name": "Krishnapatnam",
+        "category": "Business Unit",
+        "role": "port"
+      },
+      {
+        "name": "Dhamra",
+        "category": "Business Unit",
+        "role": "port"
+      },
+      {
+        "name": "Tuna",
+        "category": "Business Unit",
+        "role": "port"
+      },
+      {
+        "name": "highest ever quarterly volumes",
+        "category": "Financial Metric",
+        "role": "metric"
+      },
+      {
+        "name": "this quarter",
+        "category": "Time Period",
+        "role": "period"
+      }
+    ],
+    "financial_attributes": [
+      {
+        "metric": "Quarterly Volumes",
+        "value": null,
+        "unit": null,
+        "change": null,
+        "change_type": "highest ever"
+      }
+    ],
+    "time": {
+      "quarter": null,
+      "year": null,
+      "period": "this quarter",
+      "tense": "past"
+    },
+    "extraction": {
+      "confidence": 1.0
+    }
+  },
+  {
+    "event_id": "RAW_EVENT_000010",
+    "source_type": "transcript",
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P004_C0012",
+    "company": "ADANIPORTS",
+    "quarter": "Q1",
+    "year": "FY24",
+    "speaker": "Karan Adani",
+    "linked_slide_ids": [
+      "ADANIPORTS-ppt_Q1-Page_2",
+      "ADANIPORTS-ppt_Q1-Page_26",
+      "ADANIPORTS-ppt_Q1-Page_50"
+    ],
+    "source_lineage": [
+      "ADANIPORTS-tran_Q1-p4-s1",
+      "ADANIPORTS-tran_Q1-p4-s2",
+      "ADANIPORTS-tran_Q1-p4-s3",
+      "ADANIPORTS-tran_Q1-p4-s4",
+      "ADANIPORTS-tran_Q1-p4-s5",
+      "ADANIPORTS-tran_Q1-p4-s6",
+      "ADANIPORTS-tran_Q1-p4-s7"
+    ],
+    "event_type": "Business Update",
+    "event_title": "Ramp-up of Newly Acquired Haifa and Karaikal Ports",
+    "description": "Newly acquired assets, Haifa port and Karaikal port, have ramped up well with monthly cargo volumes now touching 1 million metric tonne mark at both these ports.",
+    "entities": [
+      {
+        "name": "Haifa port",
+        "category": "Asset",
+        "role": "acquired_asset"
+      },
+      {
+        "name": "Karaikal port",
+        "category": "Asset",
+        "role": "acquired_asset"
+      },
+      {
+        "name": "newly acquired assets",
+        "category": "Other",
+        "role": "asset_status"
+      },
+      {
+        "name": "monthly cargo volumes",
+        "category": "Financial Metric",
+        "role": "metric"
+      },
+      {
+        "name": "1 million metric tonne",
+        "category": "Financial Metric",
+        "role": "value"
+      }
+    ],
+    "financial_attributes": [
+      {
+        "metric": "Monthly Cargo Volumes",
+        "value": 1,
+        "unit": "million metric tonne",
+        "change": null,
+        "change_type": null
+      }
+    ],
+    "time": {
+      "quarter": null,
+      "year": null,
+      "period": null,
+      "tense": "present"
+    },
+    "extraction": {
+      "confidence": 1.0
+    }
+  }
+]

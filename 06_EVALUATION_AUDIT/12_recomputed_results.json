@@ -1,0 +1,350 @@
+{
+  "macro_averages": {
+    "VectorRAG": {
+      "precision_at_k": {
+        "mean": 0.24695652173913044,
+        "median": 0.2,
+        "std": 0.22992055803111525,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "recall_at_k": {
+        "mean": 0.10514841823334686,
+        "median": 0.08695652173913043,
+        "std": 0.11598359649989957,
+        "min": 0.0,
+        "max": 0.5
+      },
+      "faithfulness": {
+        "mean": 0.8532461737244347,
+        "median": 1.0,
+        "std": 0.2451947952268018,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "answer_correctness": {
+        "mean": 0.48785769818732727,
+        "median": 0.4899519123091883,
+        "std": 0.23121585985001772,
+        "min": 0.08337677035297103,
+        "max": 1.0
+      }
+    },
+    "LightRAG": {
+      "precision_at_k": {
+        "mean": 0.11478260869565217,
+        "median": 0.0,
+        "std": 0.12994160514446856,
+        "min": 0.0,
+        "max": 0.4
+      },
+      "recall_at_k": {
+        "mean": 0.05831235745200993,
+        "median": 0.0,
+        "std": 0.07420630516540842,
+        "min": 0.0,
+        "max": 0.2857142857142857
+      },
+      "faithfulness": {
+        "mean": 0.857877599005075,
+        "median": 0.9,
+        "std": 0.16788682937452343,
+        "min": 0.23529411764705882,
+        "max": 1.0
+      },
+      "answer_correctness": {
+        "mean": 0.5263065104487626,
+        "median": 0.4863056722507775,
+        "std": 0.19431748275822144,
+        "min": 0.14921910390341717,
+        "max": 0.9812432182641982
+      }
+    },
+    "Deterministic KG-RAG": {
+      "precision_at_k": {
+        "mean": 0.13217391304347828,
+        "median": 0.0,
+        "std": 0.2210611672464848,
+        "min": 0.0,
+        "max": 0.8
+      },
+      "recall_at_k": {
+        "mean": 0.03954225246538859,
+        "median": 0.0,
+        "std": 0.06721966501406369,
+        "min": 0.0,
+        "max": 0.25
+      },
+      "faithfulness": {
+        "mean": 0.8868043478260871,
+        "median": 0.8868,
+        "std": 0.133385521842031,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "answer_correctness": {
+        "mean": 0.44799478260869574,
+        "median": 0.448,
+        "std": 0.10960588555355337,
+        "min": 0.1378,
+        "max": 0.8364
+      }
+    },
+    "Financial HyperGraphRAG": {
+      "precision_at_k": {
+        "mean": 0.12428695652173914,
+        "median": 0.0667,
+        "std": 0.13524286570134533,
+        "min": 0.0,
+        "max": 0.5217
+      },
+      "recall_at_k": {
+        "mean": 0.15355130434782613,
+        "median": 0.1,
+        "std": 0.16873321429977226,
+        "min": 0.0,
+        "max": 0.7692
+      },
+      "faithfulness": {
+        "mean": 0.8842660869565218,
+        "median": 1.0,
+        "std": 0.19309246075706954,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "answer_correctness": {
+        "mean": 0.49147304347826093,
+        "median": 0.4304,
+        "std": 0.24316661038745155,
+        "min": 0.1322,
+        "max": 0.9711
+      }
+    }
+  },
+  "pairwise_statistical_tests": {
+    "recall_at_k": {
+      "Financial HyperGraphRAG vs VectorRAG": {
+        "mean_diff": 0.048402886114479224,
+        "t_stat": 3.006738934863031,
+        "t_pval": 0.0032490136272015375,
+        "wilcoxon_stat": 1577.0,
+        "wilcoxon_pval": 0.013426157538557283,
+        "cohens_d": 0.2803798497641778,
+        "significant_005": true
+      },
+      "Financial HyperGraphRAG vs LightRAG": {
+        "mean_diff": 0.09523894689581618,
+        "t_stat": 5.17728639634959,
+        "t_pval": 9.78399967552364e-07,
+        "wilcoxon_stat": 1190.5,
+        "wilcoxon_pval": 4.418322625927986e-06,
+        "cohens_d": 0.4827844433759892,
+        "significant_005": true
+      },
+      "Financial HyperGraphRAG vs Deterministic KG-RAG": {
+        "mean_diff": 0.1140090518824375,
+        "t_stat": 7.7190313136788635,
+        "t_pval": 4.891427869777913e-12,
+        "wilcoxon_stat": 267.0,
+        "wilcoxon_pval": 1.2830315355302745e-11,
+        "cohens_d": 0.7198033769517843,
+        "significant_005": true
+      },
+      "VectorRAG vs LightRAG": {
+        "mean_diff": 0.046836060781336945,
+        "t_stat": 4.0601732588024255,
+        "t_pval": 9.026170775624004e-05,
+        "wilcoxon_stat": 1075.5,
+        "wilcoxon_pval": 0.0001467892650721595,
+        "cohens_d": 0.3786131055515699,
+        "significant_005": true
+      },
+      "VectorRAG vs Deterministic KG-RAG": {
+        "mean_diff": 0.06560616576795826,
+        "t_stat": 5.37444692425308,
+        "t_pval": 4.1245800184009377e-07,
+        "wilcoxon_stat": 536.0,
+        "wilcoxon_pval": 1.968817992530189e-07,
+        "cohens_d": 0.501169756021368,
+        "significant_005": true
+      },
+      "Deterministic KG-RAG vs LightRAG": {
+        "mean_diff": -0.018770104986621343,
+        "t_stat": -1.9492911316076835,
+        "t_pval": 0.05371701635608855,
+        "wilcoxon_stat": 860.5,
+        "wilcoxon_pval": 0.0378305670116291,
+        "cohens_d": -0.18177233352812788,
+        "significant_005": false
+      }
+    },
+    "precision_at_k": {
+      "Financial HyperGraphRAG vs VectorRAG": {
+        "mean_diff": -0.12266956521739131,
+        "t_stat": -6.145098583848197,
+        "t_pval": 1.2055205048486519e-08,
+        "wilcoxon_stat": 820.0,
+        "wilcoxon_pval": 2.1086592099060207e-08,
+        "cohens_d": -0.5730333949780748,
+        "significant_005": true
+      },
+      "Financial HyperGraphRAG vs LightRAG": {
+        "mean_diff": 0.00950434782608695,
+        "t_stat": 0.4964507686639953,
+        "t_pval": 0.6205323302737897,
+        "wilcoxon_stat": 2500.0,
+        "wilcoxon_pval": 0.7979054683715481,
+        "cohens_d": 0.04629427265788498,
+        "significant_005": false
+      },
+      "Financial HyperGraphRAG vs Deterministic KG-RAG": {
+        "mean_diff": -0.007886956521739133,
+        "t_stat": -0.43375619545867194,
+        "t_pval": 0.6652852290755893,
+        "wilcoxon_stat": 1767.5,
+        "wilcoxon_pval": 0.7926076397012167,
+        "cohens_d": -0.04044797357948771,
+        "significant_005": false
+      },
+      "VectorRAG vs LightRAG": {
+        "mean_diff": 0.13217391304347825,
+        "t_stat": 5.707420716209689,
+        "t_pval": 9.227741152772131e-08,
+        "wilcoxon_stat": 828.0,
+        "wilcoxon_pval": 6.591071831046301e-07,
+        "cohens_d": 0.5322197239085219,
+        "significant_005": true
+      },
+      "VectorRAG vs Deterministic KG-RAG": {
+        "mean_diff": 0.11478260869565217,
+        "t_stat": 4.394307362924472,
+        "t_pval": 2.504016747242144e-05,
+        "wilcoxon_stat": 765.5,
+        "wilcoxon_pval": 3.184647123385395e-05,
+        "cohens_d": 0.4097712730184143,
+        "significant_005": true
+      },
+      "Deterministic KG-RAG vs LightRAG": {
+        "mean_diff": 0.017391304347826094,
+        "t_stat": 0.7211197435729013,
+        "t_pval": 0.47231212335140205,
+        "wilcoxon_stat": 1238.0,
+        "wilcoxon_pval": 0.8110436439735944,
+        "cohens_d": 0.0672447625598684,
+        "significant_005": false
+      }
+    },
+    "answer_correctness": {
+      "Financial HyperGraphRAG vs VectorRAG": {
+        "mean_diff": 0.003615345290933552,
+        "t_stat": 0.15418684816671915,
+        "t_pval": 0.8777350423869539,
+        "wilcoxon_stat": 3328.0,
+        "wilcoxon_pval": 0.9844140888834866,
+        "cohens_d": 0.014377997671108103,
+        "significant_005": false
+      },
+      "Financial HyperGraphRAG vs LightRAG": {
+        "mean_diff": -0.0348334669705018,
+        "t_stat": -1.4917392508562577,
+        "t_pval": 0.13852962580440248,
+        "wilcoxon_stat": 2782.0,
+        "wilcoxon_pval": 0.12276102752956232,
+        "cohens_d": -0.13910540185091713,
+        "significant_005": false
+      },
+      "Financial HyperGraphRAG vs Deterministic KG-RAG": {
+        "mean_diff": 0.04347826086956521,
+        "t_stat": 1.9586284944886418,
+        "t_pval": 0.052598649707907286,
+        "wilcoxon_stat": 2754.0,
+        "wilcoxon_pval": 0.10492573573649022,
+        "cohens_d": 0.18264304809946943,
+        "significant_005": false
+      },
+      "VectorRAG vs LightRAG": {
+        "mean_diff": -0.03844881226143535,
+        "t_stat": -1.7036061643757356,
+        "t_pval": 0.09117924557869583,
+        "wilcoxon_stat": 2689.0,
+        "wilcoxon_pval": 0.07141527074607786,
+        "cohens_d": -0.1588620933064377,
+        "significant_005": false
+      },
+      "VectorRAG vs Deterministic KG-RAG": {
+        "mean_diff": 0.039862915578631655,
+        "t_stat": 1.8257503145963523,
+        "t_pval": 0.07050534521739155,
+        "wilcoxon_stat": 2812.0,
+        "wilcoxon_pval": 0.14440969715386096,
+        "cohens_d": 0.17025209397360003,
+        "significant_005": false
+      },
+      "Deterministic KG-RAG vs LightRAG": {
+        "mean_diff": -0.078311727840067,
+        "t_stat": -3.7768477749878433,
+        "t_pval": 0.0002540527039714189,
+        "wilcoxon_stat": 2283.0,
+        "wilcoxon_pval": 0.0033260908090490555,
+        "cohens_d": -0.35219286943286565,
+        "significant_005": true
+      }
+    },
+    "faithfulness": {
+      "Financial HyperGraphRAG vs VectorRAG": {
+        "mean_diff": 0.031019913232087148,
+        "t_stat": 1.0150897408937887,
+        "t_pval": 0.312212606631099,
+        "wilcoxon_stat": 1206.5,
+        "wilcoxon_pval": 0.42852317018872277,
+        "cohens_d": 0.0946576061290385,
+        "significant_005": false
+      },
+      "Financial HyperGraphRAG vs LightRAG": {
+        "mean_diff": 0.02638848795144673,
+        "t_stat": 1.0566554856069004,
+        "t_pval": 0.292902906327333,
+        "wilcoxon_stat": 1600.5,
+        "wilcoxon_pval": 0.10000263173063613,
+        "cohens_d": 0.09853363173027291,
+        "significant_005": false
+      },
+      "Financial HyperGraphRAG vs Deterministic KG-RAG": {
+        "mean_diff": -0.002538260869565238,
+        "t_stat": -0.12800412103699627,
+        "t_pval": 0.8983712459777204,
+        "wilcoxon_stat": 2132.0,
+        "wilcoxon_pval": 0.09294930956050768,
+        "cohens_d": -0.011936445778024985,
+        "significant_005": false
+      },
+      "VectorRAG vs LightRAG": {
+        "mean_diff": -0.004631425280640416,
+        "t_stat": -0.16889015680676284,
+        "t_pval": 0.8661823431545854,
+        "wilcoxon_stat": 1802.0,
+        "wilcoxon_pval": 0.41199867011529756,
+        "cohens_d": -0.015749088275122166,
+        "significant_005": false
+      },
+      "VectorRAG vs Deterministic KG-RAG": {
+        "mean_diff": -0.033558174101652384,
+        "t_stat": -1.2351471801452882,
+        "t_pval": 0.2193152700918387,
+        "wilcoxon_stat": 2721.5,
+        "wilcoxon_pval": 0.7164192653368389,
+        "cohens_d": -0.11517806804168146,
+        "significant_005": false
+      },
+      "Deterministic KG-RAG vs LightRAG": {
+        "mean_diff": 0.02892674882101197,
+        "t_stat": 1.370157577136809,
+        "t_pval": 0.17333003040909528,
+        "wilcoxon_stat": 2230.0,
+        "wilcoxon_pval": 0.10445453519159326,
+        "cohens_d": 0.12776785230835375,
+        "significant_005": false
+      }
+    }
+  }
+}

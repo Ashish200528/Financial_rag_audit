@@ -1,0 +1,575 @@
+[
+  {
+    "event_id": "RAW_EVENT_PPT_000001",
+    "source_type": "ppt",
+    "slide_id": "ADANIPORTS-ppt_Q1-Page_5",
+    "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S005_C0000",
+    "company": "ADANIPORTS",
+    "quarter": "Q1",
+    "year": "FY24",
+    "page_number": 5,
+    "source_lineage": [],
+    "event_type": "Operational Performance",
+    "event_title": "Number of ports and terminals on the west coast",
+    "description": "Adani Ports & Special Economic Zone Ltd operates 6 ports and terminals on the west coast, specifically Mundra, Dahej, Tuna and Hazira in Gujarat, Mormugao in Goa and Dighi in Maharashtra.",
+    "entities": [
+      {
+        "name": "Adani Ports & Special Economic Zone Ltd",
+        "category": "Company",
+        "role": "operator"
+      },
+      {
+        "name": "west coast",
+        "category": "Geography",
+        "role": "location"
+      },
+      {
+        "name": "Mundra",
+        "category": "Asset",
+        "role": "port"
+      },
+      {
+        "name": "Dahej",
+        "category": "Asset",
+        "role": "port"
+      },
+      {
+        "name": "Tuna",
+        "category": "Asset",
+        "role": "port"
+      },
+      {
+        "name": "Hazira",
+        "category": "Asset",
+        "role": "port"
+      },
+      {
+        "name": "Gujarat",
+        "category": "Geography",
+        "role": "location"
+      },
+      {
+        "name": "Mormugao",
+        "category": "Asset",
+        "role": "port"
+      },
+      {
+        "name": "Goa",
+        "category": "Geography",
+        "role": "location"
+      },
+      {
+        "name": "Dighi",
+        "category": "Asset",
+        "role": "port"
+      },
+      {
+        "name": "Maharashtra",
+        "category": "Geography",
+        "role": "location"
+      }
+    ],
+    "financial_attributes": [
+      {
+        "metric": "Number of ports and terminals",
+        "value": 6,
+        "unit": "ports and terminals",
+        "change": null,
+        "change_type": null
+      }
+    ],
+    "time": {
+      "quarter": null,
+      "year": null,
+      "period": null,
+      "tense": "present"
+    },
+    "extraction": {
+      "confidence": 1.0
+    }
+  },
+  {
+    "event_id": "RAW_EVENT_PPT_000002",
+    "source_type": "ppt",
+    "slide_id": "ADANIPORTS-ppt_Q1-Page_5",
+    "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S005_C0000",
+    "company": "ADANIPORTS",
+    "quarter": "Q1",
+    "year": "FY24",
+    "page_number": 5,
+    "source_lineage": [],
+    "event_type": "Operational Performance",
+    "event_title": "Number of ports and terminals on the East coast",
+    "description": "Adani Ports & Special Economic Zone Ltd operates 6 ports and terminals on the East coast, specifically Dhamra in Odisha, Gangavaram, and Krishnapatnam in Andhra Pradesh, Karaikal in West Bengal, and Kattupalli and Ennore in Tamilnadu.",
+    "entities": [
+      {
+        "name": "Adani Ports & Special Economic Zone Ltd",
+        "category": "Company",
+        "role": "operator"
+      },
+      {
+        "name": "East coast",
+        "category": "Geography",
+        "role": "location"
+      },
+      {
+        "name": "Dhamra",
+        "category": "Asset",
+        "role": "port"
+      },
+      {
+        "name": "Odisha",
+        "category": "Geography",
+        "role": "location"
+      },
+      {
+        "name": "Gangavaram",
+        "category": "Asset",
+        "role": "port"
+      },
+      {
+        "name": "Krishnapatnam",
+        "category": "Asset",
+        "role": "port"
+      },
+      {
+        "name": "Andhra Pradesh",
+        "category": "Geography",
+        "role": "location"
+      },
+      {
+        "name": "Karaikal",
+        "category": "Asset",
+        "role": "port"
+      },
+      {
+        "name": "West Bengal",
+        "category": "Geography",
+        "role": "location"
+      },
+      {
+        "name": "Kattupalli",
+        "category": "Asset",
+        "role": "port"
+      },
+      {
+        "name": "Ennore",
+        "category": "Asset",
+        "role": "port"
+      },
+      {
+        "name": "Tamilnadu",
+        "category": "Geography",
+        "role": "location"
+      }
+    ],
+    "financial_attributes": [
+      {
+        "metric": "Number of ports and terminals",
+        "value": 6,
+        "unit": "ports and terminals",
+        "change": null,
+        "change_type": null
+      }
+    ],
+    "time": {
+      "quarter": null,
+      "year": null,
+      "period": null,
+      "tense": "present"
+    },
+    "extraction": {
+      "confidence": 1.0
+    }
+  },
+  {
+    "event_id": "RAW_EVENT_PPT_000003",
+    "source_type": "ppt",
+    "slide_id": "ADANIPORTS-ppt_Q1-Page_5",
+    "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S005_C0000",
+    "company": "ADANIPORTS",
+    "quarter": "Q1",
+    "year": "FY24",
+    "page_number": 5,
+    "source_lineage": [],
+    "event_type": "Operational Performance",
+    "event_title": "Share of country's total port volumes",
+    "description": "Adani Ports & Special Economic Zone Ltd holds a 26% share of the country's total port volumes.",
+    "entities": [
+      {
+        "name": "Adani Ports & Special Economic Zone Ltd",
+        "category": "Company",
+        "role": "holder"
+      },
+      {
+        "name": "country's total port volumes",
+        "category": "Financial Metric",
+        "role": "metric"
+      }
+    ],
+    "financial_attributes": [
+      {
+        "metric": "Share of country's total port volumes",
+        "value": 26,
+        "unit": "%",
+        "change": null,
+        "change_type": null
+      }
+    ],
+    "time": {
+      "quarter": null,
+      "year": null,
+      "period": null,
+      "tense": "present"
+    },
+    "extraction": {
+      "confidence": 1.0
+    }
+  },
+  {
+    "event_id": "RAW_EVENT_PPT_000004",
+    "source_type": "ppt",
+    "slide_id": "ADANIPORTS-ppt_Q1-Page_5",
+    "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S005_C0000",
+    "company": "ADANIPORTS",
+    "quarter": "Q1",
+    "year": "FY24",
+    "page_number": 5,
+    "source_lineage": [],
+    "event_type": "Business Update",
+    "event_title": "Number of transshipment ports under development",
+    "description": "Adani Ports & Special Economic Zone Ltd has 2 transshipment ports under development at Vizhinjam, Kerala and Colombo, Sri Lanka.",
+    "entities": [
+      {
+        "name": "Adani Ports & Special Economic Zone Ltd",
+        "category": "Company",
+        "role": "developer"
+      },
+      {
+        "name": "transshipment ports",
+        "category": "Asset",
+        "role": "under development"
+      },
+      {
+        "name": "Vizhinjam, Kerala",
+        "category": "Geography",
+        "role": "location"
+      },
+      {
+        "name": "Colombo, Sri Lanka",
+        "category": "Geography",
+        "role": "location"
+      }
+    ],
+    "financial_attributes": [
+      {
+        "metric": "Number of transshipment ports under development",
+        "value": 2,
+        "unit": "ports",
+        "change": null,
+        "change_type": null
+      }
+    ],
+    "time": {
+      "quarter": null,
+      "year": null,
+      "period": null,
+      "tense": "present"
+    },
+    "extraction": {
+      "confidence": 1.0
+    }
+  },
+  {
+    "event_id": "RAW_EVENT_PPT_000005",
+    "source_type": "ppt",
+    "slide_id": "ADANIPORTS-ppt_Q1-Page_5",
+    "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S005_C0000",
+    "company": "ADANIPORTS",
+    "quarter": "Q1",
+    "year": "FY24",
+    "page_number": 5,
+    "source_lineage": [],
+    "event_type": "ESG",
+    "event_title": "Target year for carbon neutrality",
+    "description": "Adani Ports & Special Economic Zone Ltd has a target year of 2025 for carbon neutrality.",
+    "entities": [
+      {
+        "name": "Adani Ports & Special Economic Zone Ltd",
+        "category": "Company",
+        "role": "targeter"
+      },
+      {
+        "name": "carbon neutrality",
+        "category": "Other",
+        "role": "goal"
+      }
+    ],
+    "financial_attributes": [],
+    "time": {
+      "quarter": null,
+      "year": 2025,
+      "period": null,
+      "tense": "future"
+    },
+    "extraction": {
+      "confidence": 1.0
+    }
+  },
+  {
+    "event_id": "RAW_EVENT_PPT_000006",
+    "source_type": "ppt",
+    "slide_id": "ADANIPORTS-ppt_Q1-Page_16",
+    "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S016_C0000",
+    "company": "ADANIPORTS",
+    "quarter": "Q1",
+    "year": "FY24",
+    "page_number": 16,
+    "source_lineage": [],
+    "event_type": "Business Outlook",
+    "event_title": "Logistics to provide growth impetus",
+    "description": "Logistics is expected to provide growth impetus and help in reaching the customer's gate.",
+    "entities": [
+      {
+        "name": "Logistics",
+        "category": "Business Unit",
+        "role": "driver"
+      },
+      {
+        "name": "APSEZ",
+        "category": "Company",
+        "role": "issuer"
+      }
+    ],
+    "financial_attributes": [],
+    "time": {
+      "quarter": null,
+      "year": null,
+      "period": null,
+      "tense": "future"
+    },
+    "extraction": {
+      "confidence": 1.0
+    }
+  },
+  {
+    "event_id": "RAW_EVENT_PPT_000007",
+    "source_type": "ppt",
+    "slide_id": "ADANIPORTS-ppt_Q1-Page_16",
+    "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S016_C0000",
+    "company": "ADANIPORTS",
+    "quarter": "Q1",
+    "year": "FY24",
+    "page_number": 16,
+    "source_lineage": [],
+    "event_type": "Operational Performance",
+    "event_title": "APSEZ Trains Asset Performance",
+    "description": "APSEZ's trains asset count was 58 in FY20 and increased to 95 in Q1 FY24.",
+    "entities": [
+      {
+        "name": "APSEZ",
+        "category": "Company",
+        "role": "issuer"
+      },
+      {
+        "name": "Trains",
+        "category": "Asset",
+        "role": "metric"
+      },
+      {
+        "name": "FY20",
+        "category": "Time Period",
+        "role": "start_period"
+      },
+      {
+        "name": "Q1 FY24",
+        "category": "Time Period",
+        "role": "end_period"
+      }
+    ],
+    "financial_attributes": [
+      {
+        "metric": "Trains",
+        "value": "58",
+        "unit": "Trains",
+        "change": null,
+        "change_type": null
+      },
+      {
+        "metric": "Trains",
+        "value": "95",
+        "unit": "Trains",
+        "change": null,
+        "change_type": null
+      }
+    ],
+    "time": {
+      "quarter": "1",
+      "year": "2024",
+      "period": "FY",
+      "tense": "past"
+    },
+    "extraction": {
+      "confidence": 1.0
+    }
+  },
+  {
+    "event_id": "RAW_EVENT_PPT_000008",
+    "source_type": "ppt",
+    "slide_id": "ADANIPORTS-ppt_Q1-Page_16",
+    "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S016_C0000",
+    "company": "ADANIPORTS",
+    "quarter": "Q1",
+    "year": "FY24",
+    "page_number": 16,
+    "source_lineage": [],
+    "event_type": "Guidance",
+    "event_title": "APSEZ Trains Asset Target",
+    "description": "APSEZ targets to have 200+ trains by FY26, aiming to be the largest private player.",
+    "entities": [
+      {
+        "name": "APSEZ",
+        "category": "Company",
+        "role": "issuer"
+      },
+      {
+        "name": "Trains",
+        "category": "Asset",
+        "role": "metric"
+      },
+      {
+        "name": "FY26",
+        "category": "Time Period",
+        "role": "target_period"
+      }
+    ],
+    "financial_attributes": [
+      {
+        "metric": "Trains",
+        "value": "200+",
+        "unit": "Trains",
+        "change": null,
+        "change_type": null
+      }
+    ],
+    "time": {
+      "quarter": null,
+      "year": "2026",
+      "period": "FY",
+      "tense": "future"
+    },
+    "extraction": {
+      "confidence": 1.0
+    }
+  },
+  {
+    "event_id": "RAW_EVENT_PPT_000009",
+    "source_type": "ppt",
+    "slide_id": "ADANIPORTS-ppt_Q1-Page_16",
+    "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S016_C0000",
+    "company": "ADANIPORTS",
+    "quarter": "Q1",
+    "year": "FY24",
+    "page_number": 16,
+    "source_lineage": [],
+    "event_type": "Operational Performance",
+    "event_title": "APSEZ MMLPs Asset Performance",
+    "description": "APSEZ's Multi Modal Logistics Parks (MMLPs) count was 5 in FY20 and increased to 9 in Q1 FY24.",
+    "entities": [
+      {
+        "name": "APSEZ",
+        "category": "Company",
+        "role": "issuer"
+      },
+      {
+        "name": "MMLPs",
+        "category": "Asset",
+        "role": "metric"
+      },
+      {
+        "name": "FY20",
+        "category": "Time Period",
+        "role": "start_period"
+      },
+      {
+        "name": "Q1 FY24",
+        "category": "Time Period",
+        "role": "end_period"
+      }
+    ],
+    "financial_attributes": [
+      {
+        "metric": "MMLP",
+        "value": "5",
+        "unit": "MMLP",
+        "change": null,
+        "change_type": null
+      },
+      {
+        "metric": "MMLP",
+        "value": "9",
+        "unit": "MMLP",
+        "change": null,
+        "change_type": null
+      }
+    ],
+    "time": {
+      "quarter": "1",
+      "year": "2024",
+      "period": "FY",
+      "tense": "past"
+    },
+    "extraction": {
+      "confidence": 1.0
+    }
+  },
+  {
+    "event_id": "RAW_EVENT_PPT_000010",
+    "source_type": "ppt",
+    "slide_id": "ADANIPORTS-ppt_Q1-Page_16",
+    "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S016_C0000",
+    "company": "ADANIPORTS",
+    "quarter": "Q1",
+    "year": "FY24",
+    "page_number": 16,
+    "source_lineage": [],
+    "event_type": "Guidance",
+    "event_title": "APSEZ MMLPs Asset Target",
+    "description": "APSEZ targets to have 15 Multi Modal Logistics Parks (MMLPs) by FY26, covering all key markets.",
+    "entities": [
+      {
+        "name": "APSEZ",
+        "category": "Company",
+        "role": "issuer"
+      },
+      {
+        "name": "MMLPs",
+        "category": "Asset",
+        "role": "metric"
+      },
+      {
+        "name": "FY26",
+        "category": "Time Period",
+        "role": "target_period"
+      }
+    ],
+    "financial_attributes": [
+      {
+        "metric": "MMLP",
+        "value": "15",
+        "unit": "MMLP",
+        "change": null,
+        "change_type": null
+      }
+    ],
+    "time": {
+      "quarter": null,
+      "year": "2026",
+      "period": "FY",
+      "tense": "future"
+    },
+    "extraction": {
+      "confidence": 1.0
+    }
+  }
+]

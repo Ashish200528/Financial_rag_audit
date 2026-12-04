@@ -1,0 +1,18 @@
+[
+  {
+    "file": "benchmark_metadata.jsonl",
+    "original_path": "Final results\\ADANIPORTS\\benchmark_metadata.jsonl",
+    "description": "Master 115-Question Benchmark Metadata with Gold Evidence",
+    "sha256": "d341ef3d1aed1af084a1244ce8b871705f24ce658ad2771ecab5880e7fdaf164",
+    "size_bytes": 3365036,
+    "question_count": 115
+  },
+  {
+    "file": "ADANIPORTS_Final_Benchmark.txt",
+    "original_path": "RAG\\Hypergraph\\Hypergraph\\ADANIPORTS_Final_Benchmark.txt",
+    "description": "Human-Readable Financial Benchmark Reference Text",
+    "sha256": "e329641a122940ac08d797060169c9624af90bdd6358d9977beba41c9358d779",
+    "size_bytes": 3361680,
+    "question_count": 115
+  }
+]

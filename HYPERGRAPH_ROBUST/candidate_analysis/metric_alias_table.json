@@ -1,0 +1,5258 @@
+{
+ "normalization_applied": "Tier0(lowercase/trim/collapse/punct) + Tier1(conservative singularize + safe typo ebidta->ebitda)",
+ "tier2_semantic_merges_applied": false,
+ "canonical_metrics": {
+  "aaa credit rating": {
+   "raw_variants": {
+    "AAA credit rating": 1
+   },
+   "total_occurrences": 1
+  },
+  "accounting net impact": {
+   "raw_variants": {
+    "accounting net impact": 1
+   },
+   "total_occurrences": 1
+  },
+  "accounting write-off": {
+   "raw_variants": {
+    "accounting write-off": 1
+   },
+   "total_occurrences": 1
+  },
+  "acquisition": {
+   "raw_variants": {
+    "acquisitions": 1
+   },
+   "total_occurrences": 1
+  },
+  "addition of mmlp": {
+   "raw_variants": {
+    "addition of MMLPs": 1
+   },
+   "total_occurrences": 1
+  },
+  "additional volume": {
+   "raw_variants": {
+    "additional volume": 1,
+    "Additional Volume": 2
+   },
+   "total_occurrences": 3
+  },
+  "advance": {
+   "raw_variants": {
+    "advances": 2,
+    "advance": 1
+   },
+   "total_occurrences": 3
+  },
+  "advance given for future capital expenditure": {
+   "raw_variants": {
+    "advances given for future capital expenditure": 1
+   },
+   "total_occurrences": 1
+  },
+  "advance of capital expenditure": {
+   "raw_variants": {
+    "Advances of capital expenditure": 1
+   },
+   "total_occurrences": 1
+  },
+  "advance paid": {
+   "raw_variants": {
+    "advances paid": 1
+   },
+   "total_occurrences": 1
+  },
+  "advance payment": {
+   "raw_variants": {
+    "Advance Payments": 1
+   },
+   "total_occurrences": 1
+  },
+  "advance payment on lease": {
+   "raw_variants": {
+    "Advance payments on lease": 1
+   },
+   "total_occurrences": 1
+  },
+  "afto rake": {
+   "raw_variants": {
+    "AFTO rakes": 7
+   },
+   "total_occurrences": 7
+  },
+  "agri": {
+   "raw_variants": {
+    "Agri": 2
+   },
+   "total_occurrences": 2
+  },
+  "agri cargo volume change": {
+   "raw_variants": {
+    "Agri Cargo Volume Change": 2
+   },
+   "total_occurrences": 2
+  },
+  "agri rake": {
+   "raw_variants": {
+    "Agri rakes": 7
+   },
+   "total_occurrences": 7
+  },
+  "agrisilo capacity": {
+   "raw_variants": {
+    "Agrisilo capacity": 4
+   },
+   "total_occurrences": 4
+  },
+  "annuity-based income": {
+   "raw_variants": {
+    "Annuity-based income": 1
+   },
+   "total_occurrences": 1
+  },
+  "apsez domestic cargo volume growth": {
+   "raw_variants": {
+    "APSEZ domestic cargo volume growth": 1
+   },
+   "total_occurrences": 1
+  },
+  "apsez domestic cargo volume growth relative to all india cargo growth": {
+   "raw_variants": {
+    "APSEZ domestic cargo volume growth relative to all India cargo growth": 1
+   },
+   "total_occurrences": 1
+  },
+  "apsez' turnaround time": {
+   "raw_variants": {
+    "APSEZ's turnaround time": 1
+   },
+   "total_occurrences": 1
+  },
+  "asset": {
+   "raw_variants": {
+    "assets": 2
+   },
+   "total_occurrences": 2
+  },
+  "asset base": {
+   "raw_variants": {
+    "asset base": 1
+   },
+   "total_occurrences": 1
+  },
+  "asset ramp-up period": {
+   "raw_variants": {
+    "asset ramp-up period": 1
+   },
+   "total_occurrences": 1
+  },
+  "asset utilization": {
+   "raw_variants": {
+    "Asset utilization": 1
+   },
+   "total_occurrences": 1
+  },
+  "audit opinion": {
+   "raw_variants": {
+    "Audit Opinion": 1
+   },
+   "total_occurrences": 1
+  },
+  "available funding": {
+   "raw_variants": {
+    "available funding": 2
+   },
+   "total_occurrences": 2
+  },
+  "average maturity": {
+   "raw_variants": {
+    "Average Maturity": 16
+   },
+   "total_occurrences": 16
+  },
+  "average production": {
+   "raw_variants": {
+    "average production": 2
+   },
+   "total_occurrences": 2
+  },
+  "average turnaround time": {
+   "raw_variants": {
+    "average turnaround time": 10,
+    "Average Turnaround Time": 2
+   },
+   "total_occurrences": 12
+  },
+  "average turnaround time (tat)": {
+   "raw_variants": {
+    "average turnaround time (TAT)": 7
+   },
+   "total_occurrences": 7
+  },
+  "award": {
+   "raw_variants": {
+    "awards": 2
+   },
+   "total_occurrences": 2
+  },
+  "balance": {
+   "raw_variants": {
+    "balance": 1
+   },
+   "total_occurrences": 1
+  },
+  "basi point": {
+   "raw_variants": {
+    "basis points": 1
+   },
+   "total_occurrences": 1
+  },
+  "basi point increase": {
+   "raw_variants": {
+    "basis points increase": 1
+   },
+   "total_occurrences": 1
+  },
+  "beam": {
+   "raw_variants": {
+    "beam": 1,
+    "Beam": 1
+   },
+   "total_occurrences": 2
+  },
+  "beneficiarie": {
+   "raw_variants": {
+    "beneficiaries": 1
+   },
+   "total_occurrences": 1
+  },
+  "beneficiary count": {
+   "raw_variants": {
+    "beneficiary counts": 1
+   },
+   "total_occurrences": 1
+  },
+  "billing": {
+   "raw_variants": {
+    "billing": 1
+   },
+   "total_occurrences": 1
+  },
+  "bond": {
+   "raw_variants": {
+    "bonds": 1,
+    "Bonds": 3
+   },
+   "total_occurrences": 4
+  },
+  "bond buyback": {
+   "raw_variants": {
+    "bond buyback": 4
+   },
+   "total_occurrences": 4
+  },
+  "bulk cargo": {
+   "raw_variants": {
+    "bulk cargo": 1
+   },
+   "total_occurrences": 1
+  },
+  "bulk cargo transported": {
+   "raw_variants": {
+    "Bulk Cargo Transported": 2
+   },
+   "total_occurrences": 2
+  },
+  "bulk train": {
+   "raw_variants": {
+    "bulk trains": 2
+   },
+   "total_occurrences": 2
+  },
+  "bulk volume": {
+   "raw_variants": {
+    "bulk volumes": 1,
+    "Bulk Volumes": 5
+   },
+   "total_occurrences": 6
+  },
+  "bulk volume growth": {
+   "raw_variants": {
+    "Bulk Volumes Growth": 1
+   },
+   "total_occurrences": 1
+  },
+  "buyback": {
+   "raw_variants": {
+    "buybacks": 1
+   },
+   "total_occurrences": 1
+  },
+  "cagr": {
+   "raw_variants": {
+    "CAGR": 27
+   },
+   "total_occurrences": 27
+  },
+  "capacity": {
+   "raw_variants": {
+    "capacity": 8,
+    "Capacity": 1
+   },
+   "total_occurrences": 9
+  },
+  "capex": {
+   "raw_variants": {
+    "capex": 24
+   },
+   "total_occurrences": 24
+  },
+  "capex per square feet": {
+   "raw_variants": {
+    "capex per square feet": 2
+   },
+   "total_occurrences": 2
+  },
+  "capex to ebitda ratio": {
+   "raw_variants": {
+    "Capex to EBITDA Ratio": 2
+   },
+   "total_occurrences": 2
+  },
+  "capital cost": {
+   "raw_variants": {
+    "capital cost": 1
+   },
+   "total_occurrences": 1
+  },
+  "capital expenditure": {
+   "raw_variants": {
+    "capital expenditure": 28,
+    "Capital Expenditure": 3,
+    "Capital expenditure": 3
+   },
+   "total_occurrences": 34
+  },
+  "cargo": {
+   "raw_variants": {
+    "cargo": 2,
+    "Cargo": 1
+   },
+   "total_occurrences": 3
+  },
+  "cargo growth": {
+   "raw_variants": {
+    "cargo growth": 2
+   },
+   "total_occurrences": 2
+  },
+  "cargo growth rate": {
+   "raw_variants": {
+    "cargo growth rate": 1
+   },
+   "total_occurrences": 1
+  },
+  "cargo handled": {
+   "raw_variants": {
+    "cargo handled": 2
+   },
+   "total_occurrences": 2
+  },
+  "cargo handling capacity": {
+   "raw_variants": {
+    "cargo handling capacity": 2
+   },
+   "total_occurrences": 2
+  },
+  "cargo handling capacity increase": {
+   "raw_variants": {
+    "cargo handling capacity increase": 1
+   },
+   "total_occurrences": 1
+  },
+  "cargo handling volume": {
+   "raw_variants": {
+    "cargo handling volume": 6,
+    "Cargo Handling Volume": 2
+   },
+   "total_occurrences": 8
+  },
+  "cargo handling volume increase": {
+   "raw_variants": {
+    "cargo handling volume increase": 1
+   },
+   "total_occurrences": 1
+  },
+  "cargo perspective": {
+   "raw_variants": {
+    "cargo perspective": 1
+   },
+   "total_occurrences": 1
+  },
+  "cargo share": {
+   "raw_variants": {
+    "cargo share": 3
+   },
+   "total_occurrences": 3
+  },
+  "cargo throughput": {
+   "raw_variants": {
+    "cargo throughput": 2,
+    "Cargo throughput": 7
+   },
+   "total_occurrences": 9
+  },
+  "cargo traffic": {
+   "raw_variants": {
+    "cargo traffic": 1
+   },
+   "total_occurrences": 1
+  },
+  "cargo volume": {
+   "raw_variants": {
+    "cargo volumes": 17,
+    "cargo volume": 29,
+    "Cargo Volume": 4,
+    "Cargo Volumes": 3
+   },
+   "total_occurrences": 53
+  },
+  "cargo volume growth": {
+   "raw_variants": {
+    "cargo volumes growth": 3,
+    "Cargo volume growth": 2,
+    "cargo volume growth": 5
+   },
+   "total_occurrences": 10
+  },
+  "cargo volume growth rate": {
+   "raw_variants": {
+    "cargo volume growth rate": 2
+   },
+   "total_occurrences": 2
+  },
+  "cargo volume performance": {
+   "raw_variants": {
+    "cargo volume performance": 1
+   },
+   "total_occurrences": 1
+  },
+  "cargo volume share": {
+   "raw_variants": {
+    "cargo volume share": 5,
+    "cargo volumes share": 1
+   },
+   "total_occurrences": 6
+  },
+  "carrying capacity": {
+   "raw_variants": {
+    "carrying capacity": 3
+   },
+   "total_occurrences": 3
+  },
+  "cash": {
+   "raw_variants": {
+    "cash": 9,
+    "Cash": 2
+   },
+   "total_occurrences": 11
+  },
+  "cash balance": {
+   "raw_variants": {
+    "cash balance": 5
+   },
+   "total_occurrences": 5
+  },
+  "cash flow": {
+   "raw_variants": {
+    "cash flow": 3,
+    "Cash Flow": 1
+   },
+   "total_occurrences": 4
+  },
+  "cash flow inflow": {
+   "raw_variants": {
+    "Cash flow inflows": 1
+   },
+   "total_occurrences": 1
+  },
+  "cash funding": {
+   "raw_variants": {
+    "cash funding": 1
+   },
+   "total_occurrences": 1
+  },
+  "cash generated": {
+   "raw_variants": {
+    "cash generated": 1
+   },
+   "total_occurrences": 1
+  },
+  "cash impact": {
+   "raw_variants": {
+    "cash impact": 1
+   },
+   "total_occurrences": 1
+  },
+  "cash infusion": {
+   "raw_variants": {
+    "cash infusion": 1
+   },
+   "total_occurrences": 1
+  },
+  "cash level": {
+   "raw_variants": {
+    "cash level": 3
+   },
+   "total_occurrences": 3
+  },
+  "cash number": {
+   "raw_variants": {
+    "cash numbers": 1
+   },
+   "total_occurrences": 1
+  },
+  "cash outlook": {
+   "raw_variants": {
+    "cash outlook": 1
+   },
+   "total_occurrences": 1
+  },
+  "cash outlook as percentage of equity share": {
+   "raw_variants": {
+    "cash outlook as percentage of equity share": 1
+   },
+   "total_occurrences": 1
+  },
+  "cash used for acquisition of subsidiarie": {
+   "raw_variants": {
+    "Cash used for acquisition of subsidiaries": 2
+   },
+   "total_occurrences": 2
+  },
+  "circularity": {
+   "raw_variants": {
+    "Circularity": 1
+   },
+   "total_occurrences": 1
+  },
+  "coal": {
+   "raw_variants": {
+    "Coal": 2
+   },
+   "total_occurrences": 2
+  },
+  "coal cargo volume change": {
+   "raw_variants": {
+    "Coal Cargo Volume Change": 2
+   },
+   "total_occurrences": 2
+  },
+  "coal margin": {
+   "raw_variants": {
+    "Coal Margin": 3
+   },
+   "total_occurrences": 3
+  },
+  "coal production": {
+   "raw_variants": {
+    "coal production": 1
+   },
+   "total_occurrences": 1
+  },
+  "coal volume": {
+   "raw_variants": {
+    "Coal volumes": 2,
+    "Coal volume": 9,
+    "Coal Volume": 6,
+    "coal volume": 5,
+    "coal volumes": 1
+   },
+   "total_occurrences": 23
+  },
+  "coal volume for q2 fy23": {
+   "raw_variants": {
+    "Coal volume for Q2 FY23": 1
+   },
+   "total_occurrences": 1
+  },
+  "coal volume for q2 fy24": {
+   "raw_variants": {
+    "Coal volume for Q2 FY24": 1
+   },
+   "total_occurrences": 1
+  },
+  "coal volume in 9m fy23": {
+   "raw_variants": {
+    "Coal volume in 9M FY23": 1
+   },
+   "total_occurrences": 1
+  },
+  "coal volume in 9m fy24": {
+   "raw_variants": {
+    "Coal volume in 9M FY24": 1
+   },
+   "total_occurrences": 1
+  },
+  "coastal coal": {
+   "raw_variants": {
+    "Coastal Coal": 2
+   },
+   "total_occurrences": 2
+  },
+  "coastal export volume": {
+   "raw_variants": {
+    "coastal exports volume": 3
+   },
+   "total_occurrences": 3
+  },
+  "coastal import": {
+   "raw_variants": {
+    "Coastal imports": 2
+   },
+   "total_occurrences": 2
+  },
+  "coking coal": {
+   "raw_variants": {
+    "Coking Coal": 2
+   },
+   "total_occurrences": 2
+  },
+  "commissioning duration": {
+   "raw_variants": {
+    "commissioning duration": 1
+   },
+   "total_occurrences": 1
+  },
+  "commissioning time": {
+   "raw_variants": {
+    "commissioning time": 1
+   },
+   "total_occurrences": 1
+  },
+  "companie": {
+   "raw_variants": {
+    "companies": 1
+   },
+   "total_occurrences": 1
+  },
+  "companie assessed": {
+   "raw_variants": {
+    "companies assessed": 5
+   },
+   "total_occurrences": 5
+  },
+  "company cargo growth multiple of india cargo growth": {
+   "raw_variants": {
+    "Company cargo growth multiple of India cargo growth": 2
+   },
+   "total_occurrences": 2
+  },
+  "company' volume": {
+   "raw_variants": {
+    "company's volumes": 1
+   },
+   "total_occurrences": 1
+  },
+  "compensation": {
+   "raw_variants": {
+    "compensation": 1
+   },
+   "total_occurrences": 1
+  },
+  "compound annual growth rate": {
+   "raw_variants": {
+    "Compound Annual Growth Rate": 2
+   },
+   "total_occurrences": 2
+  },
+  "consolidated number": {
+   "raw_variants": {
+    "consolidated number": 1
+   },
+   "total_occurrences": 1
+  },
+  "consolidated volume": {
+   "raw_variants": {
+    "consolidated volume": 2
+   },
+   "total_occurrences": 2
+  },
+  "construction at palwal (phase 1)": {
+   "raw_variants": {
+    "Construction at Palwal (Phase 1)": 1
+   },
+   "total_occurrences": 1
+  },
+  "construction start delay": {
+   "raw_variants": {
+    "construction start delay": 1
+   },
+   "total_occurrences": 1
+  },
+  "container": {
+   "raw_variants": {
+    "Container": 2
+   },
+   "total_occurrences": 2
+  },
+  "container cargo": {
+   "raw_variants": {
+    "Container cargo": 5,
+    "container cargo": 6
+   },
+   "total_occurrences": 11
+  },
+  "container cargo growth": {
+   "raw_variants": {
+    "Containers cargo growth": 2,
+    "Container Cargo Growth": 2,
+    "container cargo growth": 1
+   },
+   "total_occurrences": 5
+  },
+  "container cargo q3 fy23": {
+   "raw_variants": {
+    "Container cargo Q3 FY23": 1
+   },
+   "total_occurrences": 1
+  },
+  "container cargo q3 fy24": {
+   "raw_variants": {
+    "Container cargo Q3 FY24": 1
+   },
+   "total_occurrences": 1
+  },
+  "container cargo share": {
+   "raw_variants": {
+    "Container cargo share": 4
+   },
+   "total_occurrences": 4
+  },
+  "container cargo volume": {
+   "raw_variants": {
+    "container cargo volume": 2,
+    "Container cargo volume": 14,
+    "Container cargo volumes": 1
+   },
+   "total_occurrences": 17
+  },
+  "container cargo volume change": {
+   "raw_variants": {
+    "Container Cargo Volume Change": 2
+   },
+   "total_occurrences": 2
+  },
+  "container demand": {
+   "raw_variants": {
+    "container demand": 1
+   },
+   "total_occurrences": 1
+  },
+  "container growth": {
+   "raw_variants": {
+    "container growth": 4
+   },
+   "total_occurrences": 4
+  },
+  "container manufacturing base": {
+   "raw_variants": {
+    "container manufacturing base": 1
+   },
+   "total_occurrences": 1
+  },
+  "container perspective": {
+   "raw_variants": {
+    "container perspective": 1
+   },
+   "total_occurrences": 1
+  },
+  "container rail handling capacity": {
+   "raw_variants": {
+    "container rail handling capacity": 1
+   },
+   "total_occurrences": 1
+  },
+  "container rake": {
+   "raw_variants": {
+    "Container rakes": 3,
+    "container rakes": 6
+   },
+   "total_occurrences": 9
+  },
+  "container traffic": {
+   "raw_variants": {
+    "container traffic": 1
+   },
+   "total_occurrences": 1
+  },
+  "container train": {
+   "raw_variants": {
+    "container trains": 2,
+    "Container trains": 1
+   },
+   "total_occurrences": 3
+  },
+  "container volume": {
+   "raw_variants": {
+    "container volumes": 3,
+    "container volume": 4,
+    "Container volumes": 3,
+    "Container Volume": 1,
+    "Container volume": 6
+   },
+   "total_occurrences": 17
+  },
+  "container volume growth": {
+   "raw_variants": {
+    "container volume growth": 2
+   },
+   "total_occurrences": 2
+  },
+  "container year-on-year growth": {
+   "raw_variants": {
+    "container year-on-year growth": 1
+   },
+   "total_occurrences": 1
+  },
+  "contract duration": {
+   "raw_variants": {
+    "contract duration": 1
+   },
+   "total_occurrences": 1
+  },
+  "contribution to overall growth": {
+   "raw_variants": {
+    "contribution to overall growth": 3
+   },
+   "total_occurrences": 3
+  },
+  "contribution to total volume change": {
+   "raw_variants": {
+    "Contribution to total volume change": 1
+   },
+   "total_occurrences": 1
+  },
+  "contribution to total volume growth": {
+   "raw_variants": {
+    "contribution to total volume growth": 1
+   },
+   "total_occurrences": 1
+  },
+  "copper concentrate": {
+   "raw_variants": {
+    "copper concentrate": 1
+   },
+   "total_occurrences": 1
+  },
+  "cost": {
+   "raw_variants": {
+    "cost": 1
+   },
+   "total_occurrences": 1
+  },
+  "cost competitiveness": {
+   "raw_variants": {
+    "cost competitiveness": 2
+   },
+   "total_occurrences": 2
+  },
+  "cost of a greenfield capital expenditure": {
+   "raw_variants": {
+    "cost of a greenfield capital expenditure": 1
+   },
+   "total_occurrences": 1
+  },
+  "cost of cargo": {
+   "raw_variants": {
+    "cost of cargo": 1
+   },
+   "total_occurrences": 1
+  },
+  "cost of debt": {
+   "raw_variants": {
+    "cost of debt": 2
+   },
+   "total_occurrences": 2
+  },
+  "cost of incremental capacity": {
+   "raw_variants": {
+    "cost of incremental capacity": 1
+   },
+   "total_occurrences": 1
+  },
+  "cost of incremental capacity relative to greenfield capital expenditure": {
+   "raw_variants": {
+    "cost of incremental capacity relative to greenfield capital expenditure": 2
+   },
+   "total_occurrences": 2
+  },
+  "count": {
+   "raw_variants": {
+    "count": 7
+   },
+   "total_occurrences": 7
+  },
+  "count of train": {
+   "raw_variants": {
+    "count of trains": 2
+   },
+   "total_occurrences": 2
+  },
+  "crane": {
+   "raw_variants": {
+    "cranes": 1
+   },
+   "total_occurrences": 1
+  },
+  "credit outlook": {
+   "raw_variants": {
+    "credit outlook": 2
+   },
+   "total_occurrences": 2
+  },
+  "credit rating": {
+   "raw_variants": {
+    "Credit Rating": 1,
+    "credit rating": 2
+   },
+   "total_occurrences": 3
+  },
+  "criteria": {
+   "raw_variants": {
+    "criteria": 1
+   },
+   "total_occurrences": 1
+  },
+  "crude + gas": {
+   "raw_variants": {
+    "Crude + Gas": 2
+   },
+   "total_occurrences": 2
+  },
+  "crude + gas cargo volume change": {
+   "raw_variants": {
+    "Crude + Gas Cargo Volume Change": 2
+   },
+   "total_occurrences": 2
+  },
+  "crude cargo share": {
+   "raw_variants": {
+    "Crude cargo share": 3
+   },
+   "total_occurrences": 3
+  },
+  "crude soya bean oil": {
+   "raw_variants": {
+    "Crude Soya Bean Oil": 1
+   },
+   "total_occurrences": 1
+  },
+  "crude soya bean oil shipment": {
+   "raw_variants": {
+    "Crude Soya Bean Oil shipment": 1
+   },
+   "total_occurrences": 1
+  },
+  "csr expenditure": {
+   "raw_variants": {
+    "CSR expenditure": 1
+   },
+   "total_occurrences": 1
+  },
+  "csr spend": {
+   "raw_variants": {
+    "CSR Spend": 2
+   },
+   "total_occurrences": 2
+  },
+  "debenture": {
+   "raw_variants": {
+    "debentures": 1
+   },
+   "total_occurrences": 1
+  },
+  "debt": {
+   "raw_variants": {
+    "debt": 1
+   },
+   "total_occurrences": 1
+  },
+  "debt equity ratio": {
+   "raw_variants": {
+    "debt equity ratio": 2
+   },
+   "total_occurrences": 2
+  },
+  "debt maturity profile": {
+   "raw_variants": {
+    "debt maturity profile": 1
+   },
+   "total_occurrences": 1
+  },
+  "debt-to-ebitda": {
+   "raw_variants": {
+    "debt-to-EBITDA": 1
+   },
+   "total_occurrences": 1
+  },
+  "debt-to-ebitda target": {
+   "raw_variants": {
+    "debt-to-EBITDA target": 1
+   },
+   "total_occurrences": 1
+  },
+  "decade": {
+   "raw_variants": {
+    "decades": 2
+   },
+   "total_occurrences": 2
+  },
+  "decline": {
+   "raw_variants": {
+    "decline": 1
+   },
+   "total_occurrences": 1
+  },
+  "decrease": {
+   "raw_variants": {
+    "decrease": 1
+   },
+   "total_occurrences": 1
+  },
+  "deep draft water depth": {
+   "raw_variants": {
+    "deep draft water depth": 1
+   },
+   "total_occurrences": 1
+  },
+  "deepest draft": {
+   "raw_variants": {
+    "deepest draft": 1
+   },
+   "total_occurrences": 1
+  },
+  "depreciation": {
+   "raw_variants": {
+    "depreciation": 1
+   },
+   "total_occurrences": 1
+  },
+  "dii": {
+   "raw_variants": {
+    "DII": 4
+   },
+   "total_occurrences": 4
+  },
+  "displacement": {
+   "raw_variants": {
+    "displacement": 2
+   },
+   "total_occurrences": 2
+  },
+  "distance advantage over jnpt": {
+   "raw_variants": {
+    "distance advantage over JNPT": 1
+   },
+   "total_occurrences": 1
+  },
+  "distance advantage over pipavav": {
+   "raw_variants": {
+    "distance advantage over Pipavav": 1
+   },
+   "total_occurrences": 1
+  },
+  "dividend": {
+   "raw_variants": {
+    "dividend": 6
+   },
+   "total_occurrences": 6
+  },
+  "dividend payout": {
+   "raw_variants": {
+    "dividend payout": 4
+   },
+   "total_occurrences": 4
+  },
+  "dividend per share": {
+   "raw_variants": {
+    "dividend per share": 2
+   },
+   "total_occurrences": 2
+  },
+  "dividend policy": {
+   "raw_variants": {
+    "dividend policy": 1
+   },
+   "total_occurrences": 1
+  },
+  "domestic apsez port": {
+   "raw_variants": {
+    "domestic APSEZ ports": 1
+   },
+   "total_occurrences": 1
+  },
+  "domestic bond": {
+   "raw_variants": {
+    "domestic bonds": 1
+   },
+   "total_occurrences": 1
+  },
+  "domestic cargo growth": {
+   "raw_variants": {
+    "Domestic cargo growth": 2
+   },
+   "total_occurrences": 2
+  },
+  "domestic cargo volume": {
+   "raw_variants": {
+    "domestic cargo volumes": 1,
+    "domestic cargo volume": 12
+   },
+   "total_occurrences": 13
+  },
+  "domestic container volume": {
+   "raw_variants": {
+    "domestic container volume": 6
+   },
+   "total_occurrences": 6
+  },
+  "domestic port": {
+   "raw_variants": {
+    "domestic ports": 1
+   },
+   "total_occurrences": 1
+  },
+  "domestic port ebitda margin": {
+   "raw_variants": {
+    "Domestic port EBITDA margins": 2,
+    "domestic port EBITDA margins": 1
+   },
+   "total_occurrences": 3
+  },
+  "domestic port ebitda margin improvement": {
+   "raw_variants": {
+    "Domestic port EBITDA margins improvement": 1
+   },
+   "total_occurrences": 1
+  },
+  "domestic port margin": {
+   "raw_variants": {
+    "domestic port margin": 2
+   },
+   "total_occurrences": 2
+  },
+  "double-stack ratio": {
+   "raw_variants": {
+    "double-stack ratio": 3
+   },
+   "total_occurrences": 3
+  },
+  "draft": {
+   "raw_variants": {
+    "draft": 3
+   },
+   "total_occurrences": 3
+  },
+  "draught": {
+   "raw_variants": {
+    "draught": 3
+   },
+   "total_occurrences": 3
+  },
+  "dry bulk cargo growth": {
+   "raw_variants": {
+    "Dry bulk cargo growth": 2
+   },
+   "total_occurrences": 2
+  },
+  "dry bulk growth": {
+   "raw_variants": {
+    "dry bulk growth": 4
+   },
+   "total_occurrences": 4
+  },
+  "dry bulk volume growth": {
+   "raw_variants": {
+    "dry bulk volume growth": 2
+   },
+   "total_occurrences": 2
+  },
+  "dry bulk year-on-year growth": {
+   "raw_variants": {
+    "dry bulk year-on-year growth": 1
+   },
+   "total_occurrences": 1
+  },
+  "dry cargo": {
+   "raw_variants": {
+    "Dry cargo": 5,
+    "dry cargo": 4
+   },
+   "total_occurrences": 9
+  },
+  "dry cargo q3 fy23": {
+   "raw_variants": {
+    "Dry cargo Q3 FY23": 1
+   },
+   "total_occurrences": 1
+  },
+  "dry cargo q3 fy24": {
+   "raw_variants": {
+    "Dry cargo Q3 FY24": 1
+   },
+   "total_occurrences": 1
+  },
+  "dry cargo volume": {
+   "raw_variants": {
+    "Dry cargo volume": 25,
+    "Dry cargo volumes": 2,
+    "dry cargo volumes": 1
+   },
+   "total_occurrences": 28
+  },
+  "dry cargo volume growth": {
+   "raw_variants": {
+    "Dry cargo volumes growth": 1,
+    "dry cargo volumes growth": 1
+   },
+   "total_occurrences": 2
+  },
+  "dry volume": {
+   "raw_variants": {
+    "Dry volume": 8
+   },
+   "total_occurrences": 8
+  },
+  "duration": {
+   "raw_variants": {
+    "duration": 4,
+    "Duration": 1
+   },
+   "total_occurrences": 5
+  },
+  "duration of impact": {
+   "raw_variants": {
+    "duration of impact": 2
+   },
+   "total_occurrences": 2
+  },
+  "duration of investigation": {
+   "raw_variants": {
+    "duration of investigation": 1
+   },
+   "total_occurrences": 1
+  },
+  "e-rtg": {
+   "raw_variants": {
+    "e-RTGs": 2
+   },
+   "total_occurrences": 2
+  },
+  "east coast cargo volume share": {
+   "raw_variants": {
+    "East Coast cargo volume share": 2
+   },
+   "total_occurrences": 2
+  },
+  "east coast cargo volume share in fy23": {
+   "raw_variants": {
+    "East Coast cargo volume share in FY23": 1
+   },
+   "total_occurrences": 1
+  },
+  "east coast cargo volume share in fy24": {
+   "raw_variants": {
+    "East Coast cargo volume share in FY24": 1
+   },
+   "total_occurrences": 1
+  },
+  "east coast domestic cargo volume": {
+   "raw_variants": {
+    "East Coast domestic cargo volumes": 2
+   },
+   "total_occurrences": 2
+  },
+  "east coast share": {
+   "raw_variants": {
+    "East Coast share": 2
+   },
+   "total_occurrences": 2
+  },
+  "east coast share of cargo volume": {
+   "raw_variants": {
+    "East Coast share of cargo volume": 5
+   },
+   "total_occurrences": 5
+  },
+  "ebitda": {
+   "raw_variants": {
+    "EBITDA": 130,
+    "EBIDTA": 1
+   },
+   "total_occurrences": 131
+  },
+  "ebitda after excluding the forex impact": {
+   "raw_variants": {
+    "EBITDA after excluding the forex impact": 2
+   },
+   "total_occurrences": 2
+  },
+  "ebitda after excluding the forex impact growth": {
+   "raw_variants": {
+    "EBITDA after excluding the forex impact growth": 1
+   },
+   "total_occurrences": 1
+  },
+  "ebitda cagr": {
+   "raw_variants": {
+    "EBITDA CAGR": 2
+   },
+   "total_occurrences": 2
+  },
+  "ebitda excluding forex impact": {
+   "raw_variants": {
+    "EBITDA excluding forex impact": 2
+   },
+   "total_occurrences": 2
+  },
+  "ebitda excluding forex impact growth": {
+   "raw_variants": {
+    "EBITDA excluding forex impact growth": 1
+   },
+   "total_occurrences": 1
+  },
+  "ebitda in h1 fy23": {
+   "raw_variants": {
+    "EBITDA in H1 FY23": 1
+   },
+   "total_occurrences": 1
+  },
+  "ebitda in h1 fy24": {
+   "raw_variants": {
+    "EBITDA in H1 FY24": 1
+   },
+   "total_occurrences": 1
+  },
+  "ebitda including forex impact": {
+   "raw_variants": {
+    "EBITDA including forex impact": 2
+   },
+   "total_occurrences": 2
+  },
+  "ebitda including forex impact growth": {
+   "raw_variants": {
+    "EBITDA including forex impact growth": 1
+   },
+   "total_occurrences": 1
+  },
+  "ebitda margin": {
+   "raw_variants": {
+    "EBITDA margin": 29,
+    "EBITDA margins": 12,
+    "EBITDA Margin": 38
+   },
+   "total_occurrences": 79
+  },
+  "ebitda margin expansion": {
+   "raw_variants": {
+    "EBITDA margin expansion": 4
+   },
+   "total_occurrences": 4
+  },
+  "ebitda margin in h1 fy23": {
+   "raw_variants": {
+    "EBITDA margin in H1 FY23": 1
+   },
+   "total_occurrences": 1
+  },
+  "ebitda margin in h1 fy24": {
+   "raw_variants": {
+    "EBITDA margin in H1 FY24": 1
+   },
+   "total_occurrences": 1
+  },
+  "ebitda margin of logistic business": {
+   "raw_variants": {
+    "EBITDA margin of logistics business": 2
+   },
+   "total_occurrences": 2
+  },
+  "ebitda margin of logistic business increase": {
+   "raw_variants": {
+    "EBITDA margin of logistics business increase": 1
+   },
+   "total_occurrences": 1
+  },
+  "ebitda with forex impact": {
+   "raw_variants": {
+    "EBITDA with forex impact": 3
+   },
+   "total_occurrences": 3
+  },
+  "ebitda with forex impact year-over-year jump": {
+   "raw_variants": {
+    "EBITDA with forex impact year-over-year jump": 1
+   },
+   "total_occurrences": 1
+  },
+  "economy": {
+   "raw_variants": {
+    "economy": 2
+   },
+   "total_occurrences": 2
+  },
+  "economy of scale": {
+   "raw_variants": {
+    "economy of scale": 1
+   },
+   "total_occurrences": 1
+  },
+  "edition": {
+   "raw_variants": {
+    "edition": 1
+   },
+   "total_occurrences": 1
+  },
+  "efficiency factor": {
+   "raw_variants": {
+    "Efficiency factors": 1
+   },
+   "total_occurrences": 1
+  },
+  "emission": {
+   "raw_variants": {
+    "Emissions": 1
+   },
+   "total_occurrences": 1
+  },
+  "energy generation capacity": {
+   "raw_variants": {
+    "energy generation capacity": 1
+   },
+   "total_occurrences": 1
+  },
+  "environmental pillar score": {
+   "raw_variants": {
+    "Environmental pillar score": 2
+   },
+   "total_occurrences": 2
+  },
+  "environmental policy & management system": {
+   "raw_variants": {
+    "Environmental Policy & Management systems": 1
+   },
+   "total_occurrences": 1
+  },
+  "equity": {
+   "raw_variants": {
+    "equity": 2
+   },
+   "total_occurrences": 2
+  },
+  "equity consideration": {
+   "raw_variants": {
+    "Equity Consideration": 2,
+    "equity consideration": 2
+   },
+   "total_occurrences": 4
+  },
+  "equity contribution": {
+   "raw_variants": {
+    "equity contribution": 2
+   },
+   "total_occurrences": 2
+  },
+  "equity return": {
+   "raw_variants": {
+    "equity return": 2
+   },
+   "total_occurrences": 2
+  },
+  "equity share": {
+   "raw_variants": {
+    "equity share": 1
+   },
+   "total_occurrences": 1
+  },
+  "equity stake": {
+   "raw_variants": {
+    "equity stake": 2
+   },
+   "total_occurrences": 2
+  },
+  "esg ranking": {
+   "raw_variants": {
+    "ESG ranking": 2
+   },
+   "total_occurrences": 2
+  },
+  "esg risk rating": {
+   "raw_variants": {
+    "ESG risk rating": 3
+   },
+   "total_occurrences": 3
+  },
+  "esg score": {
+   "raw_variants": {
+    "ESG score": 2
+   },
+   "total_occurrences": 2
+  },
+  "estimated investment": {
+   "raw_variants": {
+    "estimated investment": 2
+   },
+   "total_occurrences": 2
+  },
+  "exim coal": {
+   "raw_variants": {
+    "Exim Coal": 2
+   },
+   "total_occurrences": 2
+  },
+  "expansion": {
+   "raw_variants": {
+    "expansion": 1
+   },
+   "total_occurrences": 1
+  },
+  "export": {
+   "raw_variants": {
+    "export": 2
+   },
+   "total_occurrences": 2
+  },
+  "export of manufactured good": {
+   "raw_variants": {
+    "exports of manufactured goods": 1
+   },
+   "total_occurrences": 1
+  },
+  "exposure": {
+   "raw_variants": {
+    "exposures": 1
+   },
+   "total_occurrences": 1
+  },
+  "facility": {
+   "raw_variants": {
+    "facility": 2
+   },
+   "total_occurrences": 2
+  },
+  "fertilizer": {
+   "raw_variants": {
+    "Fertilizers": 2
+   },
+   "total_occurrences": 2
+  },
+  "fertilizer cargo volume change": {
+   "raw_variants": {
+    "Fertilizers Cargo Volume Change": 2
+   },
+   "total_occurrences": 2
+  },
+  "fertilizer vessel parcel size": {
+   "raw_variants": {
+    "fertilizer vessel parcel size": 2
+   },
+   "total_occurrences": 2
+  },
+  "ffo": {
+   "raw_variants": {
+    "FFO": 1
+   },
+   "total_occurrences": 1
+  },
+  "ffo / gross debt": {
+   "raw_variants": {
+    "FFO / Gross Debt": 2
+   },
+   "total_occurrences": 2
+  },
+  "ffo / net debt": {
+   "raw_variants": {
+    "FFO / Net Debt": 2
+   },
+   "total_occurrences": 2
+  },
+  "ffo interest coverage": {
+   "raw_variants": {
+    "FFO Interest coverage": 2
+   },
+   "total_occurrences": 2
+  },
+  "financial result": {
+   "raw_variants": {
+    "Financial Results": 1
+   },
+   "total_occurrences": 1
+  },
+  "financing commitment": {
+   "raw_variants": {
+    "financing commitment": 6,
+    "Financing Commitment": 2
+   },
+   "total_occurrences": 8
+  },
+  "first half capex": {
+   "raw_variants": {
+    "first half capex": 1
+   },
+   "total_occurrences": 1
+  },
+  "foreign debt": {
+   "raw_variants": {
+    "foreign debt": 1
+   },
+   "total_occurrences": 1
+  },
+  "free cash flow": {
+   "raw_variants": {
+    "free cash flow": 1
+   },
+   "total_occurrences": 1
+  },
+  "freight rate": {
+   "raw_variants": {
+    "freight rates": 1
+   },
+   "total_occurrences": 1
+  },
+  "fund from operation": {
+   "raw_variants": {
+    "Funds from operation": 1
+   },
+   "total_occurrences": 1
+  },
+  "funding": {
+   "raw_variants": {
+    "funding": 2
+   },
+   "total_occurrences": 2
+  },
+  "funding commitment": {
+   "raw_variants": {
+    "funding commitment": 2
+   },
+   "total_occurrences": 2
+  },
+  "funding mix": {
+   "raw_variants": {
+    "funding mix": 3
+   },
+   "total_occurrences": 3
+  },
+  "funding mix from bond": {
+   "raw_variants": {
+    "funding mix from Bonds": 1
+   },
+   "total_occurrences": 1
+  },
+  "funding mix from global international bank": {
+   "raw_variants": {
+    "funding mix from Global International Banks": 1
+   },
+   "total_occurrences": 1
+  },
+  "funding mix from psus": {
+   "raw_variants": {
+    "funding mix from PSUs": 1
+   },
+   "total_occurrences": 1
+  },
+  "fy '24 capex guidance": {
+   "raw_variants": {
+    "FY '24 capex guidance": 1
+   },
+   "total_occurrences": 1
+  },
+  "gdp growth": {
+   "raw_variants": {
+    "GDP growth": 4
+   },
+   "total_occurrences": 4
+  },
+  "general bond": {
+   "raw_variants": {
+    "general bonds": 1
+   },
+   "total_occurrences": 1
+  },
+  "global int. bank": {
+   "raw_variants": {
+    "Global Int. Banks": 2
+   },
+   "total_occurrences": 2
+  },
+  "global int. bank funding mix": {
+   "raw_variants": {
+    "Global Int. Banks funding mix": 1
+   },
+   "total_occurrences": 1
+  },
+  "global international bank": {
+   "raw_variants": {
+    "Global International Banks": 1
+   },
+   "total_occurrences": 1
+  },
+  "global rank": {
+   "raw_variants": {
+    "Global Rank": 1
+   },
+   "total_occurrences": 1
+  },
+  "global warming limit": {
+   "raw_variants": {
+    "global warming limit": 1
+   },
+   "total_occurrences": 1
+  },
+  "gpwi cargo": {
+   "raw_variants": {
+    "GPWIS cargo": 2
+   },
+   "total_occurrences": 2
+  },
+  "gpwi rake": {
+   "raw_variants": {
+    "GPWIS rakes": 8
+   },
+   "total_occurrences": 8
+  },
+  "gpwi train": {
+   "raw_variants": {
+    "GPWIS trains": 1
+   },
+   "total_occurrences": 1
+  },
+  "gpwi volume": {
+   "raw_variants": {
+    "GPWIS volumes": 6
+   },
+   "total_occurrences": 6
+  },
+  "gpwi volume increase": {
+   "raw_variants": {
+    "GPWIS volumes increase": 1
+   },
+   "total_occurrences": 1
+  },
+  "gpwi volume increase year-on-year": {
+   "raw_variants": {
+    "GPWIS volumes increase year-on-year": 1
+   },
+   "total_occurrences": 1
+  },
+  "grain silo capacity": {
+   "raw_variants": {
+    "grain silos capacity": 5
+   },
+   "total_occurrences": 5
+  },
+  "gross amount": {
+   "raw_variants": {
+    "gross amount": 2
+   },
+   "total_occurrences": 2
+  },
+  "gross capital expenditure": {
+   "raw_variants": {
+    "Gross Capital Expenditure": 1
+   },
+   "total_occurrences": 1
+  },
+  "gross debt": {
+   "raw_variants": {
+    "gross debt": 4,
+    "Gross debt": 1,
+    "Gross Debt": 16
+   },
+   "total_occurrences": 21
+  },
+  "growth": {
+   "raw_variants": {
+    "growth": 53,
+    "Growth": 4
+   },
+   "total_occurrences": 57
+  },
+  "growth factor": {
+   "raw_variants": {
+    "growth factor": 1
+   },
+   "total_occurrences": 1
+  },
+  "growth for coal": {
+   "raw_variants": {
+    "growth for coal": 1
+   },
+   "total_occurrences": 1
+  },
+  "growth for container": {
+   "raw_variants": {
+    "growth for container": 1
+   },
+   "total_occurrences": 1
+  },
+  "growth in rail volume": {
+   "raw_variants": {
+    "growth in rail volume": 3
+   },
+   "total_occurrences": 3
+  },
+  "growth on the container side": {
+   "raw_variants": {
+    "growth on the container side": 1
+   },
+   "total_occurrences": 1
+  },
+  "growth outlook duration": {
+   "raw_variants": {
+    "growth outlook duration": 1
+   },
+   "total_occurrences": 1
+  },
+  "growth rate": {
+   "raw_variants": {
+    "Growth Rate": 4,
+    "growth rate": 13
+   },
+   "total_occurrences": 17
+  },
+  "growth rate multiple": {
+   "raw_variants": {
+    "growth rate multiple": 1
+   },
+   "total_occurrences": 1
+  },
+  "growth target": {
+   "raw_variants": {
+    "growth targets": 3
+   },
+   "total_occurrences": 3
+  },
+  "growth trend": {
+   "raw_variants": {
+    "growth trend": 1
+   },
+   "total_occurrences": 1
+  },
+  "guidance": {
+   "raw_variants": {
+    "Guidance": 2
+   },
+   "total_occurrences": 2
+  },
+  "guidance duration": {
+   "raw_variants": {
+    "guidance duration": 1
+   },
+   "total_occurrences": 1
+  },
+  "handling capacity": {
+   "raw_variants": {
+    "Handling Capacity": 2
+   },
+   "total_occurrences": 2
+  },
+  "handling volume": {
+   "raw_variants": {
+    "handling volume": 2
+   },
+   "total_occurrences": 2
+  },
+  "hedged": {
+   "raw_variants": {
+    "hedged": 1
+   },
+   "total_occurrences": 1
+  },
+  "higher": {
+   "raw_variants": {
+    "higher": 3
+   },
+   "total_occurrences": 3
+  },
+  "hinterland accessibility": {
+   "raw_variants": {
+    "Hinterland Accessibility": 1
+   },
+   "total_occurrences": 1
+  },
+  "hurdle rate": {
+   "raw_variants": {
+    "hurdle rate": 1
+   },
+   "total_occurrences": 1
+  },
+  "hybrid cluster capacity": {
+   "raw_variants": {
+    "Hybrid cluster capacity": 2
+   },
+   "total_occurrences": 2
+  },
+  "hydrolysi pi gas (hpg)": {
+   "raw_variants": {
+    "Hydrolysis Pi Gas (HPG)": 1
+   },
+   "total_occurrences": 1
+  },
+  "icd balance": {
+   "raw_variants": {
+    "ICD balance": 2
+   },
+   "total_occurrences": 2
+  },
+  "icds": {
+   "raw_variants": {
+    "ICDs": 1
+   },
+   "total_occurrences": 1
+  },
+  "impact on cash": {
+   "raw_variants": {
+    "impact on cash": 1
+   },
+   "total_occurrences": 1
+  },
+  "impairment loss": {
+   "raw_variants": {
+    "impairment loss": 2
+   },
+   "total_occurrences": 2
+  },
+  "import": {
+   "raw_variants": {
+    "import": 2
+   },
+   "total_occurrences": 2
+  },
+  "income": {
+   "raw_variants": {
+    "Income": 1
+   },
+   "total_occurrences": 1
+  },
+  "increase": {
+   "raw_variants": {
+    "increase": 10
+   },
+   "total_occurrences": 10
+  },
+  "increase in cargo handling volume": {
+   "raw_variants": {
+    "increase in cargo handling volume": 1
+   },
+   "total_occurrences": 1
+  },
+  "increase in total volume": {
+   "raw_variants": {
+    "increase in total volume": 1
+   },
+   "total_occurrences": 1
+  },
+  "increase year-on-year": {
+   "raw_variants": {
+    "increase year-on-year": 1
+   },
+   "total_occurrences": 1
+  },
+  "india cargo growth": {
+   "raw_variants": {
+    "India cargo growth": 2
+   },
+   "total_occurrences": 2
+  },
+  "india cargo growth rate": {
+   "raw_variants": {
+    "India cargo growth rate": 3
+   },
+   "total_occurrences": 3
+  },
+  "inflow": {
+   "raw_variants": {
+    "inflows": 1
+   },
+   "total_occurrences": 1
+  },
+  "initial investment": {
+   "raw_variants": {
+    "initial investment": 1
+   },
+   "total_occurrences": 1
+  },
+  "interest": {
+   "raw_variants": {
+    "Interest": 1
+   },
+   "total_occurrences": 1
+  },
+  "international cargo volume": {
+   "raw_variants": {
+    "international cargo volume": 6
+   },
+   "total_occurrences": 6
+  },
+  "international container volume": {
+   "raw_variants": {
+    "international container volume": 4
+   },
+   "total_occurrences": 4
+  },
+  "investment": {
+   "raw_variants": {
+    "investments": 1,
+    "Investment": 8,
+    "investment": 5,
+    "Investments": 1
+   },
+   "total_occurrences": 15
+  },
+  "investment amount": {
+   "raw_variants": {
+    "investment amount": 2,
+    "Investment Amount": 2
+   },
+   "total_occurrences": 4
+  },
+  "investment grade rating": {
+   "raw_variants": {
+    "Investment Grade Rating": 1
+   },
+   "total_occurrences": 1
+  },
+  "investment percentage": {
+   "raw_variants": {
+    "investment percentage": 1
+   },
+   "total_occurrences": 1
+  },
+  "iron ore fine discharge": {
+   "raw_variants": {
+    "iron ore fines discharge": 1
+   },
+   "total_occurrences": 1
+  },
+  "joint venture associate income": {
+   "raw_variants": {
+    "Joint venture associate income": 1
+   },
+   "total_occurrences": 1
+  },
+  "journey time": {
+   "raw_variants": {
+    "journey times": 1
+   },
+   "total_occurrences": 1
+  },
+  "jump": {
+   "raw_variants": {
+    "jump": 1
+   },
+   "total_occurrences": 1
+  },
+  "land bank": {
+   "raw_variants": {
+    "land bank": 17,
+    "Land Bank": 2
+   },
+   "total_occurrences": 19
+  },
+  "land figure": {
+   "raw_variants": {
+    "land figures": 1
+   },
+   "total_occurrences": 1
+  },
+  "land monetization": {
+   "raw_variants": {
+    "Land monetization": 1
+   },
+   "total_occurrences": 1
+  },
+  "lane": {
+   "raw_variants": {
+    "lane": 1
+   },
+   "total_occurrences": 1
+  },
+  "length": {
+   "raw_variants": {
+    "length": 3
+   },
+   "total_occurrences": 3
+  },
+  "length overall (loa)": {
+   "raw_variants": {
+    "length overall (LOA)": 1,
+    "Length Overall (LOA)": 1
+   },
+   "total_occurrences": 2
+  },
+  "leverage": {
+   "raw_variants": {
+    "Leverage": 1,
+    "leverage": 5
+   },
+   "total_occurrences": 6
+  },
+  "leverage level": {
+   "raw_variants": {
+    "leverage level": 1
+   },
+   "total_occurrences": 1
+  },
+  "liquid & gas cargo": {
+   "raw_variants": {
+    "Liquid & Gas Cargo": 1,
+    "liquid & gas cargo": 1
+   },
+   "total_occurrences": 2
+  },
+  "liquid & gas cargo growth": {
+   "raw_variants": {
+    "liquid & gas cargo growth": 1
+   },
+   "total_occurrences": 1
+  },
+  "liquid (inc crude) cargo": {
+   "raw_variants": {
+    "Liquid (Inc Crude) cargo": 1
+   },
+   "total_occurrences": 1
+  },
+  "liquid (inc crude) cargo q3 fy23": {
+   "raw_variants": {
+    "Liquid (Inc Crude) cargo Q3 FY23": 1
+   },
+   "total_occurrences": 1
+  },
+  "liquid (inc crude) cargo q3 fy24": {
+   "raw_variants": {
+    "Liquid (Inc Crude) cargo Q3 FY24": 1
+   },
+   "total_occurrences": 1
+  },
+  "liquid (inc crude) cargo volume": {
+   "raw_variants": {
+    "Liquid (Inc Crude) cargo volume": 3
+   },
+   "total_occurrences": 3
+  },
+  "liquid (including gas) growth": {
+   "raw_variants": {
+    "liquids (including gas) growth": 2
+   },
+   "total_occurrences": 2
+  },
+  "liquid and gas cargo growth": {
+   "raw_variants": {
+    "Liquid and gas cargo growth": 2
+   },
+   "total_occurrences": 2
+  },
+  "liquid and gas growth": {
+   "raw_variants": {
+    "liquids and gas growth": 2
+   },
+   "total_occurrences": 2
+  },
+  "liquid cargo": {
+   "raw_variants": {
+    "Liquid cargo": 4,
+    "liquid cargo": 4
+   },
+   "total_occurrences": 8
+  },
+  "liquid cargo volume": {
+   "raw_variants": {
+    "Liquid cargo volume": 14
+   },
+   "total_occurrences": 14
+  },
+  "liquid gas volume growth": {
+   "raw_variants": {
+    "liquid gas volume growth": 2
+   },
+   "total_occurrences": 2
+  },
+  "liquid volume": {
+   "raw_variants": {
+    "Liquid volume": 3
+   },
+   "total_occurrences": 3
+  },
+  "liquid year-on-year growth": {
+   "raw_variants": {
+    "liquids year-on-year growth": 1
+   },
+   "total_occurrences": 1
+  },
+  "loan": {
+   "raw_variants": {
+    "Loans": 1,
+    "loans": 1,
+    "loan": 1
+   },
+   "total_occurrences": 3
+  },
+  "loan duration": {
+   "raw_variants": {
+    "loan duration": 1
+   },
+   "total_occurrences": 1
+  },
+  "loan outstanding": {
+   "raw_variants": {
+    "loans outstanding": 2
+   },
+   "total_occurrences": 2
+  },
+  "locomotive": {
+   "raw_variants": {
+    "locomotives": 2,
+    "locomotive": 2
+   },
+   "total_occurrences": 4
+  },
+  "logistic": {
+   "raw_variants": {
+    "logistics": 1
+   },
+   "total_occurrences": 1
+  },
+  "logistic ebitda": {
+   "raw_variants": {
+    "Logistics EBITDA": 1
+   },
+   "total_occurrences": 1
+  },
+  "logistic ebitda margin": {
+   "raw_variants": {
+    "logistics EBITDA margins": 1
+   },
+   "total_occurrences": 1
+  },
+  "logistic park commissioned": {
+   "raw_variants": {
+    "logistic parks commissioned": 1
+   },
+   "total_occurrences": 1
+  },
+  "loss": {
+   "raw_variants": {
+    "loss": 1
+   },
+   "total_occurrences": 1
+  },
+  "major cargo categorie": {
+   "raw_variants": {
+    "major cargo categories": 1
+   },
+   "total_occurrences": 1
+  },
+  "major ports' turnaround time in fy18": {
+   "raw_variants": {
+    "Major Ports' turnaround time in FY18": 1
+   },
+   "total_occurrences": 1
+  },
+  "major ports' turnaround time in fy23": {
+   "raw_variants": {
+    "Major Ports' turnaround time in FY23": 1
+   },
+   "total_occurrences": 1
+  },
+  "mandra margin": {
+   "raw_variants": {
+    "Mandra margins": 3
+   },
+   "total_occurrences": 3
+  },
+  "manpower cost": {
+   "raw_variants": {
+    "Manpower cost": 2
+   },
+   "total_occurrences": 2
+  },
+  "margin": {
+   "raw_variants": {
+    "Margins": 7,
+    "margins": 3,
+    "margin": 9
+   },
+   "total_occurrences": 19
+  },
+  "marine flotila": {
+   "raw_variants": {
+    "Marine Flotila": 4
+   },
+   "total_occurrences": 4
+  },
+  "market capacity": {
+   "raw_variants": {
+    "market capacity": 2
+   },
+   "total_occurrences": 2
+  },
+  "market growth": {
+   "raw_variants": {
+    "market growth": 1
+   },
+   "total_occurrences": 1
+  },
+  "market share": {
+   "raw_variants": {
+    "market share": 20,
+    "Market Share": 2
+   },
+   "total_occurrences": 22
+  },
+  "market share growth": {
+   "raw_variants": {
+    "market share growth": 2
+   },
+   "total_occurrences": 2
+  },
+  "market share of container cargo": {
+   "raw_variants": {
+    "Market Share of container cargo": 1
+   },
+   "total_occurrences": 1
+  },
+  "market share of total cargo": {
+   "raw_variants": {
+    "Market Share of total cargo": 1
+   },
+   "total_occurrences": 1
+  },
+  "mat credit": {
+   "raw_variants": {
+    "MAT credit": 2
+   },
+   "total_occurrences": 2
+  },
+  "megawatt of capacity": {
+   "raw_variants": {
+    "megawatts of capacity": 2
+   },
+   "total_occurrences": 2
+  },
+  "megawatt of renewable energy": {
+   "raw_variants": {
+    "Megawatts of Renewable Energy": 2
+   },
+   "total_occurrences": 2
+  },
+  "metric": {
+   "raw_variants": {
+    "metric": 2
+   },
+   "total_occurrences": 2
+  },
+  "metric tons": {
+   "raw_variants": {
+    "metric tons": 2,
+    "Metric Tons": 1
+   },
+   "total_occurrences": 3
+  },
+  "metric tons handled": {
+   "raw_variants": {
+    "metric tons handled": 2
+   },
+   "total_occurrences": 2
+  },
+  "mineral": {
+   "raw_variants": {
+    "Minerals": 2
+   },
+   "total_occurrences": 2
+  },
+  "mineral cargo volume change": {
+   "raw_variants": {
+    "Minerals Cargo Volume Change": 2
+   },
+   "total_occurrences": 2
+  },
+  "minimum alternate tax (mat)": {
+   "raw_variants": {
+    "Minimum Alternate Tax (MAT)": 1
+   },
+   "total_occurrences": 1
+  },
+  "minimum alternate tax (mat) write-off": {
+   "raw_variants": {
+    "Minimum Alternate Tax (MAT) write-off": 1
+   },
+   "total_occurrences": 1
+  },
+  "mmlp": {
+   "raw_variants": {
+    "MMLPs": 1
+   },
+   "total_occurrences": 1
+  },
+  "mmlp count": {
+   "raw_variants": {
+    "MMLP count": 10
+   },
+   "total_occurrences": 10
+  },
+  "mmlp planned for mumbai region": {
+   "raw_variants": {
+    "MMLP planned for Mumbai region": 1
+   },
+   "total_occurrences": 1
+  },
+  "mmlp planned for north india": {
+   "raw_variants": {
+    "MMLP planned for North India": 1
+   },
+   "total_occurrences": 1
+  },
+  "month": {
+   "raw_variants": {
+    "months": 4
+   },
+   "total_occurrences": 4
+  },
+  "monthly volume": {
+   "raw_variants": {
+    "monthly volume": 2,
+    "monthly volumes": 1
+   },
+   "total_occurrences": 3
+  },
+  "multi modal logistic park": {
+   "raw_variants": {
+    "Multi Modal Logistics Parks": 1
+   },
+   "total_occurrences": 1
+  },
+  "multi-modal logistic park": {
+   "raw_variants": {
+    "Multi-Modal Logistics Parks": 1
+   },
+   "total_occurrences": 1
+  },
+  "multi-modal logistic park (mmlp) count": {
+   "raw_variants": {
+    "Multi-Modal Logistics Park (MMLP) count": 2
+   },
+   "total_occurrences": 2
+  },
+  "mundra port cargo volume share": {
+   "raw_variants": {
+    "Mundra port cargo volume share": 2
+   },
+   "total_occurrences": 2
+  },
+  "mundra volume share": {
+   "raw_variants": {
+    "Mundra volumes share": 2
+   },
+   "total_occurrences": 2
+  },
+  "national best": {
+   "raw_variants": {
+    "national best": 1
+   },
+   "total_occurrences": 1
+  },
+  "national conclave edition": {
+   "raw_variants": {
+    "National Conclave edition": 1
+   },
+   "total_occurrences": 1
+  },
+  "nbfc & fis": {
+   "raw_variants": {
+    "NBFCs & FIs": 2
+   },
+   "total_occurrences": 2
+  },
+  "ncd": {
+   "raw_variants": {
+    "NCD": 1
+   },
+   "total_occurrences": 1
+  },
+  "net cash generated from operation": {
+   "raw_variants": {
+    "Net Cash Generated from Operations": 7
+   },
+   "total_occurrences": 7
+  },
+  "net debt": {
+   "raw_variants": {
+    "net debt": 4,
+    "Net debt": 3,
+    "Net Debt": 16
+   },
+   "total_occurrences": 23
+  },
+  "net debt ebitda ratio": {
+   "raw_variants": {
+    "net debt EBITDA ratio": 2
+   },
+   "total_occurrences": 2
+  },
+  "net debt to ebitda": {
+   "raw_variants": {
+    "net debt to EBITDA": 9,
+    "Net debt to EBITDA": 2,
+    "Net Debt to EBITDA": 1
+   },
+   "total_occurrences": 12
+  },
+  "net debt to ebitda ratio": {
+   "raw_variants": {
+    "net debt to EBITDA ratio": 6,
+    "Net debt to EBITDA ratio": 2
+   },
+   "total_occurrences": 8
+  },
+  "net debt-to-ebitda": {
+   "raw_variants": {
+    "net debt-to-EBITDA": 1
+   },
+   "total_occurrences": 1
+  },
+  "net debt-to-ebitda ratio": {
+   "raw_variants": {
+    "Net debt-to-EBITDA ratio": 3,
+    "net debt-to-EBITDA ratio": 3
+   },
+   "total_occurrences": 6
+  },
+  "net debt/ebitda ratio": {
+   "raw_variants": {
+    "Net Debt/EBITDA ratio": 2
+   },
+   "total_occurrences": 2
+  },
+  "new container service": {
+   "raw_variants": {
+    "new container services": 1
+   },
+   "total_occurrences": 1
+  },
+  "new line": {
+   "raw_variants": {
+    "new lines": 1
+   },
+   "total_occurrences": 1
+  },
+  "nomination": {
+   "raw_variants": {
+    "nominations": 1
+   },
+   "total_occurrences": 1
+  },
+  "non-mundra cargo volume share": {
+   "raw_variants": {
+    "Non-Mundra cargo volumes share": 2
+   },
+   "total_occurrences": 2
+  },
+  "number of impacted port": {
+   "raw_variants": {
+    "number of impacted ports": 1
+   },
+   "total_occurrences": 1
+  },
+  "number of port": {
+   "raw_variants": {
+    "Number of Ports": 1,
+    "number of ports": 3
+   },
+   "total_occurrences": 4
+  },
+  "number of port and terminal": {
+   "raw_variants": {
+    "Number of ports and terminals": 5,
+    "Number of Ports and Terminals": 1
+   },
+   "total_occurrences": 6
+  },
+  "number of rake": {
+   "raw_variants": {
+    "number of rakes": 1
+   },
+   "total_occurrences": 1
+  },
+  "number of tugs": {
+   "raw_variants": {
+    "number of tugs": 2
+   },
+   "total_occurrences": 2
+  },
+  "od": {
+   "raw_variants": {
+    "OD": 1
+   },
+   "total_occurrences": 1
+  },
+  "operating asset": {
+   "raw_variants": {
+    "operating assets": 1
+   },
+   "total_occurrences": 1
+  },
+  "operating cashflow": {
+   "raw_variants": {
+    "operating cashflows": 1
+   },
+   "total_occurrences": 1
+  },
+  "operating cost": {
+   "raw_variants": {
+    "operating cost": 1
+   },
+   "total_occurrences": 1
+  },
+  "operating ebitda margin": {
+   "raw_variants": {
+    "operating EBITDA margin": 1
+   },
+   "total_occurrences": 1
+  },
+  "operating revenue": {
+   "raw_variants": {
+    "operating revenue": 2,
+    "Operating revenue": 12
+   },
+   "total_occurrences": 14
+  },
+  "operating revenue growth": {
+   "raw_variants": {
+    "operating revenue growth": 1,
+    "Operating revenue growth": 1
+   },
+   "total_occurrences": 2
+  },
+  "operational volume": {
+   "raw_variants": {
+    "operational volume": 1
+   },
+   "total_occurrences": 1
+  },
+  "organic growth": {
+   "raw_variants": {
+    "organic growth": 3,
+    "Organic growth": 1,
+    "Organic Growth": 1
+   },
+   "total_occurrences": 5
+  },
+  "organic growth for container": {
+   "raw_variants": {
+    "Organic growth for container": 1
+   },
+   "total_occurrences": 1
+  },
+  "organic growth for dry bulk": {
+   "raw_variants": {
+    "Organic growth for dry bulk": 1
+   },
+   "total_occurrences": 1
+  },
+  "organic growth for liquid": {
+   "raw_variants": {
+    "Organic growth for liquid": 1
+   },
+   "total_occurrences": 1
+  },
+  "other cargo": {
+   "raw_variants": {
+    "Other cargo": 2
+   },
+   "total_occurrences": 2
+  },
+  "other cargo volume": {
+   "raw_variants": {
+    "Other Cargo Volume": 4,
+    "Other cargo volume": 3,
+    "other cargo volumes": 1
+   },
+   "total_occurrences": 8
+  },
+  "other dry": {
+   "raw_variants": {
+    "Other Dry": 2
+   },
+   "total_occurrences": 2
+  },
+  "other dry cargo": {
+   "raw_variants": {
+    "Other Dry Cargo": 1
+   },
+   "total_occurrences": 1
+  },
+  "other dry cargo in 9m fy23": {
+   "raw_variants": {
+    "Other Dry Cargo in 9M FY23": 1
+   },
+   "total_occurrences": 1
+  },
+  "other dry cargo in 9m fy24": {
+   "raw_variants": {
+    "Other Dry Cargo in 9M FY24": 1
+   },
+   "total_occurrences": 1
+  },
+  "other dry cargo volume": {
+   "raw_variants": {
+    "Other Dry Cargo volume": 3
+   },
+   "total_occurrences": 3
+  },
+  "other dry cargo volume change": {
+   "raw_variants": {
+    "Other Dry Cargo Volume Change": 2
+   },
+   "total_occurrences": 2
+  },
+  "other dry volume": {
+   "raw_variants": {
+    "other dry volume": 3
+   },
+   "total_occurrences": 3
+  },
+  "other financial asset": {
+   "raw_variants": {
+    "Other financial assets": 1,
+    "other financial assets": 2
+   },
+   "total_occurrences": 3
+  },
+  "other financial asset increase": {
+   "raw_variants": {
+    "Other financial assets increase": 1
+   },
+   "total_occurrences": 1
+  },
+  "other liquid": {
+   "raw_variants": {
+    "Other Liquid": 2
+   },
+   "total_occurrences": 2
+  },
+  "other liquid cargo volume change": {
+   "raw_variants": {
+    "Other Liquid Cargo Volume Change": 2
+   },
+   "total_occurrences": 2
+  },
+  "other volume": {
+   "raw_variants": {
+    "Other Volume": 2,
+    "Other volume": 2,
+    "other volume": 2
+   },
+   "total_occurrences": 6
+  },
+  "other volume for q2 fy23": {
+   "raw_variants": {
+    "Other volume for Q2 FY23": 1
+   },
+   "total_occurrences": 1
+  },
+  "other volume for q2 fy24": {
+   "raw_variants": {
+    "Other volume for Q2 FY24": 1
+   },
+   "total_occurrences": 1
+  },
+  "outer diameter (od)": {
+   "raw_variants": {
+    "outer diameter (OD)": 1
+   },
+   "total_occurrences": 1
+  },
+  "outflow": {
+   "raw_variants": {
+    "outflow": 2,
+    "outflows": 1
+   },
+   "total_occurrences": 3
+  },
+  "over-dimensional container": {
+   "raw_variants": {
+    "over-dimensional containers": 2
+   },
+   "total_occurrences": 2
+  },
+  "overall cargo volume": {
+   "raw_variants": {
+    "overall cargo volumes": 2
+   },
+   "total_occurrences": 2
+  },
+  "overall growth": {
+   "raw_variants": {
+    "overall growth": 7
+   },
+   "total_occurrences": 7
+  },
+  "overall ranking": {
+   "raw_variants": {
+    "overall ranking": 1
+   },
+   "total_occurrences": 1
+  },
+  "overall volume": {
+   "raw_variants": {
+    "overall volume": 2,
+    "overall volumes": 1,
+    "Overall volume": 1
+   },
+   "total_occurrences": 4
+  },
+  "overall volume decrease": {
+   "raw_variants": {
+    "Overall volume decrease": 1
+   },
+   "total_occurrences": 1
+  },
+  "overall volume growth": {
+   "raw_variants": {
+    "overall volume growth": 4
+   },
+   "total_occurrences": 4
+  },
+  "ownership": {
+   "raw_variants": {
+    "ownership": 3
+   },
+   "total_occurrences": 3
+  },
+  "ownership stake": {
+   "raw_variants": {
+    "Ownership Stake": 1
+   },
+   "total_occurrences": 1
+  },
+  "parcel size": {
+   "raw_variants": {
+    "parcel size": 12
+   },
+   "total_occurrences": 12
+  },
+  "part": {
+   "raw_variants": {
+    "parts": 1
+   },
+   "total_occurrences": 1
+  },
+  "pat": {
+   "raw_variants": {
+    "PAT": 26
+   },
+   "total_occurrences": 26
+  },
+  "pat contribution": {
+   "raw_variants": {
+    "PAT contribution": 1
+   },
+   "total_occurrences": 1
+  },
+  "payment": {
+   "raw_variants": {
+    "payment": 1
+   },
+   "total_occurrences": 1
+  },
+  "payout": {
+   "raw_variants": {
+    "payout": 1
+   },
+   "total_occurrences": 1
+  },
+  "payout policy": {
+   "raw_variants": {
+    "payout policy": 1
+   },
+   "total_occurrences": 1
+  },
+  "per day discharge": {
+   "raw_variants": {
+    "per day discharge": 1
+   },
+   "total_occurrences": 1
+  },
+  "per day discharge of iron ore fine": {
+   "raw_variants": {
+    "per day discharge of iron ore fines": 1
+   },
+   "total_occurrences": 1
+  },
+  "percentage": {
+   "raw_variants": {
+    "percentage": 1
+   },
+   "total_occurrences": 1
+  },
+  "percentage higher than competitor": {
+   "raw_variants": {
+    "percentage higher than competitor": 2
+   },
+   "total_occurrences": 2
+  },
+  "percentage of advantage": {
+   "raw_variants": {
+    "percentage of advantage": 1
+   },
+   "total_occurrences": 1
+  },
+  "percentage of cargo handling capacity impacted": {
+   "raw_variants": {
+    "percentage of cargo handling capacity impacted": 1
+   },
+   "total_occurrences": 1
+  },
+  "percentage reduction": {
+   "raw_variants": {
+    "percentage reduction": 1
+   },
+   "total_occurrences": 1
+  },
+  "percentage share of different cargo type": {
+   "raw_variants": {
+    "percentage share of different cargo types": 1
+   },
+   "total_occurrences": 1
+  },
+  "percentile": {
+   "raw_variants": {
+    "percentile": 6
+   },
+   "total_occurrences": 6
+  },
+  "performance": {
+   "raw_variants": {
+    "performance": 1,
+    "Performance": 3
+   },
+   "total_occurrences": 4
+  },
+  "period": {
+   "raw_variants": {
+    "period": 1
+   },
+   "total_occurrences": 1
+  },
+  "period duration": {
+   "raw_variants": {
+    "period duration": 1
+   },
+   "total_occurrences": 1
+  },
+  "period for average production": {
+   "raw_variants": {
+    "period for average production": 1
+   },
+   "total_occurrences": 1
+  },
+  "phase number": {
+   "raw_variants": {
+    "Phase Number": 1
+   },
+   "total_occurrences": 1
+  },
+  "pillar of growth": {
+   "raw_variants": {
+    "pillars of growth": 1
+   },
+   "total_occurrences": 1
+  },
+  "port": {
+   "raw_variants": {
+    "ports": 12
+   },
+   "total_occurrences": 12
+  },
+  "port and terminal": {
+   "raw_variants": {
+    "ports and terminals": 6
+   },
+   "total_occurrences": 6
+  },
+  "port asset": {
+   "raw_variants": {
+    "port assets": 1
+   },
+   "total_occurrences": 1
+  },
+  "port cargo throughput": {
+   "raw_variants": {
+    "Port Cargo throughput": 2,
+    "Port Cargo Throughput": 1
+   },
+   "total_occurrences": 3
+  },
+  "port ebitda": {
+   "raw_variants": {
+    "Ports EBITDA": 3
+   },
+   "total_occurrences": 3
+  },
+  "port ebitda margin": {
+   "raw_variants": {
+    "ports EBITDA margin": 2,
+    "Port EBITDA Margin": 2
+   },
+   "total_occurrences": 4
+  },
+  "port ebitda margin increase": {
+   "raw_variants": {
+    "ports EBITDA margin increase": 1
+   },
+   "total_occurrences": 1
+  },
+  "port for coastal export": {
+   "raw_variants": {
+    "ports for coastal exports": 1
+   },
+   "total_occurrences": 1
+  },
+  "port income": {
+   "raw_variants": {
+    "Port income": 2
+   },
+   "total_occurrences": 2
+  },
+  "port margin": {
+   "raw_variants": {
+    "port margin": 2,
+    "Port Margin": 2
+   },
+   "total_occurrences": 4
+  },
+  "port outside india": {
+   "raw_variants": {
+    "ports outside India": 1
+   },
+   "total_occurrences": 1
+  },
+  "port revenue": {
+   "raw_variants": {
+    "Port revenue": 1
+   },
+   "total_occurrences": 1
+  },
+  "port volume": {
+   "raw_variants": {
+    "Port Volumes": 1
+   },
+   "total_occurrences": 1
+  },
+  "portability margin": {
+   "raw_variants": {
+    "Portability margin": 1
+   },
+   "total_occurrences": 1
+  },
+  "post-completion payment": {
+   "raw_variants": {
+    "post-completion payments": 1
+   },
+   "total_occurrences": 1
+  },
+  "power generation": {
+   "raw_variants": {
+    "power generation": 1,
+    "Power Generation": 1
+   },
+   "total_occurrences": 2
+  },
+  "previou record": {
+   "raw_variants": {
+    "previous record": 2
+   },
+   "total_occurrences": 2
+  },
+  "previou record fertilizer vessel parcel size": {
+   "raw_variants": {
+    "previous record fertilizer vessel parcel size": 1
+   },
+   "total_occurrences": 1
+  },
+  "price": {
+   "raw_variants": {
+    "price": 2
+   },
+   "total_occurrences": 2
+  },
+  "price hike": {
+   "raw_variants": {
+    "price hikes": 1
+   },
+   "total_occurrences": 1
+  },
+  "product utilization": {
+   "raw_variants": {
+    "Product Utilization": 1
+   },
+   "total_occurrences": 1
+  },
+  "production volume": {
+   "raw_variants": {
+    "Production volume": 2,
+    "Production Volume": 2
+   },
+   "total_occurrences": 4
+  },
+  "profit": {
+   "raw_variants": {
+    "profits": 1
+   },
+   "total_occurrences": 1
+  },
+  "profit after tax": {
+   "raw_variants": {
+    "profit after tax": 2,
+    "Profit after tax": 4
+   },
+   "total_occurrences": 6
+  },
+  "profit after tax (pat)": {
+   "raw_variants": {
+    "Profit After Tax (PAT)": 1
+   },
+   "total_occurrences": 1
+  },
+  "profit after tax growth": {
+   "raw_variants": {
+    "Profit after tax growth": 1
+   },
+   "total_occurrences": 1
+  },
+  "profit after tax increase": {
+   "raw_variants": {
+    "profit after tax increase": 1
+   },
+   "total_occurrences": 1
+  },
+  "profitability": {
+   "raw_variants": {
+    "profitability": 3
+   },
+   "total_occurrences": 3
+  },
+  "project capacity": {
+   "raw_variants": {
+    "project capacity": 1
+   },
+   "total_occurrences": 1
+  },
+  "project financing": {
+   "raw_variants": {
+    "project financing": 1
+   },
+   "total_occurrences": 1
+  },
+  "project vessel": {
+   "raw_variants": {
+    "project vessels": 1
+   },
+   "total_occurrences": 1
+  },
+  "projected growth": {
+   "raw_variants": {
+    "projected growth": 2
+   },
+   "total_occurrences": 2
+  },
+  "promoter equity stake": {
+   "raw_variants": {
+    "promoter equity stake": 1
+   },
+   "total_occurrences": 1
+  },
+  "proportion": {
+   "raw_variants": {
+    "proportion": 2
+   },
+   "total_occurrences": 2
+  },
+  "psu": {
+   "raw_variants": {
+    "PSU": 4
+   },
+   "total_occurrences": 4
+  },
+  "psu - capex lc": {
+   "raw_variants": {
+    "PSU - Capex LC": 2
+   },
+   "total_occurrences": 2
+  },
+  "psu funding mix": {
+   "raw_variants": {
+    "PSU funding mix": 1
+   },
+   "total_occurrences": 1
+  },
+  "psus": {
+   "raw_variants": {
+    "PSUs": 1
+   },
+   "total_occurrences": 1
+  },
+  "pvt. bank": {
+   "raw_variants": {
+    "Pvt. Banks": 4
+   },
+   "total_occurrences": 4
+  },
+  "pvt. bank funding mix": {
+   "raw_variants": {
+    "Pvt. Banks funding mix": 1
+   },
+   "total_occurrences": 1
+  },
+  "q1 number": {
+   "raw_variants": {
+    "Q1 numbers": 1
+   },
+   "total_occurrences": 1
+  },
+  "quality circle team": {
+   "raw_variants": {
+    "quality circle teams": 1
+   },
+   "total_occurrences": 1
+  },
+  "quantity of dry cargo": {
+   "raw_variants": {
+    "quantity of dry cargo": 2
+   },
+   "total_occurrences": 2
+  },
+  "quarterly volume": {
+   "raw_variants": {
+    "quarterly volumes": 1
+   },
+   "total_occurrences": 1
+  },
+  "rack": {
+   "raw_variants": {
+    "racks": 1
+   },
+   "total_occurrences": 1
+  },
+  "rack added": {
+   "raw_variants": {
+    "racks added": 1
+   },
+   "total_occurrences": 1
+  },
+  "rail coefficient": {
+   "raw_variants": {
+    "rail coefficient": 3
+   },
+   "total_occurrences": 3
+  },
+  "rail income": {
+   "raw_variants": {
+    "Rail income": 2
+   },
+   "total_occurrences": 2
+  },
+  "rail share": {
+   "raw_variants": {
+    "rail share": 1
+   },
+   "total_occurrences": 1
+  },
+  "rail track": {
+   "raw_variants": {
+    "Rail Tracks": 4
+   },
+   "total_occurrences": 4
+  },
+  "rail volume": {
+   "raw_variants": {
+    "rail volumes": 4,
+    "rail volume": 3,
+    "Rail volumes": 2,
+    "Rail volume": 2,
+    "Rail Volumes": 5
+   },
+   "total_occurrences": 16
+  },
+  "rail volume increase": {
+   "raw_variants": {
+    "Rail volumes increase": 1
+   },
+   "total_occurrences": 1
+  },
+  "rail volume increase year-on-year": {
+   "raw_variants": {
+    "Rail volume increase year-on-year": 1
+   },
+   "total_occurrences": 1
+  },
+  "railway line length": {
+   "raw_variants": {
+    "railway line length": 2
+   },
+   "total_occurrences": 2
+  },
+  "rake": {
+   "raw_variants": {
+    "rakes": 5
+   },
+   "total_occurrences": 5
+  },
+  "rake added": {
+   "raw_variants": {
+    "rakes added": 4
+   },
+   "total_occurrences": 4
+  },
+  "rake count": {
+   "raw_variants": {
+    "rake count": 3
+   },
+   "total_occurrences": 3
+  },
+  "rake ordered": {
+   "raw_variants": {
+    "rakes ordered": 1
+   },
+   "total_occurrences": 1
+  },
+  "ranking": {
+   "raw_variants": {
+    "ranking": 4
+   },
+   "total_occurrences": 4
+  },
+  "ratio of capital expenditure to ebitda": {
+   "raw_variants": {
+    "ratio of capital expenditure to EBITDA": 3
+   },
+   "total_occurrences": 3
+  },
+  "realization": {
+   "raw_variants": {
+    "Realizations": 1,
+    "realizations": 4,
+    "realization": 1
+   },
+   "total_occurrences": 6
+  },
+  "realization improvement": {
+   "raw_variants": {
+    "realizations improvement": 1
+   },
+   "total_occurrences": 1
+  },
+  "receipt": {
+   "raw_variants": {
+    "Receipts": 2
+   },
+   "total_occurrences": 2
+  },
+  "record time": {
+   "raw_variants": {
+    "record time": 2
+   },
+   "total_occurrences": 2
+  },
+  "renewable capacity": {
+   "raw_variants": {
+    "renewable capacity": 2
+   },
+   "total_occurrences": 2
+  },
+  "renewable energy share": {
+   "raw_variants": {
+    "renewable energy share": 6
+   },
+   "total_occurrences": 6
+  },
+  "renewable energy share target": {
+   "raw_variants": {
+    "renewable energy share target": 1
+   },
+   "total_occurrences": 1
+  },
+  "renewable share": {
+   "raw_variants": {
+    "Renewable Share": 2
+   },
+   "total_occurrences": 2
+  },
+  "repayable over": {
+   "raw_variants": {
+    "repayable over": 1
+   },
+   "total_occurrences": 1
+  },
+  "repayment of the june bond": {
+   "raw_variants": {
+    "repayments of the June bonds": 1
+   },
+   "total_occurrences": 1
+  },
+  "resource efficiency": {
+   "raw_variants": {
+    "Resource efficiency": 1
+   },
+   "total_occurrences": 1
+  },
+  "restricted cash": {
+   "raw_variants": {
+    "restricted cash": 1
+   },
+   "total_occurrences": 1
+  },
+  "return": {
+   "raw_variants": {
+    "Returns": 2,
+    "returns": 2
+   },
+   "total_occurrences": 4
+  },
+  "return on capital": {
+   "raw_variants": {
+    "Return on Capital": 1
+   },
+   "total_occurrences": 1
+  },
+  "return on capital employed": {
+   "raw_variants": {
+    "Return on Capital Employed": 13,
+    "return on capital employed": 1
+   },
+   "total_occurrences": 14
+  },
+  "return on invested capital": {
+   "raw_variants": {
+    "Return on Invested Capital": 1
+   },
+   "total_occurrences": 1
+  },
+  "return on investment": {
+   "raw_variants": {
+    "return on investments": 1
+   },
+   "total_occurrences": 1
+  },
+  "revenue": {
+   "raw_variants": {
+    "revenue": 26,
+    "Revenue": 68
+   },
+   "total_occurrences": 94
+  },
+  "revenue from operation": {
+   "raw_variants": {
+    "Revenue from operations": 8,
+    "revenue from operations": 3
+   },
+   "total_occurrences": 11
+  },
+  "revenue generation": {
+   "raw_variants": {
+    "revenue generation": 1
+   },
+   "total_occurrences": 1
+  },
+  "revenue growth": {
+   "raw_variants": {
+    "revenue growth": 3
+   },
+   "total_occurrences": 3
+  },
+  "revenue in h1 fy23": {
+   "raw_variants": {
+    "Revenue in H1 FY23": 1
+   },
+   "total_occurrences": 1
+  },
+  "revenue in h1 fy24": {
+   "raw_variants": {
+    "Revenue in H1 FY24": 1
+   },
+   "total_occurrences": 1
+  },
+  "revenue share": {
+   "raw_variants": {
+    "revenue share": 1
+   },
+   "total_occurrences": 1
+  },
+  "ro - ro": {
+   "raw_variants": {
+    "RO - RO": 2
+   },
+   "total_occurrences": 2
+  },
+  "ro - ro cargo volume change": {
+   "raw_variants": {
+    "RO - RO Cargo Volume Change": 2
+   },
+   "total_occurrences": 2
+  },
+  "roc": {
+   "raw_variants": {
+    "ROC": 1
+   },
+   "total_occurrences": 1
+  },
+  "roce": {
+   "raw_variants": {
+    "ROCE": 39
+   },
+   "total_occurrences": 39
+  },
+  "roic": {
+   "raw_variants": {
+    "ROIC": 4
+   },
+   "total_occurrences": 4
+  },
+  "run rate": {
+   "raw_variants": {
+    "run rate": 1,
+    "Run Rate": 2
+   },
+   "total_occurrences": 3
+  },
+  "rupee debt": {
+   "raw_variants": {
+    "rupee debt": 1
+   },
+   "total_occurrences": 1
+  },
+  "sale": {
+   "raw_variants": {
+    "Sales": 1
+   },
+   "total_occurrences": 1
+  },
+  "sale price": {
+   "raw_variants": {
+    "sales price": 3
+   },
+   "total_occurrences": 3
+  },
+  "score": {
+   "raw_variants": {
+    "score": 2
+   },
+   "total_occurrences": 2
+  },
+  "secured debt": {
+   "raw_variants": {
+    "secured debt": 4
+   },
+   "total_occurrences": 4
+  },
+  "segment growth": {
+   "raw_variants": {
+    "Segment Growth": 1
+   },
+   "total_occurrences": 1
+  },
+  "selling land": {
+   "raw_variants": {
+    "Selling land": 1
+   },
+   "total_occurrences": 1
+  },
+  "sez income": {
+   "raw_variants": {
+    "SEZ income": 2
+   },
+   "total_occurrences": 2
+  },
+  "sez land bank": {
+   "raw_variants": {
+    "SEZ Land Bank": 2
+   },
+   "total_occurrences": 2
+  },
+  "share": {
+   "raw_variants": {
+    "share": 5,
+    "Share": 2
+   },
+   "total_occurrences": 7
+  },
+  "share of container cargo": {
+   "raw_variants": {
+    "share of container cargo": 5
+   },
+   "total_occurrences": 5
+  },
+  "share of non-mundra cargo": {
+   "raw_variants": {
+    "share of non-Mundra cargo": 2
+   },
+   "total_occurrences": 2
+  },
+  "share of non-mundra port": {
+   "raw_variants": {
+    "share of Non-Mundra ports": 2
+   },
+   "total_occurrences": 2
+  },
+  "share of the country' total port volume": {
+   "raw_variants": {
+    "share of the country's total port volumes": 1
+   },
+   "total_occurrences": 1
+  },
+  "share of total cargo": {
+   "raw_variants": {
+    "Share of Total Cargo": 2
+   },
+   "total_occurrences": 2
+  },
+  "share of total port volume": {
+   "raw_variants": {
+    "share of total port volumes": 1
+   },
+   "total_occurrences": 1
+  },
+  "ship turnaround time": {
+   "raw_variants": {
+    "ship turnaround time": 1
+   },
+   "total_occurrences": 1
+  },
+  "shipment": {
+   "raw_variants": {
+    "shipment": 1
+   },
+   "total_occurrences": 1
+  },
+  "shipment of yellow peas": {
+   "raw_variants": {
+    "shipment of Yellow Peas": 1
+   },
+   "total_occurrences": 1
+  },
+  "shipment volume": {
+   "raw_variants": {
+    "Shipment Volume": 2
+   },
+   "total_occurrences": 2
+  },
+  "short-term debt": {
+   "raw_variants": {
+    "short-term debt": 2
+   },
+   "total_occurrences": 2
+  },
+  "short-term investment": {
+   "raw_variants": {
+    "short-term investments": 1
+   },
+   "total_occurrences": 1
+  },
+  "silo capacity": {
+   "raw_variants": {
+    "silo capacity": 3
+   },
+   "total_occurrences": 3
+  },
+  "specific metric": {
+   "raw_variants": {
+    "specific metric": 1
+   },
+   "total_occurrences": 1
+  },
+  "specific metric as percentage of total per tonne revenue": {
+   "raw_variants": {
+    "specific metric as percentage of total per tonne revenue": 1
+   },
+   "total_occurrences": 1
+  },
+  "square feet": {
+   "raw_variants": {
+    "square feet": 2
+   },
+   "total_occurrences": 2
+  },
+  "square feet under construction": {
+   "raw_variants": {
+    "square feet under construction": 1
+   },
+   "total_occurrences": 1
+  },
+  "square footage under construction": {
+   "raw_variants": {
+    "Square Footage Under Construction": 1
+   },
+   "total_occurrences": 1
+  },
+  "stabilization and scaling time": {
+   "raw_variants": {
+    "stabilization and scaling time": 2
+   },
+   "total_occurrences": 2
+  },
+  "stake": {
+   "raw_variants": {
+    "Stake": 6,
+    "stake": 13
+   },
+   "total_occurrences": 19
+  },
+  "steel production": {
+   "raw_variants": {
+    "steel production": 1,
+    "Steel Production": 1
+   },
+   "total_occurrences": 2
+  },
+  "strategic location": {
+   "raw_variants": {
+    "strategic locations": 2
+   },
+   "total_occurrences": 2
+  },
+  "strategic roadmap duration": {
+   "raw_variants": {
+    "strategic roadmap duration": 1
+   },
+   "total_occurrences": 1
+  },
+  "sustainability ranking": {
+   "raw_variants": {
+    "Sustainability Ranking": 1
+   },
+   "total_occurrences": 1
+  },
+  "tank": {
+   "raw_variants": {
+    "tanks": 1
+   },
+   "total_occurrences": 1
+  },
+  "tank capacity": {
+   "raw_variants": {
+    "tank capacity": 1
+   },
+   "total_occurrences": 1
+  },
+  "target year": {
+   "raw_variants": {
+    "target year": 1
+   },
+   "total_occurrences": 1
+  },
+  "tat": {
+   "raw_variants": {
+    "TAT": 6
+   },
+   "total_occurrences": 6
+  },
+  "tax": {
+   "raw_variants": {
+    "Tax": 1
+   },
+   "total_occurrences": 1
+  },
+  "tax rate": {
+   "raw_variants": {
+    "tax rate": 2
+   },
+   "total_occurrences": 2
+  },
+  "tax regime": {
+   "raw_variants": {
+    "tax regime": 3
+   },
+   "total_occurrences": 3
+  },
+  "team": {
+   "raw_variants": {
+    "teams": 2
+   },
+   "total_occurrences": 2
+  },
+  "tenure": {
+   "raw_variants": {
+    "tenure": 1
+   },
+   "total_occurrences": 1
+  },
+  "terminal": {
+   "raw_variants": {
+    "terminals": 1
+   },
+   "total_occurrences": 1
+  },
+  "teus": {
+   "raw_variants": {
+    "TEUs": 18
+   },
+   "total_occurrences": 18
+  },
+  "teus capacity": {
+   "raw_variants": {
+    "TEUs capacity": 2
+   },
+   "total_occurrences": 2
+  },
+  "teus exchanged": {
+   "raw_variants": {
+    "TEUs exchanged": 2
+   },
+   "total_occurrences": 2
+  },
+  "teus handled": {
+   "raw_variants": {
+    "TEUs Handled": 2
+   },
+   "total_occurrences": 2
+  },
+  "throughput": {
+   "raw_variants": {
+    "throughput": 2
+   },
+   "total_occurrences": 2
+  },
+  "time": {
+   "raw_variants": {
+    "time": 1
+   },
+   "total_occurrences": 1
+  },
+  "time period": {
+   "raw_variants": {
+    "time period": 2
+   },
+   "total_occurrences": 2
+  },
+  "tonne": {
+   "raw_variants": {
+    "tonnes": 2
+   },
+   "total_occurrences": 2
+  },
+  "tons": {
+   "raw_variants": {
+    "tons": 1
+   },
+   "total_occurrences": 1
+  },
+  "total capacity": {
+   "raw_variants": {
+    "total capacity": 2
+   },
+   "total_occurrences": 2
+  },
+  "total cargo": {
+   "raw_variants": {
+    "total cargo": 1
+   },
+   "total_occurrences": 1
+  },
+  "total cargo volume": {
+   "raw_variants": {
+    "total cargo volume": 17,
+    "Total cargo volume": 1
+   },
+   "total_occurrences": 18
+  },
+  "total cargo volume q3 fy23": {
+   "raw_variants": {
+    "Total cargo volume Q3 FY23": 1
+   },
+   "total_occurrences": 1
+  },
+  "total cargo volume q3 fy24": {
+   "raw_variants": {
+    "Total cargo volume Q3 FY24": 1
+   },
+   "total_occurrences": 1
+  },
+  "total container volume": {
+   "raw_variants": {
+    "total container volume": 7
+   },
+   "total_occurrences": 7
+  },
+  "total container volume increase": {
+   "raw_variants": {
+    "total container volume increase": 1
+   },
+   "total_occurrences": 1
+  },
+  "total cost": {
+   "raw_variants": {
+    "total cost": 2
+   },
+   "total_occurrences": 2
+  },
+  "total count of its india portfolio": {
+   "raw_variants": {
+    "total count of its India portfolio": 1
+   },
+   "total_occurrences": 1
+  },
+  "total count of logistic park": {
+   "raw_variants": {
+    "total count of logistics parks": 1
+   },
+   "total_occurrences": 1
+  },
+  "total count of mmlp": {
+   "raw_variants": {
+    "total count of MMLPs": 3
+   },
+   "total_occurrences": 3
+  },
+  "total count of port": {
+   "raw_variants": {
+    "total count of ports": 2
+   },
+   "total_occurrences": 2
+  },
+  "total count of rake": {
+   "raw_variants": {
+    "total count of rakes": 1
+   },
+   "total_occurrences": 1
+  },
+  "total count of train": {
+   "raw_variants": {
+    "total count of trains": 1
+   },
+   "total_occurrences": 1
+  },
+  "total count of tugs": {
+   "raw_variants": {
+    "total count of tugs": 2
+   },
+   "total_occurrences": 2
+  },
+  "total debt outstanding": {
+   "raw_variants": {
+    "total debt outstanding": 1
+   },
+   "total_occurrences": 1
+  },
+  "total dry cargo volume": {
+   "raw_variants": {
+    "total dry cargo volumes": 6,
+    "total dry cargo volume": 1
+   },
+   "total_occurrences": 7
+  },
+  "total number of mmlp": {
+   "raw_variants": {
+    "total number of MMLPs": 1
+   },
+   "total_occurrences": 1
+  },
+  "total number of mmlp at start of year": {
+   "raw_variants": {
+    "total number of MMLPs at start of year": 1
+   },
+   "total_occurrences": 1
+  },
+  "total per tonne revenue": {
+   "raw_variants": {
+    "total per tonne revenue": 1
+   },
+   "total_occurrences": 1
+  },
+  "total port volume": {
+   "raw_variants": {
+    "total port volumes": 3
+   },
+   "total_occurrences": 3
+  },
+  "total project financing": {
+   "raw_variants": {
+    "total project financing": 1
+   },
+   "total_occurrences": 1
+  },
+  "total rake": {
+   "raw_variants": {
+    "Total Rakes": 2
+   },
+   "total_occurrences": 2
+  },
+  "total rake count": {
+   "raw_variants": {
+    "total rakes count": 7
+   },
+   "total_occurrences": 7
+  },
+  "total train": {
+   "raw_variants": {
+    "total trains": 2
+   },
+   "total_occurrences": 2
+  },
+  "total volume": {
+   "raw_variants": {
+    "total volume": 39,
+    "Total volume": 8,
+    "Total Volume": 2
+   },
+   "total_occurrences": 49
+  },
+  "total volume for q2 fy23": {
+   "raw_variants": {
+    "Total volume for Q2 FY23": 1
+   },
+   "total_occurrences": 1
+  },
+  "total volume for q2 fy24": {
+   "raw_variants": {
+    "Total volume for Q2 FY24": 1
+   },
+   "total_occurrences": 1
+  },
+  "total volume in 9m fy23": {
+   "raw_variants": {
+    "total volume in 9M FY23": 1
+   },
+   "total_occurrences": 1
+  },
+  "total volume in 9m fy24": {
+   "raw_variants": {
+    "total volume in 9M FY24": 1
+   },
+   "total_occurrences": 1
+  },
+  "total volume in h1 fy23": {
+   "raw_variants": {
+    "total volume in H1 FY23": 1
+   },
+   "total_occurrences": 1
+  },
+  "total volume in h1 fy24": {
+   "raw_variants": {
+    "total volume in H1 FY24": 1
+   },
+   "total_occurrences": 1
+  },
+  "total volume increase": {
+   "raw_variants": {
+    "total volume increase": 2
+   },
+   "total_occurrences": 2
+  },
+  "total warehousing capacity": {
+   "raw_variants": {
+    "total warehousing capacity": 1
+   },
+   "total_occurrences": 1
+  },
+  "trade": {
+   "raw_variants": {
+    "trade": 2
+   },
+   "total_occurrences": 2
+  },
+  "trade split": {
+   "raw_variants": {
+    "trade split": 1
+   },
+   "total_occurrences": 1
+  },
+  "train": {
+   "raw_variants": {
+    "trains": 4,
+    "Trains": 4
+   },
+   "total_occurrences": 8
+  },
+  "train added": {
+   "raw_variants": {
+    "trains added": 1
+   },
+   "total_occurrences": 1
+  },
+  "train asset count": {
+   "raw_variants": {
+    "trains asset count": 3
+   },
+   "total_occurrences": 3
+  },
+  "trajectory period": {
+   "raw_variants": {
+    "trajectory period": 1
+   },
+   "total_occurrences": 1
+  },
+  "transformation of ebitda to operating cashflow": {
+   "raw_variants": {
+    "transformation of EBITDA to operating cashflows": 2
+   },
+   "total_occurrences": 2
+  },
+  "transit time": {
+   "raw_variants": {
+    "transit time": 1
+   },
+   "total_occurrences": 1
+  },
+  "transparency & reporting": {
+   "raw_variants": {
+    "Transparency & Reporting": 1
+   },
+   "total_occurrences": 1
+  },
+  "transshipment port under development": {
+   "raw_variants": {
+    "transshipment ports under development": 1
+   },
+   "total_occurrences": 1
+  },
+  "truck": {
+   "raw_variants": {
+    "trucks": 1
+   },
+   "total_occurrences": 1
+  },
+  "truck operated": {
+   "raw_variants": {
+    "trucks operated": 2
+   },
+   "total_occurrences": 2
+  },
+  "tug count": {
+   "raw_variants": {
+    "Tug Count": 1
+   },
+   "total_occurrences": 1
+  },
+  "tug fleet count": {
+   "raw_variants": {
+    "Tug Fleet Count": 1
+   },
+   "total_occurrences": 1
+  },
+  "turnaround time": {
+   "raw_variants": {
+    "Turnaround Time": 1,
+    "turnaround time": 3
+   },
+   "total_occurrences": 4
+  },
+  "turnaround time (tat)": {
+   "raw_variants": {
+    "turnaround time (TAT)": 2
+   },
+   "total_occurrences": 2
+  },
+  "tus managed": {
+   "raw_variants": {
+    "TUs managed": 2
+   },
+   "total_occurrences": 2
+  },
+  "unaudited financial result": {
+   "raw_variants": {
+    "Unaudited Financial Results": 1
+   },
+   "total_occurrences": 1
+  },
+  "underlying cash flow": {
+   "raw_variants": {
+    "underlying cash flows": 1
+   },
+   "total_occurrences": 1
+  },
+  "unit": {
+   "raw_variants": {
+    "units": 2
+   },
+   "total_occurrences": 2
+  },
+  "unrestricted cash": {
+   "raw_variants": {
+    "unrestricted cash": 1
+   },
+   "total_occurrences": 1
+  },
+  "unspecified cargo": {
+   "raw_variants": {
+    "unspecified cargo": 2
+   },
+   "total_occurrences": 2
+  },
+  "unspecified cargo volume": {
+   "raw_variants": {
+    "Unspecified cargo volume": 2
+   },
+   "total_occurrences": 2
+  },
+  "unspecified metric": {
+   "raw_variants": {
+    "unspecified metric": 1
+   },
+   "total_occurrences": 1
+  },
+  "unspecified metric (previou value)": {
+   "raw_variants": {
+    "unspecified metric (previous value)": 1
+   },
+   "total_occurrences": 1
+  },
+  "unspecified metric (projected)": {
+   "raw_variants": {
+    "unspecified metric (projected)": 1
+   },
+   "total_occurrences": 1
+  },
+  "utilization": {
+   "raw_variants": {
+    "utilization": 1
+   },
+   "total_occurrences": 1
+  },
+  "vessel berthed": {
+   "raw_variants": {
+    "vessels berthed": 2
+   },
+   "total_occurrences": 2
+  },
+  "vessel parcel size": {
+   "raw_variants": {
+    "Vessel Parcel Size": 2
+   },
+   "total_occurrences": 2
+  },
+  "volume": {
+   "raw_variants": {
+    "volume": 38,
+    "Volume": 10,
+    "Volumes": 4,
+    "volumes": 8
+   },
+   "total_occurrences": 60
+  },
+  "volume (domestic)": {
+   "raw_variants": {
+    "volume (domestic)": 1
+   },
+   "total_occurrences": 1
+  },
+  "volume (exim)": {
+   "raw_variants": {
+    "volume (exim)": 1
+   },
+   "total_occurrences": 1
+  },
+  "volume contribution": {
+   "raw_variants": {
+    "volume contribution": 1
+   },
+   "total_occurrences": 1
+  },
+  "volume growth": {
+   "raw_variants": {
+    "Volume growth": 3,
+    "volume growth": 27,
+    "Volume Growth": 1
+   },
+   "total_occurrences": 31
+  },
+  "volume growth contribution": {
+   "raw_variants": {
+    "volume growth contribution": 2
+   },
+   "total_occurrences": 2
+  },
+  "volume guidance": {
+   "raw_variants": {
+    "volume guidance": 1
+   },
+   "total_occurrences": 1
+  },
+  "volume handled": {
+   "raw_variants": {
+    "Volume Handled": 1
+   },
+   "total_occurrences": 1
+  },
+  "volume increase": {
+   "raw_variants": {
+    "volume increase": 1
+   },
+   "total_occurrences": 1
+  },
+  "volume target": {
+   "raw_variants": {
+    "volume target": 4
+   },
+   "total_occurrences": 4
+  },
+  "warehouse capacity": {
+   "raw_variants": {
+    "warehouse capacity": 2
+   },
+   "total_occurrences": 2
+  },
+  "warehousing capacity": {
+   "raw_variants": {
+    "warehousing capacity": 13
+   },
+   "total_occurrences": 13
+  },
+  "warehousing income": {
+   "raw_variants": {
+    "Warehousing income": 2
+   },
+   "total_occurrences": 2
+  },
+  "warehousing space": {
+   "raw_variants": {
+    "warehousing space": 3
+   },
+   "total_occurrences": 3
+  },
+  "warehousing space in fy20": {
+   "raw_variants": {
+    "warehousing space in FY20": 1
+   },
+   "total_occurrences": 1
+  },
+  "warehousing space in q1 fy24": {
+   "raw_variants": {
+    "warehousing space in Q1 FY24": 1
+   },
+   "total_occurrences": 1
+  },
+  "weight": {
+   "raw_variants": {
+    "weight": 1,
+    "Weight": 2
+   },
+   "total_occurrences": 3
+  },
+  "west coast cargo volume share": {
+   "raw_variants": {
+    "West Coast cargo volume share": 4
+   },
+   "total_occurrences": 4
+  },
+  "west coast cargo volume share in fy23": {
+   "raw_variants": {
+    "West Coast cargo volume share in FY23": 1
+   },
+   "total_occurrences": 1
+  },
+  "west coast cargo volume share in fy24": {
+   "raw_variants": {
+    "West Coast cargo volume share in FY24": 1
+   },
+   "total_occurrences": 1
+  },
+  "west coast domestic cargo volume": {
+   "raw_variants": {
+    "West Coast domestic cargo volumes": 3
+   },
+   "total_occurrences": 3
+  },
+  "west coast share of cargo volume": {
+   "raw_variants": {
+    "West Coast share of cargo volume": 5
+   },
+   "total_occurrences": 5
+  },
+  "width": {
+   "raw_variants": {
+    "width": 3
+   },
+   "total_occurrences": 3
+  },
+  "write-off": {
+   "raw_variants": {
+    "write-off": 2
+   },
+   "total_occurrences": 2
+  },
+  "year": {
+   "raw_variants": {
+    "Year": 1,
+    "years": 6
+   },
+   "total_occurrences": 7
+  },
+  "year-on-year growth": {
+   "raw_variants": {
+    "year-on-year growth": 8,
+    "Year-on-Year Growth": 2
+   },
+   "total_occurrences": 10
+  },
+  "year-on-year increase": {
+   "raw_variants": {
+    "year-on-year increase": 5
+   },
+   "total_occurrences": 5
+  },
+  "year-on-year increase in volume": {
+   "raw_variants": {
+    "year-on-year increase in volume": 1
+   },
+   "total_occurrences": 1
+  },
+  "year-over-year basi": {
+   "raw_variants": {
+    "year-over-year basis": 1
+   },
+   "total_occurrences": 1
+  },
+  "year-over-year change": {
+   "raw_variants": {
+    "year-over-year change": 1
+   },
+   "total_occurrences": 1
+  },
+  "year-over-year decline in total volume": {
+   "raw_variants": {
+    "year-over-year decline in total volume": 1
+   },
+   "total_occurrences": 1
+  },
+  "year-over-year decrease in total volume": {
+   "raw_variants": {
+    "year-over-year decrease in total volume": 1
+   },
+   "total_occurrences": 1
+  },
+  "year-over-year growth": {
+   "raw_variants": {
+    "year-over-year growth": 6
+   },
+   "total_occurrences": 6
+  },
+  "year-over-year growth in volume": {
+   "raw_variants": {
+    "Year-over-Year growth in volume": 1
+   },
+   "total_occurrences": 1
+  },
+  "year-over-year increase": {
+   "raw_variants": {
+    "year-over-year increase": 8
+   },
+   "total_occurrences": 8
+  },
+  "yoy growth": {
+   "raw_variants": {
+    "YoY growth": 2
+   },
+   "total_occurrences": 2
+  }
+ },
+ "PROPOSED_tier2_semantic_groups_FOR_REVIEW_NOT_APPLIED": {
+  "accounting": [
+   "accounting net impact",
+   "accounting write-off"
+  ],
+  "advance": [
+   "advance",
+   "advance given for future capital expenditure",
+   "advance of capital expenditure",
+   "advance paid",
+   "advance payment",
+   "advance payment on lease"
+  ],
+  "agri": [
+   "agri",
+   "agri cargo volume change",
+   "agri rake"
+  ],
+  "apsez": [
+   "apsez domestic cargo volume growth",
+   "apsez domestic cargo volume growth relative to all india cargo growth"
+  ],
+  "asset": [
+   "asset",
+   "asset base",
+   "asset ramp-up period",
+   "asset utilization"
+  ],
+  "average": [
+   "average maturity",
+   "average production",
+   "average turnaround time",
+   "average turnaround time (tat)"
+  ],
+  "basi": [
+   "basi point",
+   "basi point increase"
+  ],
+  "bond": [
+   "bond",
+   "bond buyback"
+  ],
+  "bulk": [
+   "bulk cargo",
+   "bulk cargo transported",
+   "bulk train",
+   "bulk volume",
+   "bulk volume growth"
+  ],
+  "capex": [
+   "capex",
+   "capex per square feet",
+   "capex to ebitda ratio"
+  ],
+  "capital": [
+   "capital cost",
+   "capital expenditure"
+  ],
+  "cargo": [
+   "cargo",
+   "cargo growth",
+   "cargo growth rate",
+   "cargo handled",
+   "cargo handling capacity",
+   "cargo handling capacity increase",
+   "cargo handling volume",
+   "cargo handling volume increase",
+   "cargo perspective",
+   "cargo share",
+   "cargo throughput",
+   "cargo traffic",
+   "cargo volume",
+   "cargo volume growth",
+   "cargo volume growth rate",
+   "cargo volume performance",
+   "cargo volume share"
+  ],
+  "cash": [
+   "cash",
+   "cash balance",
+   "cash flow",
+   "cash flow inflow",
+   "cash funding",
+   "cash generated",
+   "cash impact",
+   "cash infusion",
+   "cash level",
+   "cash number",
+   "cash outlook",
+   "cash outlook as percentage of equity share",
+   "cash used for acquisition of subsidiarie"
+  ],
+  "coal": [
+   "coal",
+   "coal cargo volume change",
+   "coal margin",
+   "coal production",
+   "coal volume",
+   "coal volume for q2 fy23",
+   "coal volume for q2 fy24",
+   "coal volume in 9m fy23",
+   "coal volume in 9m fy24"
+  ],
+  "coastal": [
+   "coastal coal",
+   "coastal export volume",
+   "coastal import"
+  ],
+  "commissioning": [
+   "commissioning duration",
+   "commissioning time"
+  ],
+  "companie": [
+   "companie",
+   "companie assessed"
+  ],
+  "consolidated": [
+   "consolidated number",
+   "consolidated volume"
+  ],
+  "construction": [
+   "construction at palwal (phase 1)",
+   "construction start delay"
+  ],
+  "container": [
+   "container",
+   "container cargo",
+   "container cargo growth",
+   "container cargo q3 fy23",
+   "container cargo q3 fy24",
+   "container cargo share",
+   "container cargo volume",
+   "container cargo volume change",
+   "container demand",
+   "container growth",
+   "container manufacturing base",
+   "container perspective",
+   "container rail handling capacity",
+   "container rake",
+   "container traffic",
+   "container train",
+   "container volume",
+   "container volume growth",
+   "container year-on-year growth"
+  ],
+  "contribution": [
+   "contribution to overall growth",
+   "contribution to total volume change",
+   "contribution to total volume growth"
+  ],
+  "cost": [
+   "cost",
+   "cost competitiveness",
+   "cost of a greenfield capital expenditure",
+   "cost of cargo",
+   "cost of debt",
+   "cost of incremental capacity",
+   "cost of incremental capacity relative to greenfield capital expenditure"
+  ],
+  "count": [
+   "count",
+   "count of train"
+  ],
+  "credit": [
+   "credit outlook",
+   "credit rating"
+  ],
+  "crude": [
+   "crude + gas",
+   "crude + gas cargo volume change",
+   "crude cargo share",
+   "crude soya bean oil",
+   "crude soya bean oil shipment"
+  ],
+  "csr": [
+   "csr expenditure",
+   "csr spend"
+  ],
+  "debt": [
+   "debt",
+   "debt equity ratio",
+   "debt maturity profile"
+  ],
+  "debt-to-ebitda": [
+   "debt-to-ebitda",
+   "debt-to-ebitda target"
+  ],
+  "distance": [
+   "distance advantage over jnpt",
+   "distance advantage over pipavav"
+  ],
+  "dividend": [
+   "dividend",
+   "dividend payout",
+   "dividend per share",
+   "dividend policy"
+  ],
+  "domestic": [
+   "domestic apsez port",
+   "domestic bond",
+   "domestic cargo growth",
+   "domestic cargo volume",
+   "domestic container volume",
+   "domestic port",
+   "domestic port ebitda margin",
+   "domestic port ebitda margin improvement",
+   "domestic port margin"
+  ],
+  "dry": [
+   "dry bulk cargo growth",
+   "dry bulk growth",
+   "dry bulk volume growth",
+   "dry bulk year-on-year growth",
+   "dry cargo",
+   "dry cargo q3 fy23",
+   "dry cargo q3 fy24",
+   "dry cargo volume",
+   "dry cargo volume growth",
+   "dry volume"
+  ],
+  "duration": [
+   "duration",
+   "duration of impact",
+   "duration of investigation"
+  ],
+  "east": [
+   "east coast cargo volume share",
+   "east coast cargo volume share in fy23",
+   "east coast cargo volume share in fy24",
+   "east coast domestic cargo volume",
+   "east coast share",
+   "east coast share of cargo volume"
+  ],
+  "ebitda": [
+   "ebitda",
+   "ebitda after excluding the forex impact",
+   "ebitda after excluding the forex impact growth",
+   "ebitda cagr",
+   "ebitda excluding forex impact",
+   "ebitda excluding forex impact growth",
+   "ebitda in h1 fy23",
+   "ebitda in h1 fy24",
+   "ebitda including forex impact",
+   "ebitda including forex impact growth",
+   "ebitda margin",
+   "ebitda margin expansion",
+   "ebitda margin in h1 fy23",
+   "ebitda margin in h1 fy24",
+   "ebitda margin of logistic business",
+   "ebitda margin of logistic business increase",
+   "ebitda with forex impact",
+   "ebitda with forex impact year-over-year jump"
+  ],
+  "economy": [
+   "economy",
+   "economy of scale"
+  ],
+  "environmental": [
+   "environmental pillar score",
+   "environmental policy & management system"
+  ],
+  "equity": [
+   "equity",
+   "equity consideration",
+   "equity contribution",
+   "equity return",
+   "equity share",
+   "equity stake"
+  ],
+  "esg": [
+   "esg ranking",
+   "esg risk rating",
+   "esg score"
+  ],
+  "export": [
+   "export",
+   "export of manufactured good"
+  ],
+  "fertilizer": [
+   "fertilizer",
+   "fertilizer cargo volume change",
+   "fertilizer vessel parcel size"
+  ],
+  "ffo": [
+   "ffo",
+   "ffo / gross debt",
+   "ffo / net debt",
+   "ffo interest coverage"
+  ],
+  "funding": [
+   "funding",
+   "funding commitment",
+   "funding mix",
+   "funding mix from bond",
+   "funding mix from global international bank",
+   "funding mix from psus"
+  ],
+  "global": [
+   "global int. bank",
+   "global int. bank funding mix",
+   "global international bank",
+   "global rank",
+   "global warming limit"
+  ],
+  "gpwi": [
+   "gpwi cargo",
+   "gpwi rake",
+   "gpwi train",
+   "gpwi volume",
+   "gpwi volume increase",
+   "gpwi volume increase year-on-year"
+  ],
+  "gross": [
+   "gross amount",
+   "gross capital expenditure",
+   "gross debt"
+  ],
+  "growth": [
+   "growth",
+   "growth factor",
+   "growth for coal",
+   "growth for container",
+   "growth in rail volume",
+   "growth on the container side",
+   "growth outlook duration",
+   "growth rate",
+   "growth rate multiple",
+   "growth target",
+   "growth trend"
+  ],
+  "guidance": [
+   "guidance",
+   "guidance duration"
+  ],
+  "handling": [
+   "handling capacity",
+   "handling volume"
+  ],
+  "increase": [
+   "increase",
+   "increase in cargo handling volume",
+   "increase in total volume",
+   "increase year-on-year"
+  ],
+  "india": [
+   "india cargo growth",
+   "india cargo growth rate"
+  ],
+  "international": [
+   "international cargo volume",
+   "international container volume"
+  ],
+  "investment": [
+   "investment",
+   "investment amount",
+   "investment grade rating",
+   "investment percentage"
+  ],
+  "land": [
+   "land bank",
+   "land figure",
+   "land monetization"
+  ],
+  "length": [
+   "length",
+   "length overall (loa)"
+  ],
+  "leverage": [
+   "leverage",
+   "leverage level"
+  ],
+  "liquid": [
+   "liquid & gas cargo",
+   "liquid & gas cargo growth",
+   "liquid (inc crude) cargo",
+   "liquid (inc crude) cargo q3 fy23",
+   "liquid (inc crude) cargo q3 fy24",
+   "liquid (inc crude) cargo volume",
+   "liquid (including gas) growth",
+   "liquid and gas cargo growth",
+   "liquid and gas growth",
+   "liquid cargo",
+   "liquid cargo volume",
+   "liquid gas volume growth",
+   "liquid volume",
+   "liquid year-on-year growth"
+  ],
+  "loan": [
+   "loan",
+   "loan duration",
+   "loan outstanding"
+  ],
+  "logistic": [
+   "logistic",
+   "logistic ebitda",
+   "logistic ebitda margin",
+   "logistic park commissioned"
+  ],
+  "major": [
+   "major cargo categorie",
+   "major ports' turnaround time in fy18",
+   "major ports' turnaround time in fy23"
+  ],
+  "market": [
+   "market capacity",
+   "market growth",
+   "market share",
+   "market share growth",
+   "market share of container cargo",
+   "market share of total cargo"
+  ],
+  "megawatt": [
+   "megawatt of capacity",
+   "megawatt of renewable energy"
+  ],
+  "metric": [
+   "metric",
+   "metric tons",
+   "metric tons handled"
+  ],
+  "mineral": [
+   "mineral",
+   "mineral cargo volume change"
+  ],
+  "minimum": [
+   "minimum alternate tax (mat)",
+   "minimum alternate tax (mat) write-off"
+  ],
+  "mmlp": [
+   "mmlp",
+   "mmlp count",
+   "mmlp planned for mumbai region",
+   "mmlp planned for north india"
+  ],
+  "multi-modal": [
+   "multi-modal logistic park",
+   "multi-modal logistic park (mmlp) count"
+  ],
+  "mundra": [
+   "mundra port cargo volume share",
+   "mundra volume share"
+  ],
+  "national": [
+   "national best",
+   "national conclave edition"
+  ],
+  "net": [
+   "net cash generated from operation",
+   "net debt",
+   "net debt ebitda ratio",
+   "net debt to ebitda",
+   "net debt to ebitda ratio",
+   "net debt-to-ebitda",
+   "net debt-to-ebitda ratio",
+   "net debt/ebitda ratio"
+  ],
+  "new": [
+   "new container service",
+   "new line"
+  ],
+  "number": [
+   "number of impacted port",
+   "number of port",
+   "number of port and terminal",
+   "number of rake",
+   "number of tugs"
+  ],
+  "operating": [
+   "operating asset",
+   "operating cashflow",
+   "operating cost",
+   "operating ebitda margin",
+   "operating revenue",
+   "operating revenue growth"
+  ],
+  "organic": [
+   "organic growth",
+   "organic growth for container",
+   "organic growth for dry bulk",
+   "organic growth for liquid"
+  ],
+  "other": [
+   "other cargo",
+   "other cargo volume",
+   "other dry",
+   "other dry cargo",
+   "other dry cargo in 9m fy23",
+   "other dry cargo in 9m fy24",
+   "other dry cargo volume",
+   "other dry cargo volume change",
+   "other dry volume",
+   "other financial asset",
+   "other financial asset increase",
+   "other liquid",
+   "other liquid cargo volume change",
+   "other volume",
+   "other volume for q2 fy23",
+   "other volume for q2 fy24"
+  ],
+  "overall": [
+   "overall cargo volume",
+   "overall growth",
+   "overall ranking",
+   "overall volume",
+   "overall volume decrease",
+   "overall volume growth"
+  ],
+  "ownership": [
+   "ownership",
+   "ownership stake"
+  ],
+  "pat": [
+   "pat",
+   "pat contribution"
+  ],
+  "payout": [
+   "payout",
+   "payout policy"
+  ],
+  "per": [
+   "per day discharge",
+   "per day discharge of iron ore fine"
+  ],
+  "percentage": [
+   "percentage",
+   "percentage higher than competitor",
+   "percentage of advantage",
+   "percentage of cargo handling capacity impacted",
+   "percentage reduction",
+   "percentage share of different cargo type"
+  ],
+  "period": [
+   "period",
+   "period duration",
+   "period for average production"
+  ],
+  "port": [
+   "port",
+   "port and terminal",
+   "port asset",
+   "port cargo throughput",
+   "port ebitda",
+   "port ebitda margin",
+   "port ebitda margin increase",
+   "port for coastal export",
+   "port income",
+   "port margin",
+   "port outside india",
+   "port revenue",
+   "port volume"
+  ],
+  "previou": [
+   "previou record",
+   "previou record fertilizer vessel parcel size"
+  ],
+  "price": [
+   "price",
+   "price hike"
+  ],
+  "profit": [
+   "profit",
+   "profit after tax",
+   "profit after tax (pat)",
+   "profit after tax growth",
+   "profit after tax increase"
+  ],
+  "project": [
+   "project capacity",
+   "project financing",
+   "project vessel"
+  ],
+  "psu": [
+   "psu",
+   "psu - capex lc",
+   "psu funding mix"
+  ],
+  "pvt.": [
+   "pvt. bank",
+   "pvt. bank funding mix"
+  ],
+  "rack": [
+   "rack",
+   "rack added"
+  ],
+  "rail": [
+   "rail coefficient",
+   "rail income",
+   "rail share",
+   "rail track",
+   "rail volume",
+   "rail volume increase",
+   "rail volume increase year-on-year"
+  ],
+  "rake": [
+   "rake",
+   "rake added",
+   "rake count",
+   "rake ordered"
+  ],
+  "realization": [
+   "realization",
+   "realization improvement"
+  ],
+  "renewable": [
+   "renewable capacity",
+   "renewable energy share",
+   "renewable energy share target",
+   "renewable share"
+  ],
+  "return": [
+   "return",
+   "return on capital",
+   "return on capital employed",
+   "return on invested capital",
+   "return on investment"
+  ],
+  "revenue": [
+   "revenue",
+   "revenue from operation",
+   "revenue generation",
+   "revenue growth",
+   "revenue in h1 fy23",
+   "revenue in h1 fy24",
+   "revenue share"
+  ],
+  "ro": [
+   "ro - ro",
+   "ro - ro cargo volume change"
+  ],
+  "sale": [
+   "sale",
+   "sale price"
+  ],
+  "sez": [
+   "sez income",
+   "sez land bank"
+  ],
+  "share": [
+   "share",
+   "share of container cargo",
+   "share of non-mundra cargo",
+   "share of non-mundra port",
+   "share of the country' total port volume",
+   "share of total cargo",
+   "share of total port volume"
+  ],
+  "shipment": [
+   "shipment",
+   "shipment of yellow peas",
+   "shipment volume"
+  ],
+  "short-term": [
+   "short-term debt",
+   "short-term investment"
+  ],
+  "specific": [
+   "specific metric",
+   "specific metric as percentage of total per tonne revenue"
+  ],
+  "square": [
+   "square feet",
+   "square feet under construction",
+   "square footage under construction"
+  ],
+  "strategic": [
+   "strategic location",
+   "strategic roadmap duration"
+  ],
+  "tank": [
+   "tank",
+   "tank capacity"
+  ],
+  "tax": [
+   "tax",
+   "tax rate",
+   "tax regime"
+  ],
+  "teus": [
+   "teus",
+   "teus capacity",
+   "teus exchanged",
+   "teus handled"
+  ],
+  "time": [
+   "time",
+   "time period"
+  ],
+  "total": [
+   "total capacity",
+   "total cargo",
+   "total cargo volume",
+   "total cargo volume q3 fy23",
+   "total cargo volume q3 fy24",
+   "total container volume",
+   "total container volume increase",
+   "total cost",
+   "total count of its india portfolio",
+   "total count of logistic park",
+   "total count of mmlp",
+   "total count of port",
+   "total count of rake",
+   "total count of train",
+   "total count of tugs",
+   "total debt outstanding",
+   "total dry cargo volume",
+   "total number of mmlp",
+   "total number of mmlp at start of year",
+   "total per tonne revenue",
+   "total port volume",
+   "total project financing",
+   "total rake",
+   "total rake count",
+   "total train",
+   "total volume",
+   "total volume for q2 fy23",
+   "total volume for q2 fy24",
+   "total volume in 9m fy23",
+   "total volume in 9m fy24",
+   "total volume in h1 fy23",
+   "total volume in h1 fy24",
+   "total volume increase",
+   "total warehousing capacity"
+  ],
+  "trade": [
+   "trade",
+   "trade split"
+  ],
+  "train": [
+   "train",
+   "train added",
+   "train asset count"
+  ],
+  "truck": [
+   "truck",
+   "truck operated"
+  ],
+  "tug": [
+   "tug count",
+   "tug fleet count"
+  ],
+  "turnaround": [
+   "turnaround time",
+   "turnaround time (tat)"
+  ],
+  "unspecified": [
+   "unspecified cargo",
+   "unspecified cargo volume",
+   "unspecified metric",
+   "unspecified metric (previou value)",
+   "unspecified metric (projected)"
+  ],
+  "vessel": [
+   "vessel berthed",
+   "vessel parcel size"
+  ],
+  "volume": [
+   "volume",
+   "volume (domestic)",
+   "volume (exim)",
+   "volume contribution",
+   "volume growth",
+   "volume growth contribution",
+   "volume guidance",
+   "volume handled",
+   "volume increase",
+   "volume target"
+  ],
+  "warehousing": [
+   "warehousing capacity",
+   "warehousing income",
+   "warehousing space",
+   "warehousing space in fy20",
+   "warehousing space in q1 fy24"
+  ],
+  "west": [
+   "west coast cargo volume share",
+   "west coast cargo volume share in fy23",
+   "west coast cargo volume share in fy24",
+   "west coast domestic cargo volume",
+   "west coast share of cargo volume"
+  ],
+  "year-on-year": [
+   "year-on-year growth",
+   "year-on-year increase",
+   "year-on-year increase in volume"
+  ],
+  "year-over-year": [
+   "year-over-year basi",
+   "year-over-year change",
+   "year-over-year decline in total volume",
+   "year-over-year decrease in total volume",
+   "year-over-year growth",
+   "year-over-year growth in volume",
+   "year-over-year increase"
+  ]
+ }
+}

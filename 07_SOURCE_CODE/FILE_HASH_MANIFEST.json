@@ -1,0 +1,128 @@
+[
+  {
+    "original_path": "RAG\\ADANIPORTS\\Vector Rag Pipeline (Gemini).ipynb",
+    "handoff_path": "07_SOURCE_CODE\\VECTORRAG\\original_path\\RAG\\ADANIPORTS\\Vector Rag Pipeline (Gemini).ipynb",
+    "sha256": "c0f6d2e0fb2665e79a68c06ee69ac15a0d2a7c91288cbb70c3564230575363cd",
+    "size_bytes": 1307453,
+    "architecture": "VectorRAG"
+  },
+  {
+    "original_path": "RAG\\ADANIPORTS\\Embedding_generation.ipynb",
+    "handoff_path": "07_SOURCE_CODE\\VECTORRAG\\original_path\\RAG\\ADANIPORTS\\Embedding_generation.ipynb",
+    "sha256": "1bfee9d43c7170a563ea2c526ec4647e14a2c7e159a46c4f3d8cf53e3a1e8f9e",
+    "size_bytes": 73919,
+    "architecture": "VectorRAG"
+  },
+  {
+    "original_path": "RAG\\LightRAG\\examples\\corpus\\LightRAG Evaluation (Layer 1).ipynb",
+    "handoff_path": "07_SOURCE_CODE\\LIGHTRAG\\original_path\\RAG\\LightRAG\\examples\\corpus\\LightRAG Evaluation (Layer 1).ipynb",
+    "sha256": "c9809703ec269f87fd17c45057a24a920a815b12988b3983832835be336f97b5",
+    "size_bytes": 557325,
+    "architecture": "LightRAG"
+  },
+  {
+    "original_path": "RAG\\LightRAG\\lightrag\\lightrag.py",
+    "handoff_path": "07_SOURCE_CODE\\LIGHTRAG\\original_path\\RAG\\LightRAG\\lightrag\\lightrag.py",
+    "sha256": "dffa8abd0620c3a96f3f54ff0223135208429cbebbc926db6300c7541ddb2702",
+    "size_bytes": 202297,
+    "architecture": "LightRAG"
+  },
+  {
+    "original_path": "RAG\\LightRAG\\lightrag\\operate.py",
+    "handoff_path": "07_SOURCE_CODE\\LIGHTRAG\\original_path\\RAG\\LightRAG\\lightrag\\operate.py",
+    "sha256": "8940bb8705120b3d58b8cf4b04d7997c7ce1ff91723957496b5e7c775014254c",
+    "size_bytes": 244474,
+    "architecture": "LightRAG"
+  },
+  {
+    "original_path": "RAG\\LightRAG\\lightrag\\utils.py",
+    "handoff_path": "07_SOURCE_CODE\\LIGHTRAG\\original_path\\RAG\\LightRAG\\lightrag\\utils.py",
+    "sha256": "2adc7c0ea60201e2aee9740c5356473567bae7ecde67a3601cee1c6fd844bcc0",
+    "size_bytes": 203921,
+    "architecture": "LightRAG"
+  },
+  {
+    "original_path": "RAG\\LightRAG\\lightrag\\base.py",
+    "handoff_path": "07_SOURCE_CODE\\LIGHTRAG\\original_path\\RAG\\LightRAG\\lightrag\\base.py",
+    "sha256": "2d3e53bd409123a7dfeb1e1a0e67e7ec57429804fe8ccca6d905a481b53a37bd",
+    "size_bytes": 38651,
+    "architecture": "LightRAG"
+  },
+  {
+    "original_path": "RAG\\LightRAG\\lightrag\\prompt.py",
+    "handoff_path": "07_SOURCE_CODE\\LIGHTRAG\\original_path\\RAG\\LightRAG\\lightrag\\prompt.py",
+    "sha256": "53091759fa2515d4d27eceef240160e212cda5551747b7a6d3d5d4054c35afb3",
+    "size_bytes": 43624,
+    "architecture": "LightRAG"
+  },
+  {
+    "original_path": "RAG\\Hypergraph\\KG_RAG\\KG_RAG_Evaluation.ipynb",
+    "handoff_path": "07_SOURCE_CODE\\KG_RAG\\original_path\\RAG\\Hypergraph\\KG_RAG\\KG_RAG_Evaluation.ipynb",
+    "sha256": "c51efcd27ae25595b4be7b95188116000144d13cfc65c0d3ea7deaf0fc9ffe27",
+    "size_bytes": 66011,
+    "architecture": "Deterministic KG-RAG"
+  },
+  {
+    "original_path": "RAG\\Hypergraph\\Hypergraph\\Stage6A_Financial_Hyperedge_Construction.ipynb",
+    "handoff_path": "07_SOURCE_CODE\\HYPERGRAPHRAG\\original_path\\RAG\\Hypergraph\\Hypergraph\\Stage6A_Financial_Hyperedge_Construction.ipynb",
+    "sha256": "adf9aa8e9f8ba29a2b499dac0fa25874180f4c8f420631da76ed5213e8e83950",
+    "size_bytes": 26765,
+    "architecture": "Financial HyperGraphRAG"
+  },
+  {
+    "original_path": "RAG\\Hypergraph\\Hypergraph\\Stage6B_Financial_Hyperedge_Indexing.ipynb",
+    "handoff_path": "07_SOURCE_CODE\\HYPERGRAPHRAG\\original_path\\RAG\\Hypergraph\\Hypergraph\\Stage6B_Financial_Hyperedge_Indexing.ipynb",
+    "sha256": "dc3bf81de0f1c2e98e95cad145fafb9a127e56a6b7dec73a68471654e296d6c2",
+    "size_bytes": 19943,
+    "architecture": "Financial HyperGraphRAG"
+  },
+  {
+    "original_path": "RAG\\Hypergraph\\Hypergraph\\run_stage6a_pipeline.py",
+    "handoff_path": "07_SOURCE_CODE\\HYPERGRAPHRAG\\original_path\\RAG\\Hypergraph\\Hypergraph\\run_stage6a_pipeline.py",
+    "sha256": "229f3871679d4a3e81443a754d171ea271089813fd199943e0420b97c96b7f96",
+    "size_bytes": 15250,
+    "architecture": "Financial HyperGraphRAG"
+  },
+  {
+    "original_path": "RAG\\Hypergraph\\Hypergraph\\run_stage6b_pipeline.py",
+    "handoff_path": "07_SOURCE_CODE\\HYPERGRAPHRAG\\original_path\\RAG\\Hypergraph\\Hypergraph\\run_stage6b_pipeline.py",
+    "sha256": "05f741c24c3c5eb1a5a05b3818ce4b7e2fad324af5fd858c53e8ef8678b14a79",
+    "size_bytes": 12175,
+    "architecture": "Financial HyperGraphRAG"
+  },
+  {
+    "original_path": "RAG\\Hypergraph\\Hypergraph\\Stage6C_Full_Benchmark\\run_stage6c_full_benchmark.py",
+    "handoff_path": "07_SOURCE_CODE\\HYPERGRAPHRAG\\original_path\\RAG\\Hypergraph\\Hypergraph\\Stage6C_Full_Benchmark\\run_stage6c_full_benchmark.py",
+    "sha256": "905859eaabe40aa412245973886cf5488376afd3bc76af43ae3349829f10316e",
+    "size_bytes": 27954,
+    "architecture": "Financial HyperGraphRAG"
+  },
+  {
+    "original_path": "RAG\\Hypergraph\\Hypergraph\\Stage7_Layer1_Evaluation\\run_stage7a_layer1.py",
+    "handoff_path": "07_SOURCE_CODE\\HYPERGRAPHRAG\\original_path\\RAG\\Hypergraph\\Hypergraph\\Stage7_Layer1_Evaluation\\run_stage7a_layer1.py",
+    "sha256": "ec7a582b81ba00111005027e8ca74147c4029823973a6c93828a6e97cb2782ef",
+    "size_bytes": 12244,
+    "architecture": "Financial HyperGraphRAG"
+  },
+  {
+    "original_path": "RAG\\Hypergraph\\Hypergraph\\Stage7_Layer2_Evaluation\\run_stage7b_layer2.py",
+    "handoff_path": "07_SOURCE_CODE\\HYPERGRAPHRAG\\original_path\\RAG\\Hypergraph\\Hypergraph\\Stage7_Layer2_Evaluation\\run_stage7b_layer2.py",
+    "sha256": "d0a44930e4e009f4dafae874d1fa04e0baa1bb8d4ba4e508d5d361613787859c",
+    "size_bytes": 17591,
+    "architecture": "Financial HyperGraphRAG"
+  },
+  {
+    "original_path": "RAG\\Hypergraph\\Hypergraph\\Stage7_Layer3_Evaluation\\run_stage7c_layer3.py",
+    "handoff_path": "07_SOURCE_CODE\\HYPERGRAPHRAG\\original_path\\RAG\\Hypergraph\\Hypergraph\\Stage7_Layer3_Evaluation\\run_stage7c_layer3.py",
+    "sha256": "19e3db5c5a8f54c767f4215ab0bb333a00246ab89b755092a899095b60a8acfd",
+    "size_bytes": 11364,
+    "architecture": "Financial HyperGraphRAG"
+  },
+  {
+    "original_path": "RAG\\Hypergraph\\Hypergraph\\Stage7_Layer4_Evaluation\\run_stage7d_layer4.py",
+    "handoff_path": "07_SOURCE_CODE\\HYPERGRAPHRAG\\original_path\\RAG\\Hypergraph\\Hypergraph\\Stage7_Layer4_Evaluation\\run_stage7d_layer4.py",
+    "sha256": "2dc9d623358825941e4232514cc2966ffbcc0223ca5aab57ac538d890df684ae",
+    "size_bytes": 14007,
+    "architecture": "Financial HyperGraphRAG"
+  }
+]

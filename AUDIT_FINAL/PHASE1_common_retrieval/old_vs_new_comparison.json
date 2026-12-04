@@ -1,0 +1,90 @@
+{
+  "VectorRAG": {
+    "precision@5": {
+      "old_reported": 0.247,
+      "new_fair": 0.247,
+      "delta": 0.0
+    },
+    "recall@5": {
+      "old_reported": 0.1051,
+      "new_fair": 0.1051,
+      "delta": 0.0
+    },
+    "hit_rate@5": {
+      "old_reported": 0.687,
+      "new_fair": 0.687,
+      "delta": 0.0
+    },
+    "mrr@5": {
+      "old_reported": 0.5075,
+      "new_fair": 0.5075,
+      "delta": 0.0
+    }
+  },
+  "LightRAG": {
+    "precision@5": {
+      "old_reported": 0.1148,
+      "new_fair": 0.1217,
+      "delta": 0.0069
+    },
+    "recall@5": {
+      "old_reported": 0.0583,
+      "new_fair": 0.0618,
+      "delta": 0.0035
+    },
+    "hit_rate@5": {
+      "old_reported": 0.487,
+      "new_fair": 0.5043,
+      "delta": 0.0173
+    },
+    "mrr@5": {
+      "old_reported": 0.2743,
+      "new_fair": 0.2933,
+      "delta": 0.019
+    }
+  },
+  "Deterministic KG-RAG": {
+    "precision@5": {
+      "old_reported": 0.1322,
+      "new_fair": 0.11,
+      "delta": -0.0222
+    },
+    "recall@5": {
+      "old_reported": 0.0395,
+      "new_fair": 0.0319,
+      "delta": -0.0076
+    },
+    "hit_rate@5": {
+      "old_reported": 0.3391,
+      "new_fair": 0.287,
+      "delta": -0.0521
+    },
+    "mrr@5": {
+      "old_reported": 0.153,
+      "new_fair": 0.1852,
+      "delta": 0.0322
+    }
+  },
+  "Financial HyperGraphRAG": {
+    "precision@5": {
+      "old_reported": 0.1243,
+      "new_fair": 0.2487,
+      "delta": 0.1244
+    },
+    "recall@5": {
+      "old_reported": 0.1536,
+      "new_fair": 0.0973,
+      "delta": -0.0563
+    },
+    "hit_rate@5": {
+      "old_reported": 0.6957,
+      "new_fair": 0.5478,
+      "delta": -0.1479
+    },
+    "mrr@5": {
+      "old_reported": 0.4002,
+      "new_fair": 0.3632,
+      "delta": -0.037
+    }
+  }
+}

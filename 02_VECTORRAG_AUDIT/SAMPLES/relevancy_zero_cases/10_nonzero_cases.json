@@ -1,0 +1,1657 @@
+[
+  {
+    "question_id": "Q001",
+    "question": "Beyond the significant reduction in forex losses, what were the primary drivers of your underlying operational EBITDA growth in fiscal year 2024?",
+    "gold_evidence_count": 21,
+    "gold_chunk_ids": [
+      "ADANIPORTS_Q4_CHUNK_0007",
+      "ADANIPORTS_Q2_CHUNK_0009",
+      "ADANIPORTS_Q1_CHUNK_0011",
+      "ADANIPORTS_Q2_CHUNK_0007",
+      "ADANIPORTS_Q3_CHUNK_0006"
+    ],
+    "gold_slide_ids": [
+      "ADANIPORTS-ppt_Q4-Page_23",
+      "ADANIPORTS-ppt_Q2-Page_4",
+      "ADANIPORTS-ppt_Q2-Page_26",
+      "ADANIPORTS-ppt_Q1-Page_2",
+      "ADANIPORTS-ppt_Q1-Page_4",
+      "ADANIPORTS-ppt_Q4-Page_51",
+      "ADANIPORTS-ppt_Q1-Page_37",
+      "ADANIPORTS-ppt_Q4-Page_3",
+      "ADANIPORTS-ppt_Q2-Page_3",
+      "ADANIPORTS-ppt_Q2-Page_45",
+      "ADANIPORTS-ppt_Q3-Page_4",
+      "ADANIPORTS-ppt_Q2-Page_46",
+      "ADANIPORTS-ppt_Q3-Page_3",
+      "ADANIPORTS-ppt_Q3-Page_45",
+      "ADANIPORTS-ppt_Q4-Page_2",
+      "ADANIPORTS-ppt_Q2-Page_2"
+    ],
+    "retrieved_chunk_ids": [
+      "ADANIPORTS_FY24_Q4_PPT_S051_C0000",
+      "ADANIPORTS_FY24_Q3_PPT_S026_C0000",
+      "ADANIPORTS_FY24_Q2_PPT_S024_C0000",
+      "ADANIPORTS_FY24_Q1_PPT_S037_C0000",
+      "ADANIPORTS_FY24_Q1_PPT_S024_C0000"
+    ],
+    "retrieved_chunks_detailed": [
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q4_PPT_S051_C0000",
+        "original_id": "ADANIPORTS-ppt_Q4-Page_51",
+        "score": 0.7094751858970525,
+        "is_gold_hit": true,
+        "text": "### APSEZ: Key segment wise Operating revenue & EBITDA \u2013 FY24\n\n**1. Explicit Financial Metrics & KPIs**\n*   All figures are Year-on-Year (YoY) and in INR Cr.\n\n*   **Ports Segment**\n    *   **FY23:**\n        *   Revenue: 17,304\n        *   EBIDTA: 12,039\n        *   EBIDTA (%): 70%\n    *   **FY24:**\n        *   Revenue: 20,972\n        *   EBIDTA: 14,907\n        *   EBIDTA (%): 71%\n\n*   **Logistics Segment**\n    *   **FY23:**\n        *   Revenue: 1,744\n        *   EBIDTA: 487\n        *   EBIDTA (%): 28%\n    *   **FY24:**\n        *   Revenue: 2,079\n        *   EBIDTA: 540\n        *   EBIDTA (%): 26%\n\n*   **SEZ & Port Development Segment**\n    *   **FY23:**\n        *   Revenue: 412\n        *   EBIDTA: 203\n        *   EBIDTA (%): 49%\n    *   **FY24:**\n        *   Revenue: 413\n        *   EBIDTA: 98\n        *   EBIDTA (%): 24%\n\n*   **International Ports Segment**\n    *   **FY23:**\n        *   Revenue: 1,308\n        *   EBIDTA: 107\n        *   EBIDTA (%): 8%\n    *   **FY24:**\n        *   Revenue: 3,152\n        *   EBIDTA: 339\n        *   EBIDTA (%): 11%\n\n*   **Footnote:** EBITDA excludes forex loss of INR 113 cr. in FY24 vs. forex loss of INR 1,886 cr. in FY23;\n\n**2. Visual Trend & Chart Analysis**\nThe slide presents four separate bar charts, one for each key segment: Ports, Logistics, SEZ & Port Development, and International Ports. Each chart compares financial performance for FY23 and FY24.\n\n*   **Chart Elements:**\n    *   The x-axis represents the fiscal years (FY23 and FY24).\n    *   The y-axis represents the financial value in INR Cr.\n    *   Grey bars represent Revenue.\n    *   Dark blue bars represent EBITDA.\n    *   A yellow line with data points represents the EBITDA margin (EBIDTA (%)).\n\n*   **Trends Shown:**\n    *   **Ports:** Both Revenue and EBITDA show growth from FY23 to FY24. The EBITDA margin increased slightly from 70% to 71%.\n    *   **Logistics:** Both Revenue and EBITDA show growth from FY23 to FY24. The EBITDA margin decreased from 28% to 26%.\n    *   **SEZ & Port Development:** Revenue is nearly flat between FY23 and FY24. EBITDA shows a significant decrease, and the EBITDA margin falls sharply from 49% to 24%.\n    *   **International Ports:** Both Revenue and EBITDA show significant growth from FY23 to FY24. The EBITDA margin increased from 8% to 11%.\n\n**3. Causal & Multi-Entity Relationships**\nN/A",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q4_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q4",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q4-Page_51"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q3_PPT_S026_C0000",
+        "original_id": "ADANIPORTS-ppt_Q3-Page_26",
+        "score": 0.7065446007526722,
+        "is_gold_hit": false,
+        "text": "### APSEZ: EBITDA margin expansion across both ports and logistics business\n\n**1. Explicit Financial Metrics & KPIs**\n*   **Ports EBITDA (Rs Cr)**\n    *   FY13: 1,865\n    *   FY18: 5,144\n    *   FY23: 12,039\n    *   CAGR: 20%\n*   **Logistics EBITDA (Rs Cr)**\n    *   FY18: 76\n    *   FY23: 487\n    *   CAGR: 45%\n*   **Ports EBITDA Margin %**\n    *   FY13: 68%\n    *   FY18: 70%\n    *   FY23: 70%\n*   **Logistics EBITDA Margin %**\n    *   FY18: 9%\n    *   FY23: 28%\n*   **Key Highlights from Text**\n    *   Ports EBITDA has grown at 20% CAGR during the decade.\n    *   Ports EBITDA margin expansion of 200 bps.\n    *   Logistics EBITDA has increased at CAGR of 45% during the past 5 years.\n    *   Logistics EBITDA margin expansion of 20%.\n*   **Footnote:** EBITDA is excluding forex gain/loss; Logistics segment reporting was not done during FY13.\n*   **Page Number:** 20\n\n**2. Visual Trend & Chart Analysis**\nThe slide presents four bar charts to illustrate the performance of APSEZ's Ports and Logistics businesses.\n\n*   **Ports EBITDA (Rs Cr):** This chart shows the growth of Ports EBITDA over the fiscal years FY13, FY18, and FY23. The vertical axis represents EBITDA in Rs Cr. The bars show a clear upward trend, increasing from Rs 1,865 Cr in FY13 to Rs 5,144 Cr in FY18, and further to Rs 12,039 Cr in FY23. An arrow points from the FY13 bar to the FY23 bar, indicating a 20% CAGR over this period.\n\n*   **Logistics EBITDA (Rs Cr):** This chart displays the growth of Logistics EBITDA between FY18 and FY23. The vertical axis represents EBITDA in Rs Cr. The bars show significant growth from Rs 76 Cr in FY18 to Rs 487 Cr in FY23. An arrow indicates a 45% CAGR between these two periods.\n\n*   **Ports EBITDA Margin %:** This chart tracks the Ports EBITDA margin for FY13, FY18, and FY23. The vertical axis is the margin percentage. The margin increased from 68% in FY13 to 70% in FY18, and remained stable at 70% in FY23.\n\n*   **Logistics EBITDA Margin %:** This chart shows the Logistics EBITDA margin for FY18 and FY23. The vertical axis is the margin percentage. The margin expanded significantly from 9% in FY18 to 28% in FY23.\n\n**3. Causal & Multi-Entity Relationships**\n*   Ports EBITDA has grown at 20% CAGR during the decade, with EBITDA margin expansion of 200 bps.\n*   Logistics EBITDA has increased at CAGR of 45% during past 5 years, with EBITDA margin expansion of 20%.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q3_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q3",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q3-Page_26"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q2_PPT_S024_C0000",
+        "original_id": "ADANIPORTS-ppt_Q2-Page_24",
+        "score": 0.7020382495441748,
+        "is_gold_hit": false,
+        "text": "### APSEZ: EBITDA margin expansion across both ports and logistics business\n\n**1. Explicit Financial Metrics & KPIs**\n*   **Ports Business Metrics:**\n    *   EBITDA CAGR (during the decade): 20%\n    *   EBITDA margin expansion: 200 bps\n    *   **Ports EBITDA (Rs Cr)**\n| Fiscal Year | EBITDA (Rs Cr) |\n| :--- | :--- |\n| FY13 | 1,865 |\n| FY18 | 5,144 |\n| FY23 | 12,039 |\n\n    *   **Ports EBITDA Margin %**\n| Fiscal Year | EBITDA Margin % |\n| :--- | :--- |\n| FY13 | 68% |\n| FY18 | 70% |\n| FY23 | 70% |\n\n*   **Logistics Business Metrics:**\n    *   EBITDA CAGR (during past 5 years): 45%\n    *   EBITDA margin expansion: 20%\n    *   **Logistics EBITDA (Rs Cr)**\n| Fiscal Year | EBITDA (Rs Cr) |\n| :--- | :--- |\n| FY18 | 76 |\n| FY23 | 487 |\n\n    *   **Logistics EBITDA Margin %**\n| Fiscal Year | EBITDA Margin % |\n| :--- | :--- |\n| FY18 | 9% |\n| FY23 | 28% |\n\n*   **Slide Footnotes:**\n    *   \"EBITDA is excluding forex gain/loss; Logistics segment reporting was not done during FY13\"\n\n**2. Visual Trend & Chart Analysis**\n*   **Ports EBITDA (Rs Cr):** This bar chart shows the growth of Ports EBITDA in Rupees Crore for fiscal years FY13, FY18, and FY23. The y-axis ranges from 0 to 14,000. The chart displays a consistent upward trend, starting at 1,865 in FY13, rising to 5,144 in FY18, and reaching 12,039 in FY23. An arrow indicates a 20% Compound Annual Growth Rate (CAGR) over the period.\n\n*   **Logistics EBITDA (Rs Cr):** This bar chart illustrates the growth of Logistics EBITDA in Rupees Crore for FY18 and FY23. The y-axis ranges from 0 to 600. The chart shows significant growth from 76 in FY18 to 487 in FY23. An arrow highlights a 45% CAGR over this 5-year period.\n\n*   **Ports EBITDA Margin %:** This bar chart presents the Ports EBITDA Margin as a percentage for FY13, FY18, and FY23. The y-axis ranges from 67% to 70%. The margin increased from 68% in FY13 to 70% in FY18 and remained stable at 70% in FY23.\n\n*   **Logistics EBITDA Margin %:** This bar chart shows the Logistics EBITDA Margin as a percentage for FY18 and FY23. The y-axis ranges from 0% to 30%. The chart indicates a substantial margin expansion, growing from 9% in FY18 to 28% in FY23.\n\n**3. Causal & Multi-Entity Relationships**\n*   N/A",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q2_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q2",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q2-Page_24"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S037_C0000",
+        "original_id": "ADANIPORTS-ppt_Q1-Page_37",
+        "score": 0.701997364714995,
+        "is_gold_hit": true,
+        "text": "### APSEZ: Key segment wise Operating revenue & EBITDA \u2013 Q1 FY24\n\n**1. Explicit Financial Metrics & KPIs**\n*   All figures are Year-over-Year (YoY) and in INR Cr.\n*   Slide Number: 31\n\n| Segment | Period | Revenue (INR Cr) | EBITDA (INR Cr) | EBITDA (%) |\n| :--- | :--- | :--- | :--- | :--- |\n| **Ports** | Q1 FY23 | 4,510 | 3,170 | 70% |\n| | Q1 FY24 | 4,911 | 3,524 | 72% |\n| **Logistics** | Q1 FY23 | 360 | 96 | 27% |\n| | Q1 FY24 | 507 | 142 | 28% |\n| **SEZ & Port Development** | Q1 FY23 | 16 | 6 | 39% |\n| | Q1 FY24 | 49 | 5 | 10% |\n| **International Ports** | Q1 FY23 | 153 | 14 | 9% |\n| | Q1 FY24 | 760 | 79 | 10% |\n\n*   **Footnote:** EBITDA excludes forex gain of INR 11 cr. in Q1 FY24 vs. forex loss of INR 1,201 cr. in Q1 FY23.\n\n**2. Visual Trend & Chart Analysis**\nThe slide presents four separate grouped bar charts, each representing a key business segment: Ports, Logistics, SEZ & Port Development, and International Ports.\n\nFor each chart:\n*   The x-axis displays two periods for comparison: Q1 FY23 and Q1 FY24.\n*   The y-axis represents values in INR Cr.\n*   Grey bars represent 'Revenue' and dark blue bars represent 'EBITDA'.\n*   A yellow line connecting data points above the bars shows the 'EBITDA (%)' for each period.\n\n**Visual Trends by Segment:**\n*   **Ports:** Revenue and EBITDA both increased from Q1 FY23 to Q1 FY24. The EBITDA margin also increased from 70% to 72%.\n*   **Logistics:** Revenue and EBITDA both increased from Q1 FY23 to Q1 FY24. The EBITDA margin also slightly increased from 27% to 28%.\n*   **SEZ & Port Development:** Revenue increased significantly from Q1 FY23 to Q1 FY24. However, EBITDA slightly decreased, and the EBITDA margin dropped sharply from 39% to 10%.\n*   **International Ports:** Revenue and EBITDA both showed substantial growth from Q1 FY23 to Q1 FY24. The EBITDA margin slightly increased from 9% to 10%.\n\n**3. Causal & Multi-Entity Relationships**\n*   The slide includes an explanatory note stating: \"EBITDA excludes forex gain of INR 11 cr. in Q1 FY24 vs. forex loss of INR 1,201 cr. in Q1 FY23;\". This explains the basis of the EBITDA calculation by highlighting the exclusion of foreign exchange impacts.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q1_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q1",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q1-Page_37"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S024_C0000",
+        "original_id": "ADANIPORTS-ppt_Q1-Page_24",
+        "score": 0.7017761966278449,
+        "is_gold_hit": false,
+        "text": "### APSEZ: EBITDA margin expansion across both ports and logistics business\n\n**1. Explicit Financial Metrics & KPIs**\n*   **Ports EBITDA (Rs Cr)**\n    *   FY13: 1,865\n    *   FY18: 5,144\n    *   FY23: 12,039\n    *   CAGR: 20%\n*   **Logistics EBITDA (Rs Cr)**\n    *   FY18: 76\n    *   FY23: 487\n    *   CAGR: 45%\n*   **Ports EBITDA Margin %**\n    *   FY13: 68%\n    *   FY18: 70%\n    *   FY23: 70%\n*   **Logistics EBITDA Margin %**\n    *   FY18: 9%\n    *   FY23: 28%\n*   **Summary Points:**\n    *   Ports EBITDA has grown at 20% CAGR during the decade, with EBITDA margin expansion of 200 bps.\n    *   Logistics EBITDA has increased at CAGR of 45% during past 5 years, with EBITDA margin expansion of 20%.\n*   **Footnote:** EBITDA is excluding forex gain/loss; Logistics segment reporting was not done during FY13.\n*   **Page Number:** 18\n\n**2. Visual Trend & Chart Analysis**\n*   **Chart 1: Ports EBITDA (Rs Cr)**\n    *   This is a bar chart showing Ports EBITDA in Rs Cr for the fiscal years FY13, FY18, and FY23.\n    *   The Y-axis ranges from 0 to 14,000.\n    *   The chart shows a strong upward trend, growing from 1,865 in FY13 to 5,144 in FY18, and further to 12,039 in FY23.\n    *   An upward sloping arrow indicates a 20% CAGR over the period.\n\n*   **Chart 2: Logistics EBITDA (Rs Cr)**\n    *   This is a bar chart showing Logistics EBITDA in Rs Cr for fiscal years FY18 and FY23.\n    *   The Y-axis ranges from 0 to 600.\n    *   The chart shows a significant increase from 76 in FY18 to 487 in FY23.\n    *   An upward sloping arrow indicates a 45% CAGR over the period.\n\n*   **Chart 3: Ports EBITDA Margin %**\n    *   This is a bar chart displaying the Ports EBITDA Margin percentage for FY13, FY18, and FY23.\n    *   The Y-axis ranges from 67% to 70%.\n    *   The chart shows the margin increasing from 68% in FY13 to 70% in FY18, where it remained in FY23.\n\n*   **Chart 4: Logistics EBITDA Margin %**\n    *   This is a bar chart showing the Logistics EBITDA Margin percentage for FY18 and FY23.\n    *   The Y-axis ranges from 0% to 30%.\n    *   The chart shows a substantial margin expansion from 9% in FY18 to 28% in FY23.\n\n**3. Causal & Multi-Entity Relationships**\n*   The footnote states, \"Logistics segment reporting was not done during FY13,\" which explains the absence of FY13 data for the logistics business.\n*   The slide states that \"Ports EBITDA has grown at 20% CAGR during the decade, with EBITDA margin expansion of 200 bps\".\n*   The slide also states that \"Logistics EBITDA has increased at CAGR of 45% during past 5 years, with EBITDA margin expansion of 20%\".",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q1_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q1",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q1-Page_24"
+          ]
+        }
+      }
+    ],
+    "hits_in_top5": [
+      "ADANIPORTS-ppt_Q4-Page_51",
+      "ADANIPORTS-ppt_Q1-Page_37"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 0.09523809523809523,
+    "hit_rate_at_5": 1.0,
+    "mrr_at_5": 1.0,
+    "prompt_tokens": 4458,
+    "context_tokens": 3880,
+    "output_tokens": 173,
+    "generated_answer": "The primary drivers of underlying operational EBITDA growth in fiscal year 2024, excluding forex impacts, were:\n\n*   **Ports Segment:** EBITDA increased from INR 12,039 Cr in FY23 to INR 14,907 Cr in FY24.\n*   **Logistics Segment:** EBITDA increased from INR 487 Cr in FY23 to INR 540 Cr in FY24.\n*   **International Ports Segment:** EBITDA increased from INR 107 Cr in FY23 to INR 339 Cr in FY24.\n\nEBITDA figures for FY24 and FY23 exclude forex loss of INR 113 Cr and INR 1,886 Cr, respectively.\n\nEvidence Sufficiency: Complete\nSupporting Evidence: ADANIPORTS_FY24_Q4_PPT_S051_C0000",
+    "ground_truth_answer": "Underlying operational EBITDA grew 24% year-over-year to INR 15,864 crore, driven primarily by the ports business which contributed INR 15,246 crore. The domestic ports' EBITDA margin expanded by approximately 150 basis points to 71%, a result of improved asset utilization, with capacity utilization increasing from 56% in FY23 to 67% in FY24. The logistics business contributed INR 540 crore in EBITDA, while the international ports segment's EBITDA grew from INR 107 crore to INR 339 crore. This performance was supported by a 28% year-over-year growth in operating revenue to INR 26,711 crore, which was driven by a 30% jump in the ports business and a 19% increase in the logistics business. In contrast, the SEZ & Port Development segment's EBITDA declined from INR 203 crore in FY23 to INR 98 crore in FY24.",
+    "evidence_sufficiency": "Insufficient",
+    "faithfulness": 0.9,
+    "answer_relevancy": 0.89917099190603,
+    "answer_correctness": 0.45179560161256277,
+    "bertscore_f1": 0.8665,
+    "bge_cosine_similarity": 0.8697
+  },
+  {
+    "question_id": "Q004",
+    "question": "What were the key operational metrics, such as cargo volumes and port utilization, that drove the financial highlights referenced for the first quarter of fiscal year 2024?",
+    "gold_evidence_count": 10,
+    "gold_chunk_ids": [
+      "ADANIPORTS_Q1_CHUNK_0153",
+      "ADANIPORTS_Q1_CHUNK_0150",
+      "ADANIPORTS_Q1_CHUNK_0151",
+      "ADANIPORTS_Q1_CHUNK_0152",
+      "ADANIPORTS_Q1_CHUNK_0154"
+    ],
+    "gold_slide_ids": [
+      "ADANIPORTS-ppt_Q1-Page_7",
+      "ADANIPORTS-ppt_Q1-Page_8",
+      "ADANIPORTS-ppt_Q1-Page_1",
+      "ADANIPORTS-ppt_Q1-Page_9",
+      "ADANIPORTS-ppt_Q1-Page_6"
+    ],
+    "retrieved_chunk_ids": [
+      "ADANIPORTS_FY24_Q3_PPT_S004_C0000",
+      "ADANIPORTS_FY24_Q4_PPT_S007_C0000",
+      "ADANIPORTS_FY24_Q1_PPT_S025_C0000",
+      "ADANIPORTS_FY24_Q1_PPT_S007_C0000",
+      "ADANIPORTS_FY24_Q4_PPT_S003_C0000"
+    ],
+    "retrieved_chunks_detailed": [
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q3_PPT_S004_C0000",
+        "original_id": "ADANIPORTS-ppt_Q3-Page_4",
+        "score": 0.7406166838565383,
+        "is_gold_hit": false,
+        "text": "### Operational, Financial & Business Highlights\n\n**1. Explicit Financial Metrics & KPIs**\n*   **Operational Highlights**\n    *   Highest-ever quarterly cargo volume: 108.6 MMT\n    *   Key milestone achievement: 300 MMT in 266 days vs 329 days in FY23\n    *   Overall cargo volume in 9M: ~311 MMT (+23% YoY)\n    *   Domestic cargo growth: over 2.5x India's growth rate\n    *   Quarterly rail volumes growth: 17% Y-o-Y to 157,904 TEUs\n    *   GPWIS volumes jump: 53% Y-o-Y to 5.29 MMT\n    *   Highest-ever rail volume growth in 9M: +22%\n    *   Highest-ever GPWIS volume growth in 9M: +46%\n*   **Financial Highlights**\n    *   Increase in cargo volume during the quarter: +44% Y-o-Y\n    *   Revenue growth in Q3 FY24: 45% Y-o-Y to Rs 6,920 Cr\n    *   Domestic port EBITDA margin expansion: around 170 bps\n    *   EBITDA growth: 59% Y-o-Y to Rs 4,293 Cr\n    *   PAT during the quarter: Rs 2,208 Cr (+65% Y-o-Y)\n    *   Bond buy-back during 9M FY24: USD 325 million\n    *   Net Debt to EBITDA (for TTM Dec'23): 2.5x vs 3.1x for FY23\n*   **Business Highlights**\n    *   Rakes added: 23\n    *   Financing commitment for Colombo terminal from DFC: USD 553 million\n*   **Corporate Information**\n    *   CIN: L63090GJ1998PLC034182\n    *   Phone: 079-26565555\n    *   Fax: 079-25555500\n\n**2. Visual Trend & Chart Analysis**\n*   N/A\n\n**3. Causal & Multi-Entity Relationships**\n*   Increase in cargo volume during the quarter (+44% Y-o-Y) led to revenue growth of 45% Y-o-Y to Rs 6,920 Cr in Q3 FY24.\n*   Domestic port EBITDA margin expansion by around 170 bps, along with improved efficiencies and capacity utilization, led to 59% Y-o-Y growth in EBITDA to Rs 4,293 Cr.\n*   Healthy cargo volume growth led to record PAT of Rs 2,208 Cr (+65% Y-o-Y) during the quarter.\n*   Bond buy-back of USD 325 million concluded during 9M FY24, leading to improvement in Net Debt to EBITDA (for TTM Dec'23) to 2.5x vs 3.1x for FY23.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q3_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q3",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q3-Page_4"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q4_PPT_S007_C0000",
+        "original_id": "ADANIPORTS-ppt_Q4-Page_7",
+        "score": 0.7332649719326831,
+        "is_gold_hit": false,
+        "text": "### Operational & Financial Highlights \u2013 Q4 & FY24\n\n**1. Explicit Financial Metrics & KPIs**\n*   Reporting Period: Q4 & FY24\n\n**2. Visual Trend & Chart Analysis**\n*   N/A\n\n**3. Causal & Multi-Entity Relationships**\n*   N/A",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q4_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q4",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q4-Page_7"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S025_C0000",
+        "original_id": "ADANIPORTS-ppt_Q1-Page_25",
+        "score": 0.729094084387619,
+        "is_gold_hit": false,
+        "text": "### Strategic, and Operational Highlights Q1 FY24\n\n**1. Explicit Financial Metrics & KPIs**\n*   Period: Q1 FY24\n\n**2. Visual Trend & Chart Analysis**\n*   N/A\n\n**3. Causal & Multi-Entity Relationships**\n*   N/A",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q1_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q1",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q1-Page_25"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S007_C0000",
+        "original_id": "ADANIPORTS-ppt_Q1-Page_7",
+        "score": 0.7288967693876534,
+        "is_gold_hit": true,
+        "text": "### Operational & Financial Highlights \u2013 Q1 FY24\n\n**1. Explicit Financial Metrics & KPIs**\n* N/A\n\n**2. Visual Trend & Chart Analysis**\n* N/A\n\n**3. Causal & Multi-Entity Relationships**\n* N/A",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q1_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q1",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q1-Page_7"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q4_PPT_S003_C0000",
+        "original_id": "ADANIPORTS-ppt_Q4-Page_3",
+        "score": 0.7259213411551211,
+        "is_gold_hit": false,
+        "text": "### Operational Highlights & Financial Highlights\n\n**1. Explicit Financial Metrics & KPIs**\n**Operational:**\n*   FY24 APSEZ Handled Cargo: ~27% of the country's total cargo and ~44% of container cargo.\n*   APSEZ domestic cargo volumes growth (Y-o-Y): 21% in FY24.\n*   India's cargo volumes growth: 7.5% in FY24.\n*   APSEZ Y-o-Y cargo volume growth (excluding Haifa & Karaikal ports): 18%.\n*   Mundra port cargo volumes (FY24): 180 MMT (+16% Y-o-Y).\n*   Mundra port FY25 target: cross 200 MMT mark.\n*   Mundra Port handled TEUs (the year): 7.4 Mn TEUs, which is 15% higher than its nearest competitor.\n*   Number of ports with lifetime high cargo volumes: Ten.\n*   AICTPL (CT-3) terminal: Delivered the highest ever annual container cargo volumes at any terminal in India.\n*   MV MSC Hamburg dimensions: 399 m long x 54 m wide.\n*   MV MSC Hamburg capacity: 15,908 TEUs.\n*   Highest ever quarterly volumes: ~109 MMT in Q4 FY24.\n*   Highest-ever container rail volume growth: +19% in FY24.\n*   Highest-ever bulk volume growth: +40% in FY24.\n\n**Financial:**\n*   Revenue Growth (Y-o-Y): 28% to Rs 26,711 Cr in FY24.\n*   Ports business revenue jump: 30%.\n*   Logistics business revenue jump: 19%.\n*   EBITDA (excl. forex) jump (Y-o-Y): 24% to Rs 15,864 Cr.\n*   EBITDA contribution (Ports business): Rs 15,246 Cr.\n*   EBITDA contribution (Logistics business): Rs 540 Cr.\n*   Domestic port EBITDA margin expansion: ~150 bps.\n*   Capacity utilization: 67% in FY24 vs 56% in FY23.\n*   Record PAT: Rs 8,104 Cr (+50% Y-o-Y).\n*   Write-off: Rs 455 Cr.\n*   Loan pre-payments/repayments: Rs 5,584 Cr.\n*   Initial loan repayment guidance: Rs 5,000 Cr.\n*   Net debt to EBITDA: 2.3x (improved from 3.1x in FY23).\n*   Capex: Rs 7,416 Cr.\n*   Recommended Dividend (FY24): Rs 6 per share.\n*   Implied dividend payout: around Rs 1,300 Cr.\n*   CARE Ratings assignment: 'AAA'.\n\n**2. Visual Trend & Chart Analysis**\n*   N/A\n\n**3. Causal & Multi-Entity Relationships**\n*   Revenue growth of 28% Y-o-Y to Rs 26,711 Cr in FY24 was supported by a 30% jump in ports business revenue and 19% in logistics business.\n*   EBITDA (excl. forex) jumped 24% Y-o-Y to Rs 15,864 Cr, with Rs 15,246 Cr contributed by ports business and Rs 540 Cr by logistics business.\n*   Domestic port EBITDA margin expanded by ~150 bps with better sweating of assets (capacity utilization of 67% in FY24 vs 56% in FY23).\n*   A record PAT of Rs 8,104 Cr (+50% Y-o-Y) was achieved despite a write-off of Rs 455 Cr resulting from the switch to the new tax regime for one of its subsidiaries.\n*   Net debt to EBITDA improved to 2.3x from 3.1x in FY23, despite a capex of Rs 7,416 Cr.\n*   A dividend of Rs 6 per share was recommended in line with the capital allocation policy, which implies a payout of around Rs 1,300 Cr.\n*   CARE Ratings assigned 'AAA' to APSEZ, making the company the first private corporate infrastructure [company to receive this rating].",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q4_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q4",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q4-Page_3"
+          ]
+        }
+      }
+    ],
+    "hits_in_top5": [
+      "ADANIPORTS-ppt_Q1-Page_7"
+    ],
+    "precision_at_5": 0.2,
+    "recall_at_5": 0.1,
+    "hit_rate_at_5": 1.0,
+    "mrr_at_5": 0.25,
+    "prompt_tokens": 2501,
+    "context_tokens": 1918,
+    "output_tokens": 111,
+    "generated_answer": "Answer: The provided evidence does not contain information on the key operational metrics, such as cargo volumes and port utilization, that drove the financial highlights for the first quarter of fiscal year 2024.\n\nEvidence Sufficiency: Insufficient. The retrieved evidence mentions Q1 FY24 but does not provide specific operational metrics or their causal relationship to financial highlights for that quarter.\n\nSupporting Evidence: ADANIPORTS_FY24_Q1_PPT_S025_C0000, ADANIPORTS_FY24_Q1_PPT_S007_C0000",
+    "ground_truth_answer": "The provided evidence does not contain any key operational metrics, such as cargo volumes or port utilization, for the first quarter of fiscal year 2024. The documents consist of a submission notice for unaudited financial results for the quarter ended June 30, 2023, a disclaimer, and title slides. A slide titled \"Operational & Financial Highlights \u2013 Q1 FY24\" and a Table of Contents referencing sections for these highlights are included, but they do not provide any specific data.",
+    "evidence_sufficiency": "Insufficient",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.9932385637348453,
+    "answer_correctness": 0.5503576236128408,
+    "bertscore_f1": 0.8642,
+    "bge_cosine_similarity": 0.8606
+  },
+  {
+    "question_id": "Q006",
+    "question": "What specific cargo types or trade routes are expected to utilize the new capacity at Mundra, and what is the anticipated timeline for reaching full utilization?",
+    "gold_evidence_count": 21,
+    "gold_chunk_ids": [
+      "ADANIPORTS_Q4_CHUNK_0120",
+      "ADANIPORTS_Q2_CHUNK_0011",
+      "ADANIPORTS_Q1_CHUNK_0013",
+      "ADANIPORTS_Q1_CHUNK_0012",
+      "ADANIPORTS_Q3_CHUNK_0007"
+    ],
+    "gold_slide_ids": [
+      "ADANIPORTS-ppt_Q2-Page_26",
+      "ADANIPORTS-ppt_Q1-Page_2",
+      "ADANIPORTS-ppt_Q4-Page_15",
+      "ADANIPORTS-ppt_Q1-Page_50",
+      "ADANIPORTS-ppt_Q1-Page_26",
+      "ADANIPORTS-ppt_Q4-Page_57",
+      "ADANIPORTS-ppt_Q3-Page_30",
+      "ADANIPORTS-ppt_Q1-Page_4",
+      "ADANIPORTS-ppt_Q2-Page_2",
+      "ADANIPORTS-ppt_Q3-Page_22",
+      "ADANIPORTS-ppt_Q4-Page_17",
+      "ADANIPORTS-ppt_Q1-Page_3",
+      "ADANIPORTS-ppt_Q2-Page_3",
+      "ADANIPORTS-ppt_Q3-Page_3",
+      "ADANIPORTS-ppt_Q4-Page_43",
+      "ADANIPORTS-ppt_Q3-Page_4"
+    ],
+    "retrieved_chunk_ids": [
+      "ADANIPORTS_FY24_Q1_EC_P004_C0013",
+      "ADANIPORTS_FY24_Q3_EC_P002_C0007",
+      "ADANIPORTS_FY24_Q3_EC_P009_C0105",
+      "ADANIPORTS_FY24_Q1_PPT_S028_C0000",
+      "ADANIPORTS_FY24_Q1_EC_P010_C0084"
+    ],
+    "retrieved_chunks_detailed": [
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q1_EC_P004_C0013",
+        "original_id": "ADANIPORTS_Q1_CHUNK_0013",
+        "score": 0.7744987911668144,
+        "is_gold_hit": true,
+        "text": "Our flagship port Mundra, cognizant of the growing container cargo demand is adding capacity in advance. A new berth T3 with a capacity of 0.8 million TUs is set to be commissioned in Q3 of the current financial year to augment container rail handling capacity, five new lines are being added that will increase the cargo handling capacity by over 30%. During the current financial year, we are also targeting the commissioning of India's largest transshipment port at Vizhinjam.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q1_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q1",
+          "document_type": "earnings_call",
+          "speaker": "Karan Adani",
+          "topic": "Port Capacity Expansion",
+          "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0013",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q1-p4-s8",
+            "ADANIPORTS-tran_Q1-p4-s9",
+            "ADANIPORTS-tran_Q1-p4-s10"
+          ],
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q1-Page_26",
+            "ADANIPORTS-ppt_Q1-Page_4",
+            "ADANIPORTS-ppt_Q1-Page_3"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q3_EC_P002_C0007",
+        "original_id": "ADANIPORTS_Q3_CHUNK_0007",
+        "score": 0.7382995829507961,
+        "is_gold_hit": true,
+        "text": "Now moving to the operational highlights for the quarter. We recorded a strong 44% year-on- year increase in cargo handling volume at around 109 million metric tons. The growth was reported across all 3 major cargo categories, with dry bulk registering a 65% year-on-year growth, container 27% year-on-year and liquids which includes gas, 16% year-on-year. During the initial 9 months of the financial year, we have achieved various operational and business milestones, which include, the first one, APSEZ handling 300 million metric tons of cargo in a record time of 266 days, breaking its previous record of 329 days in FY '23. Mundra Port recorded highest ever monthly cargo volumes by any Indian port of 16 million metric tons in October of 2023. Our CT3 terminal at Mundra Port handled more than 300,000 TEUs in November '23, the highest ever monthly volume handle at any container terminal in the country. And number 4, extending, we extended our partnership with MSC with a JV for Ennore Container Terminal.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q3_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q3",
+          "document_type": "earnings_call",
+          "speaker": "Karan Adani",
+          "topic": "Operational Highlights - Ports",
+          "original_chunk_id": "ADANIPORTS_Q3_CHUNK_0007",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q3-p2-s19",
+            "ADANIPORTS-tran_Q3-p2-s20",
+            "ADANIPORTS-tran_Q3-p2-s21",
+            "ADANIPORTS-tran_Q3-p2-s22",
+            "ADANIPORTS-tran_Q3-p2-s23",
+            "ADANIPORTS-tran_Q3-p2-s24",
+            "ADANIPORTS-tran_Q3-p2-s25"
+          ],
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q3-Page_3",
+            "ADANIPORTS-ppt_Q3-Page_30",
+            "ADANIPORTS-ppt_Q3-Page_4",
+            "ADANIPORTS-ppt_Q3-Page_22"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q3_EC_P009_C0105",
+        "original_id": "ADANIPORTS_Q3_CHUNK_0105",
+        "score": 0.7317488328554396,
+        "is_gold_hit": false,
+        "text": "And if I can squeeze one more question in. So our port in Mundra is already connected to the Western DFC so has there been any noticeable shift from road to rail? And is this a reason why we are getting some advantage vis-a-vis other ports in terms of market share? If you can comment something on that?",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q3_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q3",
+          "document_type": "earnings_call",
+          "speaker": "Priyankar Biswas",
+          "topic": "General Commentary",
+          "original_chunk_id": "ADANIPORTS_Q3_CHUNK_0105",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q3-p9-s16",
+            "ADANIPORTS-tran_Q3-p9-s17",
+            "ADANIPORTS-tran_Q3-p9-s18",
+            "ADANIPORTS-tran_Q3-p9-s19"
+          ],
+          "linked_slide_ids": []
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S028_C0000",
+        "original_id": "ADANIPORTS-ppt_Q1-Page_28",
+        "score": 0.7293220045773998,
+        "is_gold_hit": false,
+        "text": "### APSEZ: New operational milestones of largest ever ships/cargo handled\n\n**1. Explicit Financial Metrics & KPIs**\n*   Largest vegetable oil (Crude Soya Bean Oil) shipment: 61,841 MT handled by Mundra Liquid Terminal.\n*   First export of Hydrolysis Pi Gas (HPG): 9,008 MT handled by Mundra Port.\n*   Largest steel coil vessel parcel size: 27,130 tonnes handled by Dahej Port.\n*   Largest fertilizer vessel parcel size: 68,763 tonnes handled by Dahej Port.\n*   Previous record for fertilizer vessel at Dahej Port: 54,705 tonnes.\n*   Highest ever container vessel displacement: 1,28,046 T handled by Kattupalli Port.\n*   Slide number: 22\n\n**2. Visual Trend & Chart Analysis**\n*   N/A\n\n**3. Causal & Multi-Entity Relationships**\n*   Mundra Port handled its first export of 9,008 MT Hydrolysis Pi Gas (HPG), thereby expanding the liquids product portfolio (Naphtha, HSD, FO, Methanol and DNA).\n*   Dahej Port handled a fertilizer vessel with the largest parcel size of 68,763 tonnes, thereby surpassing its previous record of 54,705 tonnes.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q1_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q1",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q1-Page_28"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q1_EC_P010_C0084",
+        "original_id": "ADANIPORTS_Q1_CHUNK_0084",
+        "score": 0.7228962322622337,
+        "is_gold_hit": false,
+        "text": "Hi thanks for the follow up opportunity. My question is a bit medium term as there has been any talks conducted with the Gujarat Maritime both on extending Mundra ports concession, there are few news reports last year, but been no updates beyond that or is it too early to sort of think about that at the moment from the company\u2019s perspective?",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q1_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q1",
+          "document_type": "earnings_call",
+          "speaker": "Abhiram Iyer",
+          "topic": "General Commentary",
+          "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0084",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q1-p10-s6",
+            "ADANIPORTS-tran_Q1-p10-s7"
+          ],
+          "linked_slide_ids": []
+        }
+      }
+    ],
+    "hits_in_top5": [
+      "ADANIPORTS_Q1_CHUNK_0013",
+      "ADANIPORTS_Q3_CHUNK_0007"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 0.09523809523809523,
+    "hit_rate_at_5": 1.0,
+    "mrr_at_5": 1.0,
+    "prompt_tokens": 1568,
+    "context_tokens": 989,
+    "output_tokens": 144,
+    "generated_answer": "Answer:\nThe new berth T3 at Mundra is being added to address growing container cargo demand and will augment container rail handling capacity. Additionally, five new lines are being added to increase overall cargo handling capacity by over 30%. The new berth T3 is set to be commissioned in Q3 of the current financial year. The evidence does not specify particular trade routes or an anticipated timeline for reaching full utilization of this new capacity.\n\nEvidence Sufficiency: Partial\nThe evidence specifies the cargo type and commissioning timeline for the new capacity but does not provide information on specific trade routes or the anticipated timeline for reaching full utilization.\n\nSupporting Evidence: ADANIPORTS_FY24_Q1_EC_P004_C0013",
+    "ground_truth_answer": "The new capacity at Mundra Port, including a 0.8 MTEU berth (T3) and five new railway lines, is being added specifically to meet growing container cargo demand. The new railway lines are intended to augment container handling capacity by 30%. While overall growth at Mundra in Q4 FY24 was driven primarily by dry cargo, followed by containers, liquid, and gas, the new capacity is explicitly linked to containers and will serve the port's container terminal partnerships with MSC and CMA-CGM. The new T3 berth was scheduled for commissioning in Q3 FY24, with the new railway lines also being added by Q3 FY24. The provided evidence does not contain a timeline for when this new capacity is expected to reach full utilization.",
+    "evidence_sufficiency": "Partially Sufficient",
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.8741119587070943,
+    "answer_correctness": 0.5947084455442346,
+    "bertscore_f1": 0.8733,
+    "bge_cosine_similarity": 0.9232
+  },
+  {
+    "question_id": "Q009",
+    "question": "Given that manpower constitutes 80% of Haifa Port's operating costs, what is the strategy to improve the International Ports segment's 11% operating margin?",
+    "gold_evidence_count": 19,
+    "gold_chunk_ids": [
+      "ADANIPORTS_Q4_CHUNK_0007",
+      "ADANIPORTS_Q3_CHUNK_0077",
+      "ADANIPORTS_Q1_CHUNK_0011",
+      "ADANIPORTS_Q3_CHUNK_0006",
+      "ADANIPORTS_Q1_CHUNK_0059"
+    ],
+    "gold_slide_ids": [
+      "ADANIPORTS-ppt_Q4-Page_23",
+      "ADANIPORTS-ppt_Q3-Page_46",
+      "ADANIPORTS-ppt_Q1-Page_2",
+      "ADANIPORTS-ppt_Q1-Page_4",
+      "ADANIPORTS-ppt_Q4-Page_51",
+      "ADANIPORTS-ppt_Q1-Page_37",
+      "ADANIPORTS-ppt_Q3-Page_65",
+      "ADANIPORTS-ppt_Q1-Page_33",
+      "ADANIPORTS-ppt_Q4-Page_3",
+      "ADANIPORTS-ppt_Q3-Page_3",
+      "ADANIPORTS-ppt_Q3-Page_45",
+      "ADANIPORTS-ppt_Q3-Page_63",
+      "ADANIPORTS-ppt_Q4-Page_2",
+      "ADANIPORTS-ppt_Q3-Page_4"
+    ],
+    "retrieved_chunk_ids": [
+      "ADANIPORTS_FY24_Q1_EC_P007_C0059",
+      "ADANIPORTS_FY24_Q1_EC_P011_C0092",
+      "ADANIPORTS_FY24_Q3_EC_P004_C0027",
+      "ADANIPORTS_FY24_Q3_EC_P004_C0028",
+      "ADANIPORTS_FY24_Q2_EC_P006_C0046"
+    ],
+    "retrieved_chunks_detailed": [
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q1_EC_P007_C0059",
+        "original_id": "ADANIPORTS_Q1_CHUNK_0059",
+        "score": 0.68754503722766,
+        "is_gold_hit": true,
+        "text": "In terms of Haifa the on boarding has been good. We are still going through some of the integration. We have appointed a new CEO over there and we have also changed the board. We are right now in the midst of negotiation with the unions to reduce some of the manpower over there to go through the VRS scheme as you know that 80% of the cost or their operating cost is manpower cost and that is reflecting in the EBITDA margin. We are confident that we will be able to settle with the union by December of this year. Once done, we will see good growth; I mean improvement in the margins from there onwards. In terms of volume, we are very happy with the volume growth. We are clocking 1 million tonne per month in Haifa, and we have gained some of the cargo which the port had lost when they were doing the divestment. So, we are very confident that by end of this financial year we would be clocking anything between 12 to 14 million tonnes of cargo in Haifa.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q1_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q1",
+          "document_type": "earnings_call",
+          "speaker": "Karan Adani",
+          "topic": "Haifa Port",
+          "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0059",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q1-p7-s25",
+            "ADANIPORTS-tran_Q1-p7-s26",
+            "ADANIPORTS-tran_Q1-p7-s27",
+            "ADANIPORTS-tran_Q1-p7-s28",
+            "ADANIPORTS-tran_Q1-p7-s29",
+            "ADANIPORTS-tran_Q1-p7-8-s1",
+            "ADANIPORTS-tran_Q1-p8-s2",
+            "ADANIPORTS-tran_Q1-p8-s3",
+            "ADANIPORTS-tran_Q1-p8-s4"
+          ],
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q1-Page_33",
+            "ADANIPORTS-ppt_Q1-Page_2"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q1_EC_P011_C0092",
+        "original_id": "ADANIPORTS_Q1_CHUNK_0092",
+        "score": 0.682526815800407,
+        "is_gold_hit": false,
+        "text": "If you can see in Haifa itself 50% of countries volume moves through Haifa port so that is a significant presence that we can have and obviously the last one is how it can benefit by having a position from our existing, how can it value add into our existing portfolio this is more of a longer term, longer strategic direction, not short term or a medium term.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q1_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q1",
+          "document_type": "earnings_call",
+          "speaker": "Karan Adani",
+          "topic": "Strategic Value and Portfolio Integration",
+          "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0092",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q1-p11-s1"
+          ],
+          "linked_slide_ids": []
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q3_EC_P004_C0027",
+        "original_id": "ADANIPORTS_Q3_CHUNK_0027",
+        "score": 0.670506904451037,
+        "is_gold_hit": false,
+        "text": "My second question is on the Haifa Port. Could you give us some sense on volumes for, of course, volumes are given, but realization and the EBITDA, PAT for this particular port in the 9-month period?",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q3_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q3",
+          "document_type": "earnings_call",
+          "speaker": "Bharani Vijayakumar",
+          "topic": "Haifa Port Financials",
+          "original_chunk_id": "ADANIPORTS_Q3_CHUNK_0027",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q3-p4-s15",
+            "ADANIPORTS-tran_Q3-p4-s16"
+          ],
+          "linked_slide_ids": []
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q3_EC_P004_C0028",
+        "original_id": "ADANIPORTS_Q3_CHUNK_0028",
+        "score": 0.6597462634434974,
+        "is_gold_hit": false,
+        "text": "So you asked for actually volume. We'll start with volume on Haifa Port. In the quarter, we had a volume of around 3 million, which is a marginal increase compared to what we had in the corresponding period of the previous year. And in terms of EBITDA, again, you've seen a corresponding increase based on the volume.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q3_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q3",
+          "document_type": "earnings_call",
+          "speaker": "D. Muthukumaran",
+          "topic": "Haifa Port Volume and EBITDA",
+          "original_chunk_id": "ADANIPORTS_Q3_CHUNK_0028",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q3-p4-s17",
+            "ADANIPORTS-tran_Q3-p4-s18",
+            "ADANIPORTS-tran_Q3-p4-s20",
+            "ADANIPORTS-tran_Q3-p4-s21"
+          ],
+          "linked_slide_ids": []
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q2_EC_P006_C0046",
+        "original_id": "ADANIPORTS_Q2_CHUNK_0046",
+        "score": 0.645184146012209,
+        "is_gold_hit": false,
+        "text": "So my first question is regarding Adani Ports' international strategy. So what I see is like based on media articles as well that probably a port in Vietnam is also being considered. And then earlier, I think there was some agreement signed with Abu Dhabi ports as well, and then we already have Haifa. So what exactly is the international strategy that APSEZ is following? That's the first question.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q2_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q2",
+          "document_type": "earnings_call",
+          "speaker": "Priyankar Biswas",
+          "topic": "Adani Ports' International Strategy",
+          "original_chunk_id": "ADANIPORTS_Q2_CHUNK_0046",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q2-p6-s2",
+            "ADANIPORTS-tran_Q2-p6-s3",
+            "ADANIPORTS-tran_Q2-p6-s4",
+            "ADANIPORTS-tran_Q2-p6-s5",
+            "ADANIPORTS-tran_Q2-p6-s6"
+          ],
+          "linked_slide_ids": []
+        }
+      }
+    ],
+    "hits_in_top5": [
+      "ADANIPORTS_Q1_CHUNK_0059"
+    ],
+    "precision_at_5": 0.2,
+    "recall_at_5": 0.05263157894736842,
+    "hit_rate_at_5": 1.0,
+    "mrr_at_5": 1.0,
+    "prompt_tokens": 1347,
+    "context_tokens": 765,
+    "output_tokens": 206,
+    "generated_answer": "Answer:\nTo improve margins at Haifa Port, where manpower constitutes 80% of operating costs, the strategy involves negotiating with unions to reduce manpower through a Voluntary Retirement Scheme (VRS). Management is confident of settling with the unions by December of this year, expecting margin improvement thereafter. Additionally, the port is clocking 1 million tonnes per month in volume and aims to reach 12 to 14 million tonnes of cargo by the end of the financial year, which is also expected to contribute to EBITDA increase.\n\nThe provided evidence does not contain information regarding the International Ports segment's 11% operating margin.\n\nEvidence Sufficiency: Partial. The evidence provides the strategy for improving Haifa Port's margins in relation to manpower costs but does not state the \"International Ports segment's 11% operating margin\" mentioned in the question.\n\nSupporting Evidence: ADANIPORTS_FY24_Q1_EC_P007_C0059, ADANIPORTS_FY24_Q3_EC_P004_C0028",
+    "ground_truth_answer": "The strategy to improve the International Ports segment's 11% operating margin is to reduce manpower at Haifa Port, where it constitutes 80% of operating costs, through a Voluntary Retirement Scheme (VRS). The company is in negotiations with the unions and was confident of reaching a settlement by December of that year. An improvement in margins is expected after the settlement is finalized. As part of the integration, a new CEO has been appointed and the board has been changed at the port.",
+    "evidence_sufficiency": "Sufficient",
+    "faithfulness": 0.8461538461538461,
+    "answer_relevancy": 0.8477794561388419,
+    "answer_correctness": 0.7367226556791694,
+    "bertscore_f1": 0.8783,
+    "bge_cosine_similarity": 0.9152
+  },
+  {
+    "question_id": "Q010",
+    "question": "What were the primary drivers behind the logistics segment's margin contraction in FY24, considering the strong revenue growth experienced during the year?",
+    "gold_evidence_count": 21,
+    "gold_chunk_ids": [
+      "ADANIPORTS_Q4_CHUNK_0007",
+      "ADANIPORTS_Q1_CHUNK_0015",
+      "ADANIPORTS_Q1_CHUNK_0011",
+      "ADANIPORTS_Q1_CHUNK_0012",
+      "ADANIPORTS_Q3_CHUNK_0007"
+    ],
+    "gold_slide_ids": [
+      "ADANIPORTS-ppt_Q4-Page_23",
+      "ADANIPORTS-ppt_Q1-Page_2",
+      "ADANIPORTS-ppt_Q1-Page_4",
+      "ADANIPORTS-ppt_Q4-Page_51",
+      "ADANIPORTS-ppt_Q1-Page_37",
+      "ADANIPORTS-ppt_Q1-Page_53",
+      "ADANIPORTS-ppt_Q3-Page_30",
+      "ADANIPORTS-ppt_Q1-Page_26",
+      "ADANIPORTS-ppt_Q1-Page_27",
+      "ADANIPORTS-ppt_Q4-Page_3",
+      "ADANIPORTS-ppt_Q3-Page_22",
+      "ADANIPORTS-ppt_Q3-Page_4",
+      "ADANIPORTS-ppt_Q3-Page_3",
+      "ADANIPORTS-ppt_Q1-Page_50",
+      "ADANIPORTS-ppt_Q4-Page_2",
+      "ADANIPORTS-ppt_Q1-Page_16"
+    ],
+    "retrieved_chunk_ids": [
+      "ADANIPORTS_FY24_Q4_EC_P005_C0033",
+      "ADANIPORTS_FY24_Q3_EC_P003_C0021",
+      "ADANIPORTS_FY24_Q4_EC_P005_C0037",
+      "ADANIPORTS_FY24_Q3_EC_P011_C0125",
+      "ADANIPORTS_FY24_Q1_EC_P005_C0023"
+    ],
+    "retrieved_chunks_detailed": [
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q4_EC_P005_C0033",
+        "original_id": "ADANIPORTS_Q4_CHUNK_0033",
+        "score": 0.7098897374645754,
+        "is_gold_hit": false,
+        "text": "So, in the logistics business, we have seen, especially in the fourth quarter, the growth has been pretty muted. And even the margins have come off quite materially, if you look at Y-o-Y, or even if we compare it with the four-year performance. So, what's happening on the logistics side? Is it more of a one- quarter thing? Or how do we see this ahead in logistics, or in terms of revenue also? And where would the margins settle now?",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q4_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q4",
+          "document_type": "earnings_call",
+          "speaker": "Alok Deora",
+          "topic": "Logistics Business Performance and Outlook",
+          "original_chunk_id": "ADANIPORTS_Q4_CHUNK_0033",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q4-p5-s12",
+            "ADANIPORTS-tran_Q4-p5-s13",
+            "ADANIPORTS-tran_Q4-p5-s14",
+            "ADANIPORTS-tran_Q4-p5-s15",
+            "ADANIPORTS-tran_Q4-p5-s16",
+            "ADANIPORTS-tran_Q4-p5-s17"
+          ],
+          "linked_slide_ids": []
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q3_EC_P003_C0021",
+        "original_id": "ADANIPORTS_Q3_CHUNK_0021",
+        "score": 0.692978541064811,
+        "is_gold_hit": false,
+        "text": "Okay. Okay. I just wanted some color on what are the key drivers driving the phenomenal cargo growth in volume terms, say, if you can touch upon drivers for coal, containers, gas and liquid and probably also give an outlook on how do you think this will progress in the next one year?",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q3_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q3",
+          "document_type": "earnings_call",
+          "speaker": "Bharani Vijayakumar",
+          "topic": "General Commentary",
+          "original_chunk_id": "ADANIPORTS_Q3_CHUNK_0021",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q3-p3-s31",
+            "ADANIPORTS-tran_Q3-p3-s32",
+            "ADANIPORTS-tran_Q3-p3-s33"
+          ],
+          "linked_slide_ids": []
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q4_EC_P005_C0037",
+        "original_id": "ADANIPORTS_Q4_CHUNK_0037",
+        "score": 0.6927073293944634,
+        "is_gold_hit": false,
+        "text": "And if you also look into the overall numbers for the full year, you'll see that the revenue growth is in line with the cargo growth for the logistic business. So, it's only in Q4, there is a bit of an impact, which is primarily because some of the agri silos contracts, which have completed 10 years, their billing is reduced, which is as per the contracts. Otherwise, if you look at the full year numbers, both from a revenue perspective, and also, if you look into the nine-year number from the margin perspective, the numbers have been relatively strong and aligned to the volume growth.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q4_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q4",
+          "document_type": "earnings_call",
+          "speaker": "Charanjit Singh",
+          "topic": "General Commentary",
+          "original_chunk_id": "ADANIPORTS_Q4_CHUNK_0037",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q4-p5-s27",
+            "ADANIPORTS-tran_Q4-p5-s28",
+            "ADANIPORTS-tran_Q4-p5-s29"
+          ],
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q4-Page_23"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q3_EC_P011_C0125",
+        "original_id": "ADANIPORTS_Q3_CHUNK_0125",
+        "score": 0.6768344903122511,
+        "is_gold_hit": false,
+        "text": "So my question is more on the logistics business. So we have seen phenomenal growth, which is much higher than what the industry has grown. In fact, in this year, most of the industry is struggling and still we have kind of delivered a pretty solid growth. So how do we see this growth moving ahead because this is one business where we see a lot of these unorganized players also being present in this segment. So how are we looking at the growth? Has the shift happened or it's still 3, 4 years away where we actually continue to grow at pretty decent growth rates?",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q3_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q3",
+          "document_type": "earnings_call",
+          "speaker": "Alok Deora",
+          "topic": "Logistics Business Growth and Outlook",
+          "original_chunk_id": "ADANIPORTS_Q3_CHUNK_0125",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q3-p11-s4",
+            "ADANIPORTS-tran_Q3-p11-s5",
+            "ADANIPORTS-tran_Q3-p11-s6",
+            "ADANIPORTS-tran_Q3-p11-s7",
+            "ADANIPORTS-tran_Q3-p11-s8",
+            "ADANIPORTS-tran_Q3-p11-s9"
+          ],
+          "linked_slide_ids": []
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q1_EC_P005_C0023",
+        "original_id": "ADANIPORTS_Q1_CHUNK_0023",
+        "score": 0.660202365942102,
+        "is_gold_hit": false,
+        "text": "My second question is also in logistics. Could you help disaggregate the logistics rail volumes of 131,420 into exim and domestic and basically what has been the here on volume growth? Is the exim imbalance situation expected to improve for rail container business in the balance fiscal?",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q1_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q1",
+          "document_type": "earnings_call",
+          "speaker": "Sumit Kishore",
+          "topic": "General Commentary",
+          "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0023",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q1-p5-s2",
+            "ADANIPORTS-tran_Q1-p5-s3",
+            "ADANIPORTS-tran_Q1-p5-s4"
+          ],
+          "linked_slide_ids": []
+        }
+      }
+    ],
+    "hits_in_top5": [],
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "hit_rate_at_5": 0.0,
+    "mrr_at_5": 0.0,
+    "prompt_tokens": 1298,
+    "context_tokens": 722,
+    "output_tokens": 120,
+    "generated_answer": "Answer:\nThe logistics segment experienced a material margin contraction in Q4 FY24, primarily due to reduced billing from certain agri silos contracts that had completed their 10-year term, as per contractual agreements. Despite this Q4 impact, the full-year revenue growth for the logistics business was in line with cargo growth, and full-year margins were relatively strong and aligned with volume growth.\n\nEvidence Sufficiency: Complete\n\nSupporting Evidence: ADANIPORTS_FY24_Q4_EC_P005_C0033, ADANIPORTS_FY24_Q4_EC_P005_C0037",
+    "ground_truth_answer": "The logistics segment's EBITDA margin contracted to 26% in FY24 from 28% in FY23, even as revenue grew 19% to Rs 2,079 crore, with EBITDA reaching Rs 540 crore. This margin pressure was concentrated in the latter part of the year, as the segment reported a 29% EBITDA margin for the first nine months of FY24 and a 28% margin in Q1 FY24. The full-year margin decline coincided with the launch of a new trucking segment intended to provide last-mile connectivity solutions. The company also undertook significant asset expansion during the year, adding 23 rakes in Q3 and increasing its train fleet to 95 by Q1 with orders placed for 37 more, which can impact short-term margins before assets are fully utilized.",
+    "evidence_sufficiency": "Sufficient",
+    "faithfulness": 0.8571428571428571,
+    "answer_relevancy": 0.8677524676957811,
+    "answer_correctness": 0.25838206336058145,
+    "bertscore_f1": 0.8358,
+    "bge_cosine_similarity": 0.7746
+  },
+  {
+    "question_id": "Q012",
+    "question": "What specific types of coal traffic saw a decline at the Dahej port, leading to a net decrease in total volume for the period?",
+    "gold_evidence_count": 17,
+    "gold_chunk_ids": [
+      "ADANIPORTS_Q4_CHUNK_0197",
+      "ADANIPORTS_Q3_CHUNK_0057",
+      "ADANIPORTS_Q4_CHUNK_0081",
+      "ADANIPORTS_Q2_CHUNK_0057",
+      "ADANIPORTS_Q3_CHUNK_0077"
+    ],
+    "gold_slide_ids": [
+      "ADANIPORTS-ppt_Q3-Page_69",
+      "ADANIPORTS-ppt_Q4-Page_46",
+      "ADANIPORTS-ppt_Q3-Page_46",
+      "ADANIPORTS-ppt_Q4-Page_45",
+      "ADANIPORTS-ppt_Q3-Page_65",
+      "ADANIPORTS-ppt_Q2-Page_67",
+      "ADANIPORTS-ppt_Q2-Page_37",
+      "ADANIPORTS-ppt_Q3-Page_41",
+      "ADANIPORTS-ppt_Q2-Page_15",
+      "ADANIPORTS-ppt_Q3-Page_63",
+      "ADANIPORTS-ppt_Q4-Page_2",
+      "ADANIPORTS-ppt_Q4-Page_21"
+    ],
+    "retrieved_chunk_ids": [
+      "ADANIPORTS_FY24_Q3_PPT_S065_C0000",
+      "ADANIPORTS_FY24_Q4_PPT_S072_C0000",
+      "ADANIPORTS_FY24_Q2_PPT_S062_C0000",
+      "ADANIPORTS_FY24_Q1_PPT_S048_C0000",
+      "ADANIPORTS_FY24_Q2_PPT_S063_C0000"
+    ],
+    "retrieved_chunks_detailed": [
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q3_PPT_S065_C0000",
+        "original_id": "ADANIPORTS-ppt_Q3-Page_65",
+        "score": 0.6829482529510904,
+        "is_gold_hit": true,
+        "text": "### APSEZ: Dahej port - volume and financials 9M FY24\n\n**1. Explicit Financial Metrics & KPIs**\n*   **Volume (MMT)**\n    *   YoY Change: 7% \u2193\n    *   **9M FY23:**\n        *   Total: 9.0\n        *   Coal: 7.1\n        *   Other Dry Cargo: 1.9\n    *   **9M FY24:**\n        *   Total: 8.4\n        *   Coal: 6.3\n        *   Other Dry Cargo: 2.0\n*   **Financials (YoY, in INR Cr)**\n    *   **Revenue:**\n        *   9M FY23: 484\n        *   9M FY24: 477\n    *   **EBITDA:**\n        *   9M FY23: 329\n        *   9M FY24: 326\n*   **EBITDA Margin:** 68%\n\n**2. Visual Trend & Chart Analysis**\n*   **Volume (MMT) Donut Charts:** The slide presents two donut charts comparing cargo volumes for 9M FY23 and 9M FY24, measured in Million Metric Tonnes (MMT). The charts are segmented into 'Coal' and 'Other Dry Cargo'. The overall volume shows a 7% year-over-year decline, decreasing from 9.0 MMT in 9M FY23 to 8.4 MMT in 9M FY24. The volume of coal specifically decreased from 7.1 MMT to 6.3 MMT, while 'Other Dry Cargo' saw a slight increase from 1.9 MMT to 2.0 MMT.\n*   **Revenue & EBITDA Bar Chart:** A bar chart illustrates Revenue and EBITDA in INR Cr for 9M FY23 (grey bars) and 9M FY24 (dark blue bars). The chart indicates a slight year-over-year decrease in both metrics. Revenue decreased from 484 Cr to 477 Cr. EBITDA decreased from 329 Cr to 326 Cr.\n\n**3. Causal & Multi-Entity Relationships**\n*   \"Cargo volumes for coal and minerals cargo reduced during 9M FY24 which led to contraction in port volumes\"\n*   \"Reduction in cargo volumes led to marginally lower revenue and EBITDA, while realizations improved Y-o-Y during 9M FY24\"\n*   \"EBITDA margin was maintained at 68%\"",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q3_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q3",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q3-Page_65"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q4_PPT_S072_C0000",
+        "original_id": "ADANIPORTS-ppt_Q4-Page_72",
+        "score": 0.6766572344706313,
+        "is_gold_hit": false,
+        "text": "### APSEZ: Dahej port - volume and financials FY24\n\n**1. Explicit Financial Metrics & KPIs**\n*   **Volume Change (YoY):** 2% \u2193\n*   **Currency:** INR Cr\n*   **EBITDA Margin:** 67%\n\n**Volume (MMT)**\n| Category | FY23 | FY24 |\n| :--- | :--- | :--- |\n| Total Volume | 11.4 | 11.2 |\n| Coal | 9.0 | 8.7 |\n| Other Dry Cargo | 2.3 | 2.4 |\n\n**Financials (in INR Cr)**\n| Metric | FY23 | FY24 |\n| :--- | :--- | :--- |\n| Revenue | 614 | 635 |\n| EBITDA | 411 | 423 |\n\n**2. Visual Trend & Chart Analysis**\n*   **Volume (MMT) Donut Charts:** The slide presents two donut charts comparing cargo volume for FY23 and FY24 at Dahej port. The charts show a breakdown of total volume into \"Coal\" and \"Other Dry Cargo\". Total volume experienced a slight contraction, decreasing from 11.4 MMT in FY23 to 11.2 MMT in FY24, representing a 2% year-over-year decline. This decrease was driven by a reduction in Coal volume (from 9.0 MMT to 8.7 MMT), which was partially offset by a small increase in Other Dry Cargo (from 2.3 MMT to 2.4 MMT).\n\n*   **Revenue & EBITDA Bar Chart:** This bar chart compares Revenue and EBITDA for FY23 (grey bars) and FY24 (dark blue bars). The vertical axis represents values in INR Cr. The chart shows year-over-year growth in both metrics. Revenue increased from 614 Cr in FY23 to 635 Cr in FY24. EBITDA increased from 411 Cr in FY23 to 423 Cr in FY24.\n\n**3. Causal & Multi-Entity Relationships**\n*   \"Cargo volumes for coal and minerals cargo reduced during FY24 which led to contraction in port volumes\".",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q4_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q4",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q4-Page_72"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q2_PPT_S062_C0000",
+        "original_id": "ADANIPORTS-ppt_Q2-Page_62",
+        "score": 0.6727587246923582,
+        "is_gold_hit": false,
+        "text": "### APSEZ: Dahej port - volume and financials Q2 FY24\n\n**1. Explicit Financial Metrics & KPIs**\n*   **Volume (MMT)**\n    *   YoY Change: 19% \u2193\n    *   **Q2 FY23:**\n        *   Coal: 3.2 MMT\n        *   Other Dry Cargo: 0.5 MMT\n        *   Number inside the donut chart: 3.6\n    *   **Q2 FY24:**\n        *   Coal: 2.2 MMT\n        *   Other Dry Cargo: 0.8 MMT\n        *   Number inside the donut chart: 3.0\n*   **Revenue & EBITDA (YoY, in INR Cr)**\n    *   EBITDA Margin: 71%\n    *   EBITDA margin in Q2 FY23: 70%\n\n| Metric  | Q2 FY23 | Q2 FY24 |\n|---------|---------|---------|\n| Revenue | 193     | 168     |\n| EBITDA  | 136     | 119     |\n\n*   Page Number: 56\n\n**2. Visual Trend & Chart Analysis**\n*   **Volume (MMT) Donut Charts:**\n    *   Two donut charts compare cargo volume in Million Metric Tonnes (MMT) for Q2 FY23 and Q2 FY24 at Dahej port.\n    *   The charts segment volume into \"Coal\" (blue) and \"Other Dry Cargo\" (orange).\n    *   A large \"19% \u2193\" arrow indicates an overall decrease in total volume from Q2 FY23 to Q2 FY24.\n    *   Visually, the coal volume (blue segment) decreased significantly from 3.2 MMT in Q2 FY23 to 2.2 MMT in Q2 FY24.\n    *   The \"Other Dry Cargo\" volume (orange segment) increased from 0.5 MMT in Q2 FY23 to 0.8 MMT in Q2 FY24.\n*   **Revenue & EBITDA Bar Chart:**\n    *   This bar chart compares Revenue and EBITDA (in INR Cr) for Q2 FY23 (grey bars) and Q2 FY24 (dark blue bars).\n    *   The chart shows a year-over-year decrease for both metrics.\n    *   Revenue decreased from 193 Cr in Q2 FY23 to 168 Cr in Q2 FY24.\n    *   EBITDA decreased from 136 Cr in Q2 FY23 to 119 Cr in Q2 FY24.\n\n**3. Causal & Multi-Entity Relationships**\n*   \"Cargo volumes for coal cargo reduced during the quarter which led to contraction in port volumes\"\n*   \"Reduction in cargo volumes led to lower revenue and EBITDA, however EBITDA margin improved to 71% vs 70% in Q2 FY23\"",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q2_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q2",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q2-Page_62"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S048_C0000",
+        "original_id": "ADANIPORTS-ppt_Q1-Page_48",
+        "score": 0.6661503599086942,
+        "is_gold_hit": false,
+        "text": "### APSEZ: Dahej port - volume and financials Q1 FY24\n\n**1. Explicit Financial Metrics & KPIs**\n*   **Volume (MMT)**\n    *   YoY Change: 21% \u2193\n    *   **Q1 FY23:**\n        *   Total Volume (in center of chart): 3.2\n        *   Coal: 2.4\n        *   Other Dry Cargo: 0.8\n    *   **Q1 FY24:**\n        *   Total Volume (in center of chart): 2.6\n        *   Coal: 1.8\n        *   Other Dry Cargo: 0.7\n*   **Financials (YoY, in INR Cr)**\n    *   EBITDA Margin: 67%\n\n| Metric  | Q1 FY 23 | Q1 FY 24 |\n| :------ | :------- | :------- |\n| Revenue | 171      | 140      |\n| EBITDA  | 119      | 94       |\n\n**2. Visual Trend & Chart Analysis**\n*   **Volume (MMT) Donut Charts:** The slide presents two donut charts comparing cargo volumes for Q1 FY23 and Q1 FY24. The charts show a breakdown between \"Coal\" (blue) and \"Other Dry Cargo\" (orange). The total volume shows a decrease, explicitly noted as a 21% decline YoY. Visually, the size of the donut and its constituent segments for Q1 FY24 are smaller than for Q1 FY23, indicating a reduction in volumes for both coal and other dry cargo.\n*   **Revenue & EBITDA Bar Chart:** This chart displays Revenue and EBITDA for Q1 FY 23 (grey bars) and Q1 FY 24 (dark blue bars). The chart visually demonstrates a year-over-year decline in both Revenue and EBITDA, with the Q1 FY 24 bars being shorter than the Q1 FY 23 bars for both metrics.\n\n**3. Causal & Multi-Entity Relationships**\n*   \"Cargo volumes for both coal cargo and minerals cargo reduced during the quarter which led to contraction in port volumes\"\n*   \"Reduction in cargo volumes led to lower revenue and EBITDA\"",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q1_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q1",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q1-Page_48"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q2_PPT_S063_C0000",
+        "original_id": "ADANIPORTS-ppt_Q2-Page_63",
+        "score": 0.662506003463246,
+        "is_gold_hit": false,
+        "text": "### APSEZ: Dahej port - volume and financials H1 FY24\n\n**1. Explicit Financial Metrics & KPIs**\n*   **Volume (MMT)**\n    *   Overall Volume Change: 20% \u2193\n    *   **H1 FY23 Volume Breakdown (MMT):**\n        *   Coal: 5.6\n        *   Other Dry Cargo: 1.3\n        *   Total (inner label): 6.9\n    *   **H1 FY24 Volume Breakdown (MMT):**\n        *   Coal: 4.0\n        *   Other Dry Cargo: 1.5\n        *   Total (inner label): 5.5\n*   **Revenue & EBITDA (YoY, in INR Cr)**\n    *   **Revenue:**\n        *   H1 FY23: 364\n        *   H1 FY24: 308\n    *   **EBITDA:**\n        *   H1 FY23: 255\n        *   H1 FY24: 214\n*   **EBITDA Margin:** 69%\n\n**2. Visual Trend & Chart Analysis**\n*   **Volume (MMT) Donut Charts:**\n    *   Two donut charts compare the cargo volume mix for H1 FY23 and H1 FY24. The volume is measured in Million Metric Tons (MMT).\n    *   The charts segment the volume into 'Coal' and 'Other Dry Cargo'.\n    *   H1 FY23 total volume was 6.9 MMT, comprised of 5.6 MMT of Coal and 1.3 MMT of Other Dry Cargo.\n    *   H1 FY24 total volume decreased to 5.5 MMT, comprised of 4.0 MMT of Coal and 1.5 MMT of Other Dry Cargo.\n    *   The charts visually show a decrease in the total volume, primarily driven by a reduction in coal volume, while the volume of 'Other Dry Cargo' slightly increased. An arrow indicates a total volume contraction of 20%.\n\n*   **Revenue & EBITDA Bar Chart:**\n    *   This bar chart compares Revenue and EBITDA for H1 FY23 (light grey bars) and H1 FY24 (dark blue bars). The values are in INR Cr.\n    *   The x-axis displays the two metrics: Revenue and EBITDA.\n    *   The chart shows that Revenue decreased from 364 Cr in H1 FY23 to 308 Cr in H1 FY24.\n    *   EBITDA also decreased, from 255 Cr in H1 FY23 to 214 Cr in H1 FY24.\n    *   The business implication shown is a year-over-year decline in both top-line revenue and profitability (EBITDA).\n\n**3. Causal & Multi-Entity Relationships**\n*   \"Cargo volumes for coal cargo reduced during H1 FY24 which led to contraction in port volumes\"\n*   \"Reduction in cargo volumes led to lower revenue and EBITDA, while realizations improved Y-o-Y during H1 FY24\"",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q2_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q2",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q2-Page_63"
+          ]
+        }
+      }
+    ],
+    "hits_in_top5": [
+      "ADANIPORTS-ppt_Q3-Page_65"
+    ],
+    "precision_at_5": 0.2,
+    "recall_at_5": 0.058823529411764705,
+    "hit_rate_at_5": 1.0,
+    "mrr_at_5": 1.0,
+    "prompt_tokens": 3587,
+    "context_tokens": 3009,
+    "output_tokens": 214,
+    "generated_answer": "Answer: The retrieved evidence indicates a decline in \"Coal\" cargo volumes at Dahej port, which contributed to a net decrease in total volume for the period. Additionally, \"minerals cargo\" is also cited as a factor in the contraction of port volumes in some periods. The evidence does not specify particular types of coal traffic beyond the general category of \"Coal.\"\n\nEvidence Sufficiency: Partial. The evidence confirms a decline in \"Coal\" traffic and mentions \"minerals cargo\" as a contributing factor to overall volume contraction, but it does not provide specific types of coal traffic that saw a decline.\n\nSupporting Evidence: ADANIPORTS_FY24_Q3_PPT_S065_C0000, ADANIPORTS_FY24_Q4_PPT_S072_C0000, ADANIPORTS_FY24_Q2_PPT_S062_C0000, ADANIPORTS_FY24_Q1_PPT_S048_C0000, ADANIPORTS_FY24_Q2_PPT_S063_C0000",
+    "ground_truth_answer": "Cargo volumes for coal and minerals cargo at Dahej port were reduced during 9M FY24, which led to a contraction in the port's overall volumes. The port's total coal volume decreased from 7.1 MMT in 9M FY23 to 6.3 MMT in 9M FY24. The provided evidence does not specify which sub-types of coal traffic accounted for this decline.",
+    "evidence_sufficiency": "Insufficient",
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.8466752767518247,
+    "answer_correctness": 0.8484682614031984,
+    "bertscore_f1": 0.8494,
+    "bge_cosine_similarity": 0.8823
+  },
+  {
+    "question_id": "Q013",
+    "question": "What was the cargo volume growth for Mundra port compared to your other domestic ports during the first half of the fiscal year?",
+    "gold_evidence_count": 21,
+    "gold_chunk_ids": [
+      "ADANIPORTS_Q4_CHUNK_0007",
+      "ADANIPORTS_Q1_CHUNK_0013",
+      "ADANIPORTS_Q2_CHUNK_0007",
+      "ADANIPORTS_Q1_CHUNK_0012",
+      "ADANIPORTS_Q3_CHUNK_0007"
+    ],
+    "gold_slide_ids": [
+      "ADANIPORTS-ppt_Q4-Page_23",
+      "ADANIPORTS-ppt_Q2-Page_26",
+      "ADANIPORTS-ppt_Q1-Page_2",
+      "ADANIPORTS-ppt_Q1-Page_4",
+      "ADANIPORTS-ppt_Q4-Page_51",
+      "ADANIPORTS-ppt_Q1-Page_26",
+      "ADANIPORTS-ppt_Q2-Page_2",
+      "ADANIPORTS-ppt_Q3-Page_30",
+      "ADANIPORTS-ppt_Q4-Page_3",
+      "ADANIPORTS-ppt_Q3-Page_22",
+      "ADANIPORTS-ppt_Q1-Page_3",
+      "ADANIPORTS-ppt_Q2-Page_3",
+      "ADANIPORTS-ppt_Q3-Page_3",
+      "ADANIPORTS-ppt_Q1-Page_50",
+      "ADANIPORTS-ppt_Q4-Page_2",
+      "ADANIPORTS-ppt_Q3-Page_4"
+    ],
+    "retrieved_chunk_ids": [
+      "ADANIPORTS_FY24_Q3_EC_P002_C0007",
+      "ADANIPORTS_FY24_Q4_PPT_S033_C0000",
+      "ADANIPORTS_FY24_Q2_PPT_S003_C0000",
+      "ADANIPORTS_FY24_Q1_EC_P004_C0012",
+      "ADANIPORTS_FY24_Q4_PPT_S003_C0000"
+    ],
+    "retrieved_chunks_detailed": [
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q3_EC_P002_C0007",
+        "original_id": "ADANIPORTS_Q3_CHUNK_0007",
+        "score": 0.8056705827720266,
+        "is_gold_hit": true,
+        "text": "Now moving to the operational highlights for the quarter. We recorded a strong 44% year-on- year increase in cargo handling volume at around 109 million metric tons. The growth was reported across all 3 major cargo categories, with dry bulk registering a 65% year-on-year growth, container 27% year-on-year and liquids which includes gas, 16% year-on-year. During the initial 9 months of the financial year, we have achieved various operational and business milestones, which include, the first one, APSEZ handling 300 million metric tons of cargo in a record time of 266 days, breaking its previous record of 329 days in FY '23. Mundra Port recorded highest ever monthly cargo volumes by any Indian port of 16 million metric tons in October of 2023. Our CT3 terminal at Mundra Port handled more than 300,000 TEUs in November '23, the highest ever monthly volume handle at any container terminal in the country. And number 4, extending, we extended our partnership with MSC with a JV for Ennore Container Terminal.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q3_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q3",
+          "document_type": "earnings_call",
+          "speaker": "Karan Adani",
+          "topic": "Operational Highlights - Ports",
+          "original_chunk_id": "ADANIPORTS_Q3_CHUNK_0007",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q3-p2-s19",
+            "ADANIPORTS-tran_Q3-p2-s20",
+            "ADANIPORTS-tran_Q3-p2-s21",
+            "ADANIPORTS-tran_Q3-p2-s22",
+            "ADANIPORTS-tran_Q3-p2-s23",
+            "ADANIPORTS-tran_Q3-p2-s24",
+            "ADANIPORTS-tran_Q3-p2-s25"
+          ],
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q3-Page_3",
+            "ADANIPORTS-ppt_Q3-Page_30",
+            "ADANIPORTS-ppt_Q3-Page_4",
+            "ADANIPORTS-ppt_Q3-Page_22"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q4_PPT_S033_C0000",
+        "original_id": "ADANIPORTS-ppt_Q4-Page_33",
+        "score": 0.7966553568224679,
+        "is_gold_hit": false,
+        "text": "### APSEZ: Operational Highlights \u2013 FY24\n\n**1. Explicit Financial Metrics & KPIs**\n*   **Fiscal Year:** FY24\n*   **Market Share (FY24):**\n    *   ~27% of the country's total cargo\n    *   ~44% of container cargo\n*   **Overall Cargo Volumes:**\n    *   Growth: 24% YoY\n    *   Total Volume: 420 MMT\n*   **Cargo Volume Growth by Type:**\n    *   Dry cargo: 29%\n    *   Container cargo: 20%\n    *   Liquid & gas: 15%\n*   **Domestic Port Performance:**\n    *   10 domestic ports recorded their highest ever cargo volumes.\n*   **APSEZ Domestic Cargo Volume Growth (Y-o-Y):** 21%\n*   **India's Cargo Volume Growth (FY24):** 7.5%\n*   **Milestones:**\n    *   Crossed 400 MMT of domestic cargo volumes in 360 days.\n    *   Mundra Port crossed the 7.4 Mn TEUs mark, which is 15% higher than its closest competitor.\n    *   Mundra Port recorded handling highest ever monthly cargo by any port in India by handling 17 MMT of cargo in Mar-24.\n*   **Mundra Port Performance (FY24):**\n    *   Cargo Volumes: 180 MMT (+16% Y-o-Y)\n*   **Forward-Looking Statement:**\n    *   Mundra is well placed to cross 200 MMT mark in FY25.\n\n**2. Visual Trend & Chart Analysis**\n*   N/A\n\n**3. Causal & Multi-Entity Relationships**\n*   Overall, cargo volumes recorded a healthy 24% YoY growth to 420 MMT, with dry cargo volumes growing by 29%, container cargo by 20% and liquid & gas by 15%.\n*   With cargo volumes of 180 MMT (+16% Y-o-Y) in FY24, Mundra, is well placed to cross 200 MMT mark in FY25.\n*   Mundra Port recorded another milestone of handling highest ever monthly cargo by any port in India by handling 17 MMT of cargo in Mar-24.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q4_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q4",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q4-Page_33"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q2_PPT_S003_C0000",
+        "original_id": "ADANIPORTS-ppt_Q2-Page_3",
+        "score": 0.7701464417887098,
+        "is_gold_hit": true,
+        "text": "### KEY BUSINESS HIGHLIGHTS \u2013 H1 FY24 (YoY)\n\n**1. Explicit Financial Metrics & KPIs**\n*   Rail volumes growing at an impressive 25% YoY.\n*   GPWIS volumes growing at 42% YoY.\n*   **Operational Milestones:**\n    *   On YTD basis (Apr - Oct' 23), APSEZ has handled 240 MMT of total cargo, which is a good 18% Y-o-Y growth.\n    *   APSEZ's domestic cargo volumes growth in H1 FY24 is over 2x India's cargo volume growth rate.\n    *   Mundra completed 25 years of successful operations.\n    *   Mundra Port achieved the 4 Mn TEUs milestone in a record time of just 203 days on 20th Oct'23, a feat achieved in 225 days in the previous financial year.\n    *   With 4.2 million TEUs of container cargo handled on YTD basis (Apr-Oct' 23), Mundra is headed towards another benchmark.\n    *   In Oct' 23, Mundra Port created another record of handling the highest-ever volumes (16.1 MMT) by any port in India.\n    *   Eight ports recorded their highest ever half yearly cargo volumes in H1 FY24: Mundra, Tuna, Dighi, Hazira, Ennore, Dhamra, Krishnapatnam, and Gangavaram.\n    *   ALL recorded highest ever half yearly Rail and GPWIS volumes in H1 FY24 and also on YTD (Apr-Oct' 23) basis.\n*   **Ports Business:**\n    *   APSEZ recoded its highest ever six-month cargo volumes at 202.6 MMT in 1H FY24, reflecting a 14% Y-o-Y jump.\n    *   Breakdown of growth: containers (+18%), dry cargo (+10%) and liquids (21%).\n    *   Mundra Port handled 3.57 Mn TEUs in H1 FY24, which is 15% higher than its closest competitor.\n    *   The non-Mundra domestic ports volumes grew at 15% Y-o-Y while Mundra volumes were up 6% Y-o-Y.\n    *   The share of non-Mundra domestic ports increased to 56% in the cargo basket from 54% during H1 FY23.\n\n**2. Visual Trend & Chart Analysis**\n*   N/A\n\n**3. Causal & Multi-Entity Relationships**\n*   \"improved utilizations of logistics assets have led to APSEZ recording its highest ever half-yearly rail and GPWIS volumes...\"\n*   APSEZ's highest ever six-month cargo volumes at 202.6 MMT reflects a 14% Y-o-Y jump; \"this growth is led by containers (+18%), dry cargo (+10%) and liquids (21%)\".",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q2_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q2",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q2-Page_3"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q1_EC_P004_C0012",
+        "original_id": "ADANIPORTS_Q1_CHUNK_0012",
+        "score": 0.7691543024450191,
+        "is_gold_hit": true,
+        "text": "Moving to operational highlights, starting with our ports business we achieved a record cargo throughput of 101.4 million metric tonnes, reflecting a 12% year on year growth. Within India, our cargo volumes grew by 8%, which is around three times the countries cargo growth rate for the quarter. The robust growth has resulted in APSEZ market share increasing by 200 basis points to 26% during the quarter. Mundra continues to be the largest container handling port of India with 1.72 million TUs managed during the quarter. This is 12% higher than its closest competitor. Three of our ports, Krishnapatnam, Dhamra, and Tuna recorded their highest ever quarterly volumes during this quarter. Our newly acquired assets, Haifa port and Karaikal port have ramped up well with monthly cargo volumes now touching 1 million metric tonne mark at both these ports.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q1_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q1",
+          "document_type": "earnings_call",
+          "speaker": "Karan Adani",
+          "topic": "Ports Operational Highlights",
+          "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0012",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q1-p4-s1",
+            "ADANIPORTS-tran_Q1-p4-s2",
+            "ADANIPORTS-tran_Q1-p4-s3",
+            "ADANIPORTS-tran_Q1-p4-s4",
+            "ADANIPORTS-tran_Q1-p4-s5",
+            "ADANIPORTS-tran_Q1-p4-s6",
+            "ADANIPORTS-tran_Q1-p4-s7"
+          ],
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q1-Page_2",
+            "ADANIPORTS-ppt_Q1-Page_26",
+            "ADANIPORTS-ppt_Q1-Page_50"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q4_PPT_S003_C0000",
+        "original_id": "ADANIPORTS-ppt_Q4-Page_3",
+        "score": 0.7664656970501456,
+        "is_gold_hit": true,
+        "text": "### Operational Highlights & Financial Highlights\n\n**1. Explicit Financial Metrics & KPIs**\n**Operational:**\n*   FY24 APSEZ Handled Cargo: ~27% of the country's total cargo and ~44% of container cargo.\n*   APSEZ domestic cargo volumes growth (Y-o-Y): 21% in FY24.\n*   India's cargo volumes growth: 7.5% in FY24.\n*   APSEZ Y-o-Y cargo volume growth (excluding Haifa & Karaikal ports): 18%.\n*   Mundra port cargo volumes (FY24): 180 MMT (+16% Y-o-Y).\n*   Mundra port FY25 target: cross 200 MMT mark.\n*   Mundra Port handled TEUs (the year): 7.4 Mn TEUs, which is 15% higher than its nearest competitor.\n*   Number of ports with lifetime high cargo volumes: Ten.\n*   AICTPL (CT-3) terminal: Delivered the highest ever annual container cargo volumes at any terminal in India.\n*   MV MSC Hamburg dimensions: 399 m long x 54 m wide.\n*   MV MSC Hamburg capacity: 15,908 TEUs.\n*   Highest ever quarterly volumes: ~109 MMT in Q4 FY24.\n*   Highest-ever container rail volume growth: +19% in FY24.\n*   Highest-ever bulk volume growth: +40% in FY24.\n\n**Financial:**\n*   Revenue Growth (Y-o-Y): 28% to Rs 26,711 Cr in FY24.\n*   Ports business revenue jump: 30%.\n*   Logistics business revenue jump: 19%.\n*   EBITDA (excl. forex) jump (Y-o-Y): 24% to Rs 15,864 Cr.\n*   EBITDA contribution (Ports business): Rs 15,246 Cr.\n*   EBITDA contribution (Logistics business): Rs 540 Cr.\n*   Domestic port EBITDA margin expansion: ~150 bps.\n*   Capacity utilization: 67% in FY24 vs 56% in FY23.\n*   Record PAT: Rs 8,104 Cr (+50% Y-o-Y).\n*   Write-off: Rs 455 Cr.\n*   Loan pre-payments/repayments: Rs 5,584 Cr.\n*   Initial loan repayment guidance: Rs 5,000 Cr.\n*   Net debt to EBITDA: 2.3x (improved from 3.1x in FY23).\n*   Capex: Rs 7,416 Cr.\n*   Recommended Dividend (FY24): Rs 6 per share.\n*   Implied dividend payout: around Rs 1,300 Cr.\n*   CARE Ratings assignment: 'AAA'.\n\n**2. Visual Trend & Chart Analysis**\n*   N/A\n\n**3. Causal & Multi-Entity Relationships**\n*   Revenue growth of 28% Y-o-Y to Rs 26,711 Cr in FY24 was supported by a 30% jump in ports business revenue and 19% in logistics business.\n*   EBITDA (excl. forex) jumped 24% Y-o-Y to Rs 15,864 Cr, with Rs 15,246 Cr contributed by ports business and Rs 540 Cr by logistics business.\n*   Domestic port EBITDA margin expanded by ~150 bps with better sweating of assets (capacity utilization of 67% in FY24 vs 56% in FY23).\n*   A record PAT of Rs 8,104 Cr (+50% Y-o-Y) was achieved despite a write-off of Rs 455 Cr resulting from the switch to the new tax regime for one of its subsidiaries.\n*   Net debt to EBITDA improved to 2.3x from 3.1x in FY23, despite a capex of Rs 7,416 Cr.\n*   A dividend of Rs 6 per share was recommended in line with the capital allocation policy, which implies a payout of around Rs 1,300 Cr.\n*   CARE Ratings assigned 'AAA' to APSEZ, making the company the first private corporate infrastructure [company to receive this rating].",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q4_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q4",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q4-Page_3"
+          ]
+        }
+      }
+    ],
+    "hits_in_top5": [
+      "ADANIPORTS_Q3_CHUNK_0007",
+      "ADANIPORTS-ppt_Q2-Page_3",
+      "ADANIPORTS_Q1_CHUNK_0012",
+      "ADANIPORTS-ppt_Q4-Page_3"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 0.19047619047619047,
+    "hit_rate_at_5": 1.0,
+    "mrr_at_5": 1.0,
+    "prompt_tokens": 3193,
+    "context_tokens": 2617,
+    "output_tokens": 69,
+    "generated_answer": "Answer: During the first half of FY24, Mundra Port's cargo volumes grew by 6% year-on-year, while the non-Mundra domestic ports volumes grew at 15% year-on-year.\n\nEvidence Sufficiency: Complete\n\nSupporting Evidence: ADANIPORTS_FY24_Q2_PPT_S003_C0000",
+    "ground_truth_answer": "In the first half of FY24, the cargo volume at non-Mundra domestic ports grew 15% year-over-year, while Mundra port's volume increased by 6% year-over-year. This differential growth led to the share of non-Mundra domestic ports in the cargo basket increasing to 56% in H1 FY24 from 54% in H1 FY23. Overall, APSEZ recorded its highest ever six-month cargo volume at 202.6 MMT in H1 FY24, a 14% year-over-year jump. During this period, Mundra Port handled 3.57 million TEUs, which was 15% higher than its closest competitor.",
+    "evidence_sufficiency": "Sufficient",
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.938683271879526,
+    "answer_correctness": 0.44993639447294875,
+    "bertscore_f1": 0.8778,
+    "bge_cosine_similarity": 0.8887
+  },
+  {
+    "question_id": "Q017",
+    "question": "What is the long-term growth outlook for the West Coast portfolio, considering the strategic objective of achieving parity with the East Coast?",
+    "gold_evidence_count": 16,
+    "gold_chunk_ids": [
+      "ADANIPORTS_Q4_CHUNK_0083",
+      "ADANIPORTS_Q4_CHUNK_0121",
+      "ADANIPORTS_Q1_CHUNK_0168",
+      "ADANIPORTS_Q2_CHUNK_0057",
+      "ADANIPORTS_Q3_CHUNK_0058"
+    ],
+    "gold_slide_ids": [
+      "ADANIPORTS-ppt_Q3-Page_24",
+      "ADANIPORTS-ppt_Q1-Page_30",
+      "ADANIPORTS-ppt_Q4-Page_41",
+      "ADANIPORTS-ppt_Q2-Page_67",
+      "ADANIPORTS-ppt_Q3-Page_6",
+      "ADANIPORTS-ppt_Q4-Page_26",
+      "ADANIPORTS-ppt_Q3-Page_23",
+      "ADANIPORTS-ppt_Q2-Page_37",
+      "ADANIPORTS-ppt_Q4-Page_16",
+      "ADANIPORTS-ppt_Q2-Page_15",
+      "ADANIPORTS-ppt_Q3-Page_17"
+    ],
+    "retrieved_chunk_ids": [
+      "ADANIPORTS_FY24_Q2_PPT_S020_C0000",
+      "ADANIPORTS_FY24_Q1_PPT_S020_C0000",
+      "ADANIPORTS_FY24_Q3_EC_P010_C0113",
+      "ADANIPORTS_FY24_Q4_PPT_S041_C0000",
+      "ADANIPORTS_FY24_Q4_EC_P015_C0170"
+    ],
+    "retrieved_chunks_detailed": [
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q2_PPT_S020_C0000",
+        "original_id": "ADANIPORTS-ppt_Q2-Page_20",
+        "score": 0.7004083881043024,
+        "is_gold_hit": false,
+        "text": "### APSEZ: Geographical & cargo diversification to mitigate business risks\n\n**1. Explicit Financial Metrics & KPIs**\n*   **East Coast \u2013 West Coast Parity (FY13):**\n    *   West: 100%\n    *   East: N/A\n*   **East Coast \u2013 West Coast Parity (FY18):**\n    *   West: 84%\n    *   East: 16%\n*   **East Coast \u2013 West Coast Parity (FY23):**\n    *   West: 61%\n    *   East: 39%\n*   **Share of non Mundra Cargo (FY13):**\n    *   Mundra: 91%\n    *   Non-Mundra: 9%\n*   **Share of non Mundra Cargo (FY18):**\n    *   Mundra: 68%\n    *   Non-Mundra: 32%\n*   **Share of non Mundra Cargo (FY23):**\n    *   Mundra: 46%\n    *   Non-Mundra: 54%\n*   **Non Mundra Ports Growth:**\n    *   Volume CAGR: 36% from FY13\n*   **Cargo Diversification - Total Volume:**\n    *   FY13: 91 MMT\n    *   FY18: 180 MMT\n    *   FY23: 337 MMT\n*   **Cargo Diversification - Container Share:**\n    *   FY13: 28%\n    *   FY23: 38%\n\n**2. Visual Trend & Chart Analysis**\n*   **East Coast \u2013 West Coast Parity:** A series of three donut charts for FY13, FY18, and FY23 demonstrate a shift in geographical concentration. In FY13, all cargo (100%) was from the West Coast. By FY23, the mix became more balanced, with the West Coast accounting for 61% and the East Coast growing to 39%. The trend shows a deliberate move towards achieving parity between the two coasts.\n*   **Growing share of non Mundra Cargo:** A set of three 100% stacked bar charts for FY13, FY18, and FY23 illustrates the decreasing reliance on Mundra port. The share of cargo from Mundra port decreased from 91% in FY13 to 46% in FY23. Correspondingly, the share of non-Mundra ports increased from 9% to 54% in the same period. A callout box highlights that non-Mundra ports' volume has a CAGR of 36% from FY13.\n*   **Cargo Diversification:** A stacked bar chart shows total cargo volume growth and mix for FY13, FY18, and FY23. Total volume increased from 91 MMT in FY13 to 337 MMT in FY23. The bars are segmented into four cargo types: Others, Crude, Coal, and Container. The chart visually indicates growth in all segments, with the 'Container' segment's contribution explicitly labeled as increasing from 28% of the mix in FY13 to 38% in FY23.\n\n**3. Causal & Multi-Entity Relationships**\n*   The slide's main title presents a causal relationship: \"Geographical & cargo diversification to mitigate business risks.\" The charts on the slide serve as evidence for this diversification strategy.\n*   A footnote states: \"The above data pertains to APSEZ domestic cargo volumes\".",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q2_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q2",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q2-Page_20"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S020_C0000",
+        "original_id": "ADANIPORTS-ppt_Q1-Page_20",
+        "score": 0.6924866236262047,
+        "is_gold_hit": false,
+        "text": "### APSEZ: Geographical & cargo diversification to mitigate business risks\n\n**1. Explicit Financial Metrics & KPIs**\n*   **East Coast - West Coast Parity (Share of Cargo Volume):**\n    *   FY13: West 100%\n    *   FY18: West 84%, East 16%\n    *   FY23: West 61%, East 39%\n*   **Growing share of non Mundra Cargo (Share of Cargo Volume):**\n    *   FY13: Mundra 91%, Non-Mundra 9%\n    *   FY18: Mundra 68%, Non-Mundra 32%\n    *   FY23: Mundra 46%, Non-Mundra 54%\n*   **Cargo Diversification (Total Volume):**\n    *   FY13: 91 MMT\n    *   FY18: 180 MMT\n    *   FY23: 337 MMT\n*   **Cargo Diversification (Mix):**\n    *   FY13 Container Share: 28%\n    *   FY23 Container Share: 38%\n*   **Compound Annual Growth Rate (CAGR):**\n    *   Non Mundra ports volume CAGR: 36% from FY13\n*   **Other:**\n    *   Page Number: 14\n    *   Footnote: \"The above data pertains to APSEZ domestic cargo volumes\"\n\n**2. Visual Trend & Chart Analysis**\n*   **East Coast \u2013 West Coast Parity:** This section displays three donut charts for FY13, FY18, and FY23, illustrating the geographical split of cargo between India's West and East coasts. The trend shows a significant diversification away from 100% concentration on the West coast in FY13 to a more balanced 61% West and 39% East split by FY23.\n\n*   **Growing share of non Mundra Cargo:** This section features three stacked bar charts for FY13, FY18, and FY23. They show the percentage split of cargo volume between the Mundra port and other (Non-Mundra) ports. The charts indicate a clear trend of reducing dependence on the Mundra port, with the share of Non-Mundra cargo growing from 9% in FY13 to 54% in FY23, becoming the majority. A callout box specifies that the volume from Non-Mundra ports has grown at a 36% CAGR since FY13.\n\n*   **Cargo Diversification:** This is a stacked bar chart that shows the total cargo volume in Million Metric Tonnes (MMT) and its composition for the years FY13, FY18, and FY23. The total volume is shown to have grown from 91 MMT in FY13 to 337 MMT in FY23. The bars are segmented by cargo type: Others, Crude, Coal, and Container. The chart visually demonstrates both the absolute growth in cargo volume and the diversification of the cargo mix over time. Specifically, the percentage of Container cargo increased from 28% in FY13 to 38% in FY23.\n\n**3. Causal & Multi-Entity Relationships**\n*   The slide title, \"APSEZ: Geographical & cargo diversification to mitigate business risks,\" explicitly states that the company's strategy of geographical and cargo diversification is a measure taken to mitigate business risks.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q1_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q1",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q1-Page_20"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q3_EC_P010_C0113",
+        "original_id": "ADANIPORTS_Q3_CHUNK_0113",
+        "score": 0.6568959938335321,
+        "is_gold_hit": false,
+        "text": "Yes. So I think if you see overall, if the country has to reach -- as to double the economy by 2030, end of the day, that means you are doubling your overall trade and if you see on the West Coast, the kind of capacity addition that is possible from existing port, that will not take us to where the country wants to reach. Eventually in our view, there is enough space for everybody to continue to grow.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q3_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q3",
+          "document_type": "earnings_call",
+          "speaker": "Karan Adani",
+          "topic": "General Commentary",
+          "original_chunk_id": "ADANIPORTS_Q3_CHUNK_0113",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q3-p10-s6",
+            "ADANIPORTS-tran_Q3-p10-s7",
+            "ADANIPORTS-tran_Q3-p10-s8"
+          ],
+          "linked_slide_ids": []
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q4_PPT_S041_C0000",
+        "original_id": "ADANIPORTS-ppt_Q4-Page_41",
+        "score": 0.6466104142699967,
+        "is_gold_hit": true,
+        "text": "### APSEZ: Concentration risk mitigation continues \u2013 FY24\n\n**1. Explicit Financial Metrics & KPIs**\n*   **East Coast vs West Coast Share**\n    *   **APSEZ**\n        | Period | West Coast | East Coast |\n        | :--- | :--- | :--- |\n        | FY23   | 61%        | 39%        |\n        | FY24   | 57%        | 43%        |\n    *   **All India**\n        | Period | West Coast | East Coast |\n        | :--- | :--- | :--- |\n        | FY23   | 60%        | 40%        |\n        | FY24   | 59%        | 41%        |\n\n*   **Mundra vs Non Mundra Share**\n    *   **FY23**\n        *   Mundra: 46%\n        *   Non-Mundra: 54%\n    *   **FY24**\n        *   Mundra: 44%\n        *   Non-Mundra: 56%\n\n*   **Footnote:** * The data pertains to APSEZ India cargo volumes only (excl. Haifa)\n*   **Slide Number:** 35\n\n**2. Visual Trend & Chart Analysis**\n*   **Top Chart: Stacked Bar Charts (East Coast vs West Coast Share)**\n    *   This section contains four stacked bar charts comparing cargo volume shares for FY23 and FY24, split into two groups: \"APSEZ\" and \"All India\".\n    *   Each bar represents 100% of cargo volume for the period and is segmented into \"West Coast\" (dark blue) and \"East Coast\" (grey) shares.\n    *   **Trend for APSEZ:** The share of West Coast volumes decreased from 61% in FY23 to 57% in FY24. Conversely, the share of East Coast volumes increased from 39% in FY23 to 43% in FY24.\n    *   **Trend for All India:** The share of West Coast volumes decreased slightly from 60% in FY23 to 59% in FY24, while the East Coast share increased from 40% to 41%.\n    *   The business implication shown is a deliberate rebalancing of APSEZ's port volume away from the West Coast towards the East Coast, reducing geographical concentration.\n\n*   **Bottom Chart: Donut Charts (Mundra vs Non Mundra Share)**\n    *   This section contains two donut charts comparing APSEZ's cargo volume share for FY23 and FY24, segmented by \"Mundra\" port (grey) versus \"Non-Mundra\" ports (dark blue).\n    *   **Trend:** The share of the Mundra port decreased from 46% in FY23 to 44% in FY24. Consequently, the share of all other (Non-Mundra) ports increased from 54% in FY23 to 56% in FY24.\n    *   A visual connector (a shaded purple/pink band) links the \"Mundra\" segment of the FY23 chart to the smaller \"Mundra\" segment of the FY24 chart, visually emphasizing the reduction in its share.\n    *   The business implication is a reduction in reliance on the single Mundra port, diversifying cargo across the company's other port assets.\n\n**3. Causal & Multi-Entity Relationships**\n*   The slide title, \"Concentration risk mitigation continues \u2013 FY24,\" provides the explicit strategic context for the data presented. The charts visually demonstrate this strategy in action by showing a decreased share for both the West Coast (relative to the East Coast) and the Mundra port (relative to other ports) from FY23 to FY24. The arrows pointing from the descriptive text boxes to the charts imply that the charts are the evidence supporting the described share shifts.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q4_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q4",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q4-Page_41"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q4_EC_P015_C0170",
+        "original_id": "ADANIPORTS_Q4_CHUNK_0170",
+        "score": 0.6419993232608372,
+        "is_gold_hit": false,
+        "text": "And then our investment in ports continue to be in the similar kind of assets that we have done expansions. The two big greenfields is coming actually to a closure next year, which is Birmingham and WCT. So, we don't expect any lag to happen from returns perspective.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q4_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q4",
+          "document_type": "earnings_call",
+          "speaker": "D. Muthukumaran",
+          "topic": "Port Investments and Greenfield Projects",
+          "original_chunk_id": "ADANIPORTS_Q4_CHUNK_0170",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q4-p15-s5",
+            "ADANIPORTS-tran_Q4-p15-s6",
+            "ADANIPORTS-tran_Q4-p15-s7"
+          ],
+          "linked_slide_ids": []
+        }
+      }
+    ],
+    "hits_in_top5": [
+      "ADANIPORTS-ppt_Q4-Page_41"
+    ],
+    "precision_at_5": 0.2,
+    "recall_at_5": 0.0625,
+    "hit_rate_at_5": 1.0,
+    "mrr_at_5": 0.25,
+    "prompt_tokens": 3178,
+    "context_tokens": 2603,
+    "output_tokens": 287,
+    "generated_answer": "Answer:\nThe strategic objective of APSEZ is to achieve East Coast \u2013 West Coast parity and mitigate business risks through geographical diversification. This strategy has resulted in a decreasing share of cargo volume from the West Coast for APSEZ, from 100% in FY13 to 57% in FY24, while the East Coast share increased to 43% in FY24. For All India, the West Coast share decreased from 60% in FY23 to 59% in FY24.\n\nRegarding the long-term growth outlook for the West Coast, it has been noted that the capacity addition possible from existing ports on the West Coast would not be sufficient to meet the country's goal of doubling its economy and trade by 2030. This suggests a limitation in the potential for significant capacity expansion on the West Coast to support future national trade growth.\n\nEvidence Sufficiency: Partial\nThe evidence indicates a strategic shift away from West Coast concentration and highlights capacity limitations, but it does not provide a specific long-term growth rate or absolute volume projection for the West Coast portfolio.\n\nSupporting Evidence: ADANIPORTS_FY24_Q2_PPT_S020_C0000, ADANIPORTS_FY24_Q1_PPT_S020_C0000, ADANIPORTS_FY24_Q3_EC_P010_C0113, ADANIPORTS_FY24_Q4_PPT_S041_C0000",
+    "ground_truth_answer": "In Q1 FY24, APSEZ's West Coast cargo volume declined 2% year-over-year to 54.76 MMT, while its East Coast volume grew 23% to 43.37 MMT. This is part of a deliberate risk mitigation strategy to achieve parity, which has reduced the West Coast's share of domestic cargo volume from 100% in FY14 to 57% in FY24. Between FY23 and FY24, APSEZ's West Coast share dropped from 61% to 57%, a more significant rebalancing than the All-India trend where the West Coast share only declined from 60% to 59%. Despite the volume shift, the West Coast maintains a larger installed capacity of approximately 355 MMT compared to the East Coast's ~272 MMT. The growth outlook for the West Coast portfolio is therefore one of managed rebalancing, with individual port performance varying; in H1 FY24, Mundra and Hazira contributed positively to volume changes while Dahej had a negative contribution.",
+    "evidence_sufficiency": "Sufficient",
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.7595727346902033,
+    "answer_correctness": 0.4765612852063743,
+    "bertscore_f1": 0.8591,
+    "bge_cosine_similarity": 0.8991
+  },
+  {
+    "question_id": "Q018",
+    "question": "What were the primary drivers behind the significant increase in your share of India's total cargo and container cargo during FY24?",
+    "gold_evidence_count": 15,
+    "gold_chunk_ids": [
+      "ADANIPORTS_Q4_CHUNK_0071",
+      "ADANIPORTS_Q4_CHUNK_0012",
+      "ADANIPORTS_Q2_CHUNK_0123",
+      "ADANIPORTS_Q1_CHUNK_0069",
+      "ADANIPORTS_Q1_CHUNK_0012"
+    ],
+    "gold_slide_ids": [
+      "ADANIPORTS-ppt_Q1-Page_2",
+      "ADANIPORTS-ppt_Q1-Page_26",
+      "ADANIPORTS-ppt_Q4-Page_52",
+      "ADANIPORTS-ppt_Q4-Page_57",
+      "ADANIPORTS-ppt_Q4-Page_3",
+      "ADANIPORTS-ppt_Q4-Page_16",
+      "ADANIPORTS-ppt_Q1-Page_50",
+      "ADANIPORTS-ppt_Q1-Page_40",
+      "ADANIPORTS-ppt_Q2-Page_22",
+      "ADANIPORTS-ppt_Q2-Page_3"
+    ],
+    "retrieved_chunk_ids": [
+      "ADANIPORTS_FY24_Q4_PPT_S003_C0000",
+      "ADANIPORTS_FY24_Q4_EC_P016_C0195",
+      "ADANIPORTS_FY24_Q3_EC_P003_C0021",
+      "ADANIPORTS_FY24_Q4_PPT_S046_C0000",
+      "ADANIPORTS_FY24_Q4_PPT_S033_C0000"
+    ],
+    "retrieved_chunks_detailed": [
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q4_PPT_S003_C0000",
+        "original_id": "ADANIPORTS-ppt_Q4-Page_3",
+        "score": 0.7508883996525386,
+        "is_gold_hit": true,
+        "text": "### Operational Highlights & Financial Highlights\n\n**1. Explicit Financial Metrics & KPIs**\n**Operational:**\n*   FY24 APSEZ Handled Cargo: ~27% of the country's total cargo and ~44% of container cargo.\n*   APSEZ domestic cargo volumes growth (Y-o-Y): 21% in FY24.\n*   India's cargo volumes growth: 7.5% in FY24.\n*   APSEZ Y-o-Y cargo volume growth (excluding Haifa & Karaikal ports): 18%.\n*   Mundra port cargo volumes (FY24): 180 MMT (+16% Y-o-Y).\n*   Mundra port FY25 target: cross 200 MMT mark.\n*   Mundra Port handled TEUs (the year): 7.4 Mn TEUs, which is 15% higher than its nearest competitor.\n*   Number of ports with lifetime high cargo volumes: Ten.\n*   AICTPL (CT-3) terminal: Delivered the highest ever annual container cargo volumes at any terminal in India.\n*   MV MSC Hamburg dimensions: 399 m long x 54 m wide.\n*   MV MSC Hamburg capacity: 15,908 TEUs.\n*   Highest ever quarterly volumes: ~109 MMT in Q4 FY24.\n*   Highest-ever container rail volume growth: +19% in FY24.\n*   Highest-ever bulk volume growth: +40% in FY24.\n\n**Financial:**\n*   Revenue Growth (Y-o-Y): 28% to Rs 26,711 Cr in FY24.\n*   Ports business revenue jump: 30%.\n*   Logistics business revenue jump: 19%.\n*   EBITDA (excl. forex) jump (Y-o-Y): 24% to Rs 15,864 Cr.\n*   EBITDA contribution (Ports business): Rs 15,246 Cr.\n*   EBITDA contribution (Logistics business): Rs 540 Cr.\n*   Domestic port EBITDA margin expansion: ~150 bps.\n*   Capacity utilization: 67% in FY24 vs 56% in FY23.\n*   Record PAT: Rs 8,104 Cr (+50% Y-o-Y).\n*   Write-off: Rs 455 Cr.\n*   Loan pre-payments/repayments: Rs 5,584 Cr.\n*   Initial loan repayment guidance: Rs 5,000 Cr.\n*   Net debt to EBITDA: 2.3x (improved from 3.1x in FY23).\n*   Capex: Rs 7,416 Cr.\n*   Recommended Dividend (FY24): Rs 6 per share.\n*   Implied dividend payout: around Rs 1,300 Cr.\n*   CARE Ratings assignment: 'AAA'.\n\n**2. Visual Trend & Chart Analysis**\n*   N/A\n\n**3. Causal & Multi-Entity Relationships**\n*   Revenue growth of 28% Y-o-Y to Rs 26,711 Cr in FY24 was supported by a 30% jump in ports business revenue and 19% in logistics business.\n*   EBITDA (excl. forex) jumped 24% Y-o-Y to Rs 15,864 Cr, with Rs 15,246 Cr contributed by ports business and Rs 540 Cr by logistics business.\n*   Domestic port EBITDA margin expanded by ~150 bps with better sweating of assets (capacity utilization of 67% in FY24 vs 56% in FY23).\n*   A record PAT of Rs 8,104 Cr (+50% Y-o-Y) was achieved despite a write-off of Rs 455 Cr resulting from the switch to the new tax regime for one of its subsidiaries.\n*   Net debt to EBITDA improved to 2.3x from 3.1x in FY23, despite a capex of Rs 7,416 Cr.\n*   A dividend of Rs 6 per share was recommended in line with the capital allocation policy, which implies a payout of around Rs 1,300 Cr.\n*   CARE Ratings assigned 'AAA' to APSEZ, making the company the first private corporate infrastructure [company to receive this rating].",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q4_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q4",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q4-Page_3"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q4_EC_P016_C0195",
+        "original_id": "ADANIPORTS_Q4_CHUNK_0195",
+        "score": 0.7456307569075532,
+        "is_gold_hit": false,
+        "text": "My first question is on volume growth guidance. So, FY25 \u2013 FY24, good to see good support come from bulk cargo growth, especially coal. But now it seems \u2013 I mean, from a growth perspective, with coal India ramping up production, captive coal mines coming up, do you expect container to bear the brunt of the entire growth or majority of the growth coming into FY25? Or is growth in bulk also built in?",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q4_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q4",
+          "document_type": "earnings_call",
+          "speaker": "Nikhil",
+          "topic": "Volume Growth Guidance",
+          "original_chunk_id": "ADANIPORTS_Q4_CHUNK_0195",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q4-p16-s35",
+            "ADANIPORTS-tran_Q4-p16-s36",
+            "ADANIPORTS-tran_Q4-p16-s37",
+            "ADANIPORTS-tran_Q4-p16-s38"
+          ],
+          "linked_slide_ids": []
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q3_EC_P003_C0021",
+        "original_id": "ADANIPORTS_Q3_CHUNK_0021",
+        "score": 0.7455724517885565,
+        "is_gold_hit": false,
+        "text": "Okay. Okay. I just wanted some color on what are the key drivers driving the phenomenal cargo growth in volume terms, say, if you can touch upon drivers for coal, containers, gas and liquid and probably also give an outlook on how do you think this will progress in the next one year?",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q3_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q3",
+          "document_type": "earnings_call",
+          "speaker": "Bharani Vijayakumar",
+          "topic": "General Commentary",
+          "original_chunk_id": "ADANIPORTS_Q3_CHUNK_0021",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q3-p3-s31",
+            "ADANIPORTS-tran_Q3-p3-s32",
+            "ADANIPORTS-tran_Q3-p3-s33"
+          ],
+          "linked_slide_ids": []
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q4_PPT_S046_C0000",
+        "original_id": "ADANIPORTS-ppt_Q4-Page_46",
+        "score": 0.7423820083068238,
+        "is_gold_hit": false,
+        "text": "### APSEZ: Dry bulk and container cargo drives growth \u2013 FY24\n\n**1. Explicit Financial Metrics & KPIs**\n*   FY23 Total Volume: 339.2\n*   FY24 Total Volume: 419.9\n*   Slide Number: 40\n\nContribution to change from FY23 to FY24 by cargo type:\n*   Container: 25.8\n*   Coastal Coal: 14.7\n*   Exim Coal: 18.0\n*   Coking Coal: 2.2\n*   Minerals: 17.4\n*   Fertilizers: -0.8\n*   Agri: -1.1\n*   Other Dry: -0.6\n*   Crude + Gas: 4.7\n*   Other Liquid: 0.4\n*   RO - RO: 0.2\n\n**2. Visual Trend & Chart Analysis**\n*   The slide presents a waterfall chart illustrating the change in cargo volume from FY23 to FY24.\n*   The Y-axis represents volume, with a scale from 0.0 to 450.0.\n*   The X-axis lists the starting period (FY23), the various cargo categories contributing to the change, and the ending period (FY24).\n*   The chart begins with a bar for FY23 at a level of 339.2. It ends with a bar for FY24 at a level of 419.9.\n*   Between these two bars, floating bars represent the positive or negative contribution of each cargo category.\n*   Positive contributions (growth) are shown from: Container, Coastal Coal, Exim Coal, Coking Coal, Minerals, Crude + Gas, Other Liquid, and RO - RO.\n*   Negative contributions (decline) are shown from: Fertilizers, Agri, and Other Dry.\n*   The chart's business implication is to visually disaggregate the total growth from FY23 to FY24, highlighting which specific cargo types were the primary drivers of the increase.\n\n**3. Causal & Multi-Entity Relationships**\n*   The slide title states: \"Dry bulk and container cargo drives growth \u2013 FY24\".\n*   A bullet point explicitly states: \"Growth primarily driven by containers, minerals, crude+gas, and coal cargo\".\n*   Another bullet point states: \"Decline seen in other dry, fertilizers, and agri cargo\".\n*   The slide also notes: \"Stable volumes in liquid and RoRo cargo categories\".",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q4_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q4",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q4-Page_46"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q4_PPT_S033_C0000",
+        "original_id": "ADANIPORTS-ppt_Q4-Page_33",
+        "score": 0.7398958635110835,
+        "is_gold_hit": false,
+        "text": "### APSEZ: Operational Highlights \u2013 FY24\n\n**1. Explicit Financial Metrics & KPIs**\n*   **Fiscal Year:** FY24\n*   **Market Share (FY24):**\n    *   ~27% of the country's total cargo\n    *   ~44% of container cargo\n*   **Overall Cargo Volumes:**\n    *   Growth: 24% YoY\n    *   Total Volume: 420 MMT\n*   **Cargo Volume Growth by Type:**\n    *   Dry cargo: 29%\n    *   Container cargo: 20%\n    *   Liquid & gas: 15%\n*   **Domestic Port Performance:**\n    *   10 domestic ports recorded their highest ever cargo volumes.\n*   **APSEZ Domestic Cargo Volume Growth (Y-o-Y):** 21%\n*   **India's Cargo Volume Growth (FY24):** 7.5%\n*   **Milestones:**\n    *   Crossed 400 MMT of domestic cargo volumes in 360 days.\n    *   Mundra Port crossed the 7.4 Mn TEUs mark, which is 15% higher than its closest competitor.\n    *   Mundra Port recorded handling highest ever monthly cargo by any port in India by handling 17 MMT of cargo in Mar-24.\n*   **Mundra Port Performance (FY24):**\n    *   Cargo Volumes: 180 MMT (+16% Y-o-Y)\n*   **Forward-Looking Statement:**\n    *   Mundra is well placed to cross 200 MMT mark in FY25.\n\n**2. Visual Trend & Chart Analysis**\n*   N/A\n\n**3. Causal & Multi-Entity Relationships**\n*   Overall, cargo volumes recorded a healthy 24% YoY growth to 420 MMT, with dry cargo volumes growing by 29%, container cargo by 20% and liquid & gas by 15%.\n*   With cargo volumes of 180 MMT (+16% Y-o-Y) in FY24, Mundra, is well placed to cross 200 MMT mark in FY25.\n*   Mundra Port recorded another milestone of handling highest ever monthly cargo by any port in India by handling 17 MMT of cargo in Mar-24.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q4_PPT",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q4",
+          "document_type": "presentation",
+          "speaker": "Presentation Document",
+          "topic": "Financial & Operational Highlights",
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q4-Page_33"
+          ]
+        }
+      }
+    ],
+    "hits_in_top5": [
+      "ADANIPORTS-ppt_Q4-Page_3"
+    ],
+    "precision_at_5": 0.2,
+    "recall_at_5": 0.06666666666666667,
+    "hit_rate_at_5": 1.0,
+    "mrr_at_5": 1.0,
+    "prompt_tokens": 2848,
+    "context_tokens": 2274,
+    "output_tokens": 237,
+    "generated_answer": "Answer:\nThe significant increase in Adani Ports and SEZ's (APSEZ) share of India's total cargo and container cargo in FY24 was primarily driven by APSEZ's overall cargo volume growth of 24% year-over-year to 420 MMT, which significantly outpaced India's cargo volumes growth of 7.5% in FY24. APSEZ's domestic cargo volumes grew by 21% year-over-year.\n\nThe growth in APSEZ's cargo volumes was predominantly driven by dry bulk and container cargo. Specifically, dry cargo volumes increased by 29%, container cargo by 20%, and liquid & gas by 15%. Key contributors to the volume change from FY23 to FY24 included containers (25.8), exim coal (18.0), minerals (17.4), and coastal coal (14.7).\n\nEvidence Sufficiency:\nComplete\n\nSupporting Evidence:\nADANIPORTS_FY24_Q4_PPT_S003_C0000, ADANIPORTS_FY24_Q4_PPT_S046_C0000, ADANIPORTS_FY24_Q4_PPT_S033_C0000",
+    "ground_truth_answer": "APSEZ's domestic cargo volume growth of 21% in FY24 significantly outpaced India's national cargo volume growth of 7.5%, a key driver for its market share increase. This outperformance resulted in the company handling approximately 27% of the country's total cargo and 44% of its container cargo in FY24. The growth was broad-based, with the share of non-Mundra domestic ports in the cargo basket increasing to 56% in H1 FY24 from 54% in H1 FY23, and ten ports recording lifetime high cargo volumes during the full fiscal year. In the first half of FY24, this growth was led by containers (+18%), liquids (+21%), and dry cargo (+10%). Improved operational efficiency also played a role, as evidenced by an increase in capacity utilization to 67% in FY24 from 56% in FY23, which helped expand the domestic port EBITDA margin by approximately 150 basis points. Newly acquired assets contributed as well, with Karaikal port ramping up to a monthly cargo volume of 1 million metric tonnes in Q1 FY24. The company's market share growth is strategically driven by \"operational excellence, cargo diversification and business model transformation.\"",
+    "evidence_sufficiency": "Sufficient",
+    "faithfulness": 0.8095238095238095,
+    "answer_relevancy": 0.8796509850016658,
+    "answer_correctness": 0.49798218582707904,
+    "bertscore_f1": 0.851,
+    "bge_cosine_similarity": 0.9026
+  },
+  {
+    "question_id": "Q021",
+    "question": "What is the expected timeline and financial impact from the ongoing union negotiations at Haifa Port to address its significant manpower costs?",
+    "gold_evidence_count": 17,
+    "gold_chunk_ids": [
+      "ADANIPORTS_Q2_CHUNK_0011",
+      "ADANIPORTS_Q2_CHUNK_0027",
+      "ADANIPORTS_Q1_CHUNK_0012",
+      "ADANIPORTS_Q4_CHUNK_0141",
+      "ADANIPORTS_Q1_CHUNK_0059"
+    ],
+    "gold_slide_ids": [
+      "ADANIPORTS-ppt_Q2-Page_26",
+      "ADANIPORTS-ppt_Q1-Page_2",
+      "ADANIPORTS-ppt_Q2-Page_2",
+      "ADANIPORTS-ppt_Q4-Page_27",
+      "ADANIPORTS-ppt_Q1-Page_26",
+      "ADANIPORTS-ppt_Q4-Page_57",
+      "ADANIPORTS-ppt_Q1-Page_33",
+      "ADANIPORTS-ppt_Q2-Page_36",
+      "ADANIPORTS-ppt_Q2-Page_37",
+      "ADANIPORTS-ppt_Q4-Page_16",
+      "ADANIPORTS-ppt_Q1-Page_50",
+      "ADANIPORTS-ppt_Q2-Page_3"
+    ],
+    "retrieved_chunk_ids": [
+      "ADANIPORTS_FY24_Q1_EC_P007_C0059",
+      "ADANIPORTS_FY24_Q3_EC_P004_C0027",
+      "ADANIPORTS_FY24_Q2_EC_P007_C0066",
+      "ADANIPORTS_FY24_Q2_EC_P006_C0047",
+      "ADANIPORTS_FY24_Q2_EC_P004_C0027"
+    ],
+    "retrieved_chunks_detailed": [
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q1_EC_P007_C0059",
+        "original_id": "ADANIPORTS_Q1_CHUNK_0059",
+        "score": 0.7121036373420608,
+        "is_gold_hit": true,
+        "text": "In terms of Haifa the on boarding has been good. We are still going through some of the integration. We have appointed a new CEO over there and we have also changed the board. We are right now in the midst of negotiation with the unions to reduce some of the manpower over there to go through the VRS scheme as you know that 80% of the cost or their operating cost is manpower cost and that is reflecting in the EBITDA margin. We are confident that we will be able to settle with the union by December of this year. Once done, we will see good growth; I mean improvement in the margins from there onwards. In terms of volume, we are very happy with the volume growth. We are clocking 1 million tonne per month in Haifa, and we have gained some of the cargo which the port had lost when they were doing the divestment. So, we are very confident that by end of this financial year we would be clocking anything between 12 to 14 million tonnes of cargo in Haifa.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q1_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q1",
+          "document_type": "earnings_call",
+          "speaker": "Karan Adani",
+          "topic": "Haifa Port",
+          "original_chunk_id": "ADANIPORTS_Q1_CHUNK_0059",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q1-p7-s25",
+            "ADANIPORTS-tran_Q1-p7-s26",
+            "ADANIPORTS-tran_Q1-p7-s27",
+            "ADANIPORTS-tran_Q1-p7-s28",
+            "ADANIPORTS-tran_Q1-p7-s29",
+            "ADANIPORTS-tran_Q1-p7-8-s1",
+            "ADANIPORTS-tran_Q1-p8-s2",
+            "ADANIPORTS-tran_Q1-p8-s3",
+            "ADANIPORTS-tran_Q1-p8-s4"
+          ],
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q1-Page_33",
+            "ADANIPORTS-ppt_Q1-Page_2"
+          ]
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q3_EC_P004_C0027",
+        "original_id": "ADANIPORTS_Q3_CHUNK_0027",
+        "score": 0.6892360787597995,
+        "is_gold_hit": false,
+        "text": "My second question is on the Haifa Port. Could you give us some sense on volumes for, of course, volumes are given, but realization and the EBITDA, PAT for this particular port in the 9-month period?",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q3_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q3",
+          "document_type": "earnings_call",
+          "speaker": "Bharani Vijayakumar",
+          "topic": "Haifa Port Financials",
+          "original_chunk_id": "ADANIPORTS_Q3_CHUNK_0027",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q3-p4-s15",
+            "ADANIPORTS-tran_Q3-p4-s16"
+          ],
+          "linked_slide_ids": []
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q2_EC_P007_C0066",
+        "original_id": "ADANIPORTS_Q2_CHUNK_0066",
+        "score": 0.6819311264790573,
+        "is_gold_hit": false,
+        "text": "My first question is on the Haifa Port. I wanted to understand, what is the primary currency of the revenue of the tariffs at the Haifa Port? Is it in the local currency, which has been volatile? Or is it in U. S. dollars largely?",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q2_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q2",
+          "document_type": "earnings_call",
+          "speaker": "Nikhil",
+          "topic": "General Commentary",
+          "original_chunk_id": "ADANIPORTS_Q2_CHUNK_0066",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q2-p7-s19",
+            "ADANIPORTS-tran_Q2-p7-s20",
+            "ADANIPORTS-tran_Q2-p7-s21",
+            "ADANIPORTS-tran_Q2-p7-s22"
+          ],
+          "linked_slide_ids": []
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q2_EC_P006_C0047",
+        "original_id": "ADANIPORTS_Q2_CHUNK_0047",
+        "score": 0.6687842406388003,
+        "is_gold_hit": false,
+        "text": "And second, given that post the G20, IMEC has also been announced. So would that change Haifa's potential than what you had said probably during the acquisition of Haifa itself. So any upside potential from that? So those are my questions.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q2_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q2",
+          "document_type": "earnings_call",
+          "speaker": "Priyankar Biswas",
+          "topic": "IMEC Impact on Haifa Port Potential",
+          "original_chunk_id": "ADANIPORTS_Q2_CHUNK_0047",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q2-p6-s7",
+            "ADANIPORTS-tran_Q2-p6-s8",
+            "ADANIPORTS-tran_Q2-p6-s9",
+            "ADANIPORTS-tran_Q2-p6-s10"
+          ],
+          "linked_slide_ids": []
+        }
+      },
+      {
+        "chunk_id": "ADANIPORTS_FY24_Q2_EC_P004_C0027",
+        "original_id": "ADANIPORTS_Q2_CHUNK_0027",
+        "score": 0.6637766402983631,
+        "is_gold_hit": true,
+        "text": "So as you know that the conflict is on the southern part of Israel, and Haifa Port is on the northern part of the country. Right now, we have not seen any slowdown in traffic. We are seeing actually an increase in traffic in Haifa because the second largest port, Ashdod port, has been closed for commercial operations since the conflict. So we are seeing a lot of diversion of traffic happening into Haifa Port. And we will continue to see similar strong volumes in the coming months as well.",
+        "metadata": {
+          "doc_id": "ADANIPORTS_FY24_Q2_EC",
+          "company": "ADANIPORTS",
+          "year": "FY24",
+          "quarter": "Q2",
+          "document_type": "earnings_call",
+          "speaker": "Karan Adani",
+          "topic": "Impact of Conflict on Haifa Port Traffic",
+          "original_chunk_id": "ADANIPORTS_Q2_CHUNK_0027",
+          "source_lineage": [
+            "ADANIPORTS-tran_Q2-p4-s19",
+            "ADANIPORTS-tran_Q2-p4-s20",
+            "ADANIPORTS-tran_Q2-p4-s22",
+            "ADANIPORTS-tran_Q2-p4-s23",
+            "ADANIPORTS-tran_Q2-p4-s24"
+          ],
+          "linked_slide_ids": [
+            "ADANIPORTS-ppt_Q2-Page_37",
+            "ADANIPORTS-ppt_Q2-Page_36"
+          ]
+        }
+      }
+    ],
+    "hits_in_top5": [
+      "ADANIPORTS_Q1_CHUNK_0059",
+      "ADANIPORTS_Q2_CHUNK_0027"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 0.11764705882352941,
+    "hit_rate_at_5": 1.0,
+    "mrr_at_5": 1.0,
+    "prompt_tokens": 1315,
+    "context_tokens": 741,
+    "output_tokens": 145,
+    "generated_answer": "Answer:\nUnion negotiations at Haifa Port are underway to reduce manpower through a Voluntary Retirement Scheme (VRS). Manpower costs represent 80% of the port's operating costs and are currently impacting EBITDA margins. A settlement with the unions is anticipated by December of this year, which is expected to result in an improvement in margins from that point onwards.\n\nEvidence Sufficiency: Partial\nThe evidence provides the expected timeline for the union negotiations and the qualitative financial impact (improved margins), but it does not specify a quantitative financial impact (e.g., specific percentage increase in EBITDA margin or exact cost savings).\n\nSupporting Evidence:\nADANIPORTS_FY24_Q1_EC_P007_C0059",
+    "ground_truth_answer": "Manpower costs at Haifa Port represent 80% of its operating costs, which is reflected in its EBITDA margin. The company is currently negotiating with unions to reduce manpower through a Voluntary Retirement Scheme (VRS) and is confident of reaching a settlement by December of the current year, after which an improvement in margins is expected. While these negotiations are ongoing, the port contributed 6.3 MMT in H1 FY24 and handled around 1.1 MMT in October, with the increase in traffic attributed to cargo diversions from the closed Ashdod port.",
+    "evidence_sufficiency": "Sufficient",
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.9189921134663649,
+    "answer_correctness": 0.8350266643560916,
+    "bertscore_f1": 0.8789,
+    "bge_cosine_similarity": 0.9007
+  }
+]

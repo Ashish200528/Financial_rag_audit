@@ -1,0 +1,45 @@
+architecture,metric,value,n,source,recomputed,confidence,notes
+VectorRAG,Precision@5,0.247,115,evaluation_results_vectorrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+VectorRAG,Recall@5,0.1051,115,evaluation_results_vectorrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+VectorRAG,Hit_Rate@5,0.687,115,evaluation_results_vectorrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+VectorRAG,MRR@5,0.5075,115,evaluation_results_vectorrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+VectorRAG,Faithfulness,0.8532,115,evaluation_results_vectorrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+VectorRAG,Answer_Relevancy,0.4292,115,evaluation_results_vectorrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+VectorRAG,Answer_Correctness,0.4879,115,evaluation_results_vectorrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+VectorRAG,BERTScore_F1,0.8528,115,evaluation_results_vectorrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+VectorRAG,BGE_Cosine_Similarity,0.8113,115,evaluation_results_vectorrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+VectorRAG,Standardized_Retrieval_Latency_Sec,0.3502,115,evaluation_results_vectorrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+VectorRAG,Mean_Prompt_Tokens,656.9,115,evaluation_results_vectorrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+LightRAG,Precision@5,0.1148,115,evaluation_results_lightrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+LightRAG,Recall@5,0.0583,115,evaluation_results_lightrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+LightRAG,Hit_Rate@5,0.487,115,evaluation_results_lightrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+LightRAG,MRR@5,0.2743,115,evaluation_results_lightrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+LightRAG,Faithfulness,0.8579,115,evaluation_results_lightrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+LightRAG,Answer_Relevancy,0.588,115,evaluation_results_lightrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+LightRAG,Answer_Correctness,0.5263,115,evaluation_results_lightrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+LightRAG,BERTScore_F1,0.8614,115,evaluation_results_lightrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+LightRAG,BGE_Cosine_Similarity,0.8414,115,evaluation_results_lightrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+LightRAG,Standardized_Retrieval_Latency_Sec,0.4285,115,evaluation_results_lightrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+LightRAG,Mean_Prompt_Tokens,15038.5,115,evaluation_results_lightrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+Deterministic KG-RAG,Precision@5,0.1322,115,evaluation_results_deterministickgrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+Deterministic KG-RAG,Recall@5,0.0395,115,evaluation_results_deterministickgrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+Deterministic KG-RAG,Hit_Rate@5,0.3391,115,evaluation_results_deterministickgrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+Deterministic KG-RAG,MRR@5,0.153,115,evaluation_results_deterministickgrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+Deterministic KG-RAG,Faithfulness,0.8868,115,evaluation_results_deterministickgrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+Deterministic KG-RAG,Answer_Relevancy,0.4621,115,evaluation_results_deterministickgrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+Deterministic KG-RAG,Answer_Correctness,0.448,115,evaluation_results_deterministickgrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+Deterministic KG-RAG,BERTScore_F1,0.8816,115,evaluation_results_deterministickgrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+Deterministic KG-RAG,BGE_Cosine_Similarity,0.8145,115,evaluation_results_deterministickgrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+Deterministic KG-RAG,Standardized_Retrieval_Latency_Sec,0.1842,115,evaluation_results_deterministickgrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+Deterministic KG-RAG,Mean_Prompt_Tokens,626.0,115,evaluation_results_deterministickgrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+Financial HyperGraphRAG,Precision@5,0.1243,115,evaluation_results_financialhypergraphrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+Financial HyperGraphRAG,Recall@5,0.1536,115,evaluation_results_financialhypergraphrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+Financial HyperGraphRAG,Hit_Rate@5,0.6957,115,evaluation_results_financialhypergraphrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+Financial HyperGraphRAG,MRR@5,0.4002,115,evaluation_results_financialhypergraphrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+Financial HyperGraphRAG,Faithfulness,0.8843,115,evaluation_results_financialhypergraphrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+Financial HyperGraphRAG,Answer_Relevancy,0.3954,115,evaluation_results_financialhypergraphrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+Financial HyperGraphRAG,Answer_Correctness,0.4915,115,evaluation_results_financialhypergraphrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+Financial HyperGraphRAG,BERTScore_F1,0.8862,115,evaluation_results_financialhypergraphrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+Financial HyperGraphRAG,BGE_Cosine_Similarity,0.8172,115,evaluation_results_financialhypergraphrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+Financial HyperGraphRAG,Standardized_Retrieval_Latency_Sec,0.4573,115,evaluation_results_financialhypergraphrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions
+Financial HyperGraphRAG,Mean_Prompt_Tokens,4989.8,115,evaluation_results_financialhypergraphrag.jsonl,True,HIGH,Independently verified from raw per-question execution logs across 115 benchmark questions

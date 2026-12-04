@@ -1,0 +1,92 @@
+[
+  {
+    "event_id": "RAW_EVENT_000051",
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P007_C0057",
+    "source_type": "transcript",
+    "event_title": "Colombo Phase One Commissioning Expectation",
+    "description": "Phase one of the Colombo project is expected to be commissioned by December of 2024.",
+    "financial_attributes": [],
+    "audit_issue": "Description contains numerical/financial claims, but financial_attributes array was extracted as empty (under-extraction)."
+  },
+  {
+    "event_id": "RAW_EVENT_000054",
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P007_C0058",
+    "source_type": "transcript",
+    "event_title": "Vizhinjam Project Milestones and Commissioning Timeline",
+    "description": "The first lot of cranes for the Vizhinjam project is expected in October of this year, and commissioning of phase one is expected by March of 2024.",
+    "financial_attributes": [],
+    "audit_issue": "Description contains numerical/financial claims, but financial_attributes array was extracted as empty (under-extraction)."
+  },
+  {
+    "event_id": "RAW_EVENT_000061",
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P008_C0064",
+    "source_type": "transcript",
+    "event_title": "Inquiry on Continuation of Adani Ports Tender Offer Plan",
+    "description": "An inquiry was made regarding the company's plan to continue tender offers for Adani Ports every three months, leading up to maturity next July, following an initial announcement in April. The question highlights that no incremental announcements have been made through July 2023.",
+    "financial_attributes": [],
+    "audit_issue": "Description contains numerical/financial claims, but financial_attributes array was extracted as empty (under-extraction)."
+  },
+  {
+    "event_id": "RAW_EVENT_000068",
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P009_C0076",
+    "source_type": "transcript",
+    "event_title": "Order for 24 trains for container business",
+    "description": "The company has ordered 24 trains for its container business.",
+    "financial_attributes": [],
+    "audit_issue": "Description contains numerical/financial claims, but financial_attributes array was extracted as empty (under-extraction)."
+  },
+  {
+    "event_id": "RAW_EVENT_000095",
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P011_C0099",
+    "source_type": "transcript",
+    "event_title": "Inquiry on Mix Impact on Q1 Realizations",
+    "description": "An inquiry was made regarding whether the decline in Q1 realizations is purely because of the mix.",
+    "financial_attributes": [],
+    "audit_issue": "Description contains numerical/financial claims, but financial_attributes array was extracted as empty (under-extraction)."
+  },
+  {
+    "event_id": "RAW_EVENT_000109",
+    "chunk_id": "ADANIPORTS_FY24_Q1_EC_P012_C0111",
+    "source_type": "transcript",
+    "event_title": "Concessions renewal opportunity between FY2028 and FY2030",
+    "description": "Between FY2028 and FY2030, many concessions will come up for renewal, which will provide an opportunity for growth.",
+    "financial_attributes": [],
+    "audit_issue": "Description contains numerical/financial claims, but financial_attributes array was extracted as empty (under-extraction)."
+  },
+  {
+    "event_id": "RAW_EVENT_000154",
+    "chunk_id": "ADANIPORTS_FY24_Q2_EC_P003_C0012",
+    "source_type": "transcript",
+    "event_title": "Commissioning of Loni ICD",
+    "description": "The Loni ICD was commissioned, taking the total count of MMLPs to 10.",
+    "financial_attributes": [],
+    "audit_issue": "Description contains numerical/financial claims, but financial_attributes array was extracted as empty (under-extraction)."
+  },
+  {
+    "event_id": "RAW_EVENT_000156",
+    "chunk_id": "ADANIPORTS_FY24_Q2_EC_P003_C0012",
+    "source_type": "transcript",
+    "event_title": "Addition of 11 rakes to fleet",
+    "description": "11 rakes were added to the existing fleet, taking the total count of rakes to 104 as of September end.",
+    "financial_attributes": [],
+    "audit_issue": "Description contains numerical/financial claims, but financial_attributes array was extracted as empty (under-extraction)."
+  },
+  {
+    "event_id": "RAW_EVENT_000165",
+    "chunk_id": "ADANIPORTS_FY24_Q2_EC_P003_C0018",
+    "source_type": "transcript",
+    "event_title": "Colombo Port Phase 1 Operationalization Target",
+    "description": "Commissioning and operationalizing of Phase 1 of the Colombo port is expected by December of 2024.",
+    "financial_attributes": [],
+    "audit_issue": "Description contains numerical/financial claims, but financial_attributes array was extracted as empty (under-extraction)."
+  },
+  {
+    "event_id": "RAW_EVENT_000168",
+    "chunk_id": "ADANIPORTS_FY24_Q2_EC_P004_C0019",
+    "source_type": "transcript",
+    "event_title": "Update on West Bengal Tajpur Port Project",
+    "description": "The company is awaiting the Letter of Award (LOA) for the West Bengal Tajpur port project, having already received the Letter of Intent. Once the LOA is obtained, construction is expected to begin 18 to 24 months later, following environmental clearance (EC) and groundwork.",
+    "financial_attributes": [],
+    "audit_issue": "Description contains numerical/financial claims, but financial_attributes array was extracted as empty (under-extraction)."
+  }
+]

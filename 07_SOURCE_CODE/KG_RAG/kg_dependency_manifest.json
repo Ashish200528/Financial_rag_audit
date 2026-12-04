@@ -1,0 +1,9 @@
+[
+  {
+    "file": "RAG\\Hypergraph\\KG_RAG\\KG_RAG_Evaluation.ipynb",
+    "description": "KG-RAG Benchmark Execution Notebook",
+    "sha256": "c51efcd27ae25595b4be7b95188116000144d13cfc65c0d3ea7deaf0fc9ffe27",
+    "size_bytes": 66011,
+    "status": "FINAL"
+  }
+]

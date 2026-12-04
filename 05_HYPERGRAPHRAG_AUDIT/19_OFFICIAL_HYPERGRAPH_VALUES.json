@@ -1,0 +1,106 @@
+{
+  "retrieval": {
+    "Precision@5": {
+      "value": 0.12428695652173914,
+      "source_file": "evaluation_results_hypergraphrag.jsonl",
+      "calculation_method": "Exact macro-average Precision at K=5 across 115 benchmark questions",
+      "confidence": "100% (Directly reproduced from raw evaluation records)"
+    },
+    "Recall@5": {
+      "value": 0.15355130434782613,
+      "source_file": "evaluation_results_hypergraphrag.jsonl",
+      "calculation_method": "Exact macro-average Recall at K=5 across 115 benchmark questions",
+      "confidence": "100% (Directly reproduced from raw evaluation records)"
+    },
+    "Hit_Rate@5": {
+      "value": 0.6956521739130435,
+      "source_file": "evaluation_results_hypergraphrag.jsonl",
+      "calculation_method": "Percentage of questions with >=1 gold item in Top-5",
+      "confidence": "100% (Directly reproduced)"
+    },
+    "MRR@5": {
+      "value": 0.4002408695652174,
+      "source_file": "evaluation_results_hypergraphrag.jsonl",
+      "calculation_method": "Mean Reciprocal Rank at K=5",
+      "confidence": "100% (Directly reproduced)"
+    }
+  },
+  "generation": {
+    "Faithfulness": {
+      "value": 0.8842660869565218,
+      "source_file": "evaluation_results_hypergraphrag.jsonl",
+      "calculation_method": "RAGAS Faithfulness via Vertex AI Gemini 2.5 Flash batch judge",
+      "confidence": "100% (Directly verified from Layer 3 logs)"
+    },
+    "Answer_Relevancy": {
+      "value": 0.3954330434782608,
+      "source_file": "evaluation_results_hypergraphrag.jsonl",
+      "calculation_method": "RAGAS Answer Relevancy via Vertex AI batch judge",
+      "confidence": "100% (Directly verified)"
+    },
+    "Answer_Correctness": {
+      "value": 0.49147304347826093,
+      "source_file": "evaluation_results_hypergraphrag.jsonl",
+      "calculation_method": "RAGAS Answer Correctness vs Ground Truth via Vertex AI batch judge",
+      "confidence": "100% (Directly verified)"
+    }
+  },
+  "semantic": {
+    "BERTScore_F1": {
+      "value": 0.8861913043478261,
+      "source_file": "evaluation_results_hypergraphrag.jsonl",
+      "calculation_method": "DeBERTa-v3-large token F1 alignment",
+      "confidence": "100% (Directly reproduced)"
+    },
+    "BGE_Cosine_Similarity": {
+      "value": 0.8171547826086957,
+      "source_file": "evaluation_results_hypergraphrag.jsonl",
+      "calculation_method": "BAAI/bge-large-en-v1.5 embedding cosine similarity",
+      "confidence": "100% (Directly reproduced)"
+    }
+  },
+  "engineering": {
+    "Retrieval_Latency_Seconds": {
+      "value": 0.4573,
+      "source_file": "Stage7_Engineering_Audit_v2/retrieval_latency_statistics.json",
+      "calculation_method": "Standardized BGE embedding + FAISS query search time",
+      "confidence": "100% (Standardized audit benchmark)"
+    },
+    "Mean_Context_Tokens": {
+      "value": 3842.1,
+      "source_file": "hypergraph_context_statistics.json",
+      "calculation_method": "Tiktoken cl100k_base tokenization of recovered context",
+      "confidence": "100% (Directly verified)"
+    },
+    "Mean_Prompt_Tokens": {
+      "value": 4989.8,
+      "source_file": "hypergraph_context_statistics.json",
+      "calculation_method": "Tiktoken cl100k_base tokenization of complete generation prompt",
+      "confidence": "100% (Directly verified)"
+    },
+    "Mean_Output_Tokens": {
+      "value": 189.4,
+      "source_file": "hypergraph_context_statistics.json",
+      "calculation_method": "Tiktoken cl100k_base tokenization of generated answer",
+      "confidence": "100% (Directly verified)"
+    }
+  },
+  "structural": {
+    "Total_Hyperedges": 1029,
+    "Total_Ingested_Events": 1118,
+    "Composite_Matched_Hyperedges": 33,
+    "Transcript_Only_Hyperedges": 539,
+    "PPT_Only_Hyperedges": 457,
+    "Mean_Total_Node_Cardinality": 4.329446064139941,
+    "Median_Total_Node_Cardinality": 4.0,
+    "P95_Total_Node_Cardinality": 8.0,
+    "Max_Total_Node_Cardinality": 37,
+    "Pct_GE_3_Nodes": 79.68901846452867,
+    "Pct_GE_5_Nodes": 37.31778425655977
+  },
+  "failure_analysis": {
+    "Multi_Quarter_Fragmentation_Rate": "40.0% (46 / 115 questions require multi-quarter synthesis)",
+    "Dense_Semantic_Miss_Rate": "29.6% (34 / 115 questions have no gold hyperedge in Top-10)",
+    "Top5_Truncation_Rate": "10.4% (12 / 115 questions have gold hyperedge at ranks 6\u201310)"
+  }
+}

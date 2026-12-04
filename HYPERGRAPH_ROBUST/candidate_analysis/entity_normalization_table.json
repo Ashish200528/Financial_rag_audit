@@ -1,0 +1,1932 @@
+{
+ "normalization_applied": "Tier0 + company alias map (adani ports/APSEZ/full legal name -> apsez)",
+ "company_alias_map": {
+  "adani ports": "apsez",
+  "adani ports and sez": "apsez",
+  "adani ports & special economic zone ltd": "apsez",
+  "adani ports & special economic zone limited": "apsez",
+  "adani ports and special economic zone limited": "apsez",
+  "adani ports and special economic zone": "apsez",
+  "apsez": "apsez",
+  "ports business": "ports business"
+ },
+ "canonical_entities": {
+  "a party": {
+   "raw_variants": {
+    "a party": 2
+   },
+   "total_occurrences": 2
+  },
+  "a port": {
+   "raw_variants": {
+    "A port": 1
+   },
+   "total_occurrences": 1
+  },
+  "aall segment": {
+   "raw_variants": {
+    "AALL segment": 1
+   },
+   "total_occurrences": 1
+  },
+  "acc limited": {
+   "raw_variants": {
+    "ACC Limited": 1
+   },
+   "total_occurrences": 1
+  },
+  "acmtpl (ct-4)": {
+   "raw_variants": {
+    "ACMTPL (CT-4)": 3
+   },
+   "total_occurrences": 3
+  },
+  "adani cement": {
+   "raw_variants": {
+    "Adani Cement": 1
+   },
+   "total_occurrences": 1
+  },
+  "adani cma mundra terminal pvt ltd": {
+   "raw_variants": {
+    "Adani CMA Mundra Terminal Pvt Ltd": 1
+   },
+   "total_occurrences": 1
+  },
+  "adani energy solutions": {
+   "raw_variants": {
+    "Adani Energy Solutions": 1
+   },
+   "total_occurrences": 1
+  },
+  "adani green": {
+   "raw_variants": {
+    "Adani Green": 1
+   },
+   "total_occurrences": 1
+  },
+  "adani international container terminal pvt ltd": {
+   "raw_variants": {
+    "Adani International Container Terminal Pvt Ltd": 1
+   },
+   "total_occurrences": 1
+  },
+  "adani logistics": {
+   "raw_variants": {
+    "Adani Logistics": 3
+   },
+   "total_occurrences": 3
+  },
+  "adani logistics limited": {
+   "raw_variants": {
+    "Adani Logistics Limited": 8
+   },
+   "total_occurrences": 8
+  },
+  "adani port": {
+   "raw_variants": {
+    "Adani Port": 4
+   },
+   "total_occurrences": 4
+  },
+  "adani portfolio": {
+   "raw_variants": {
+    "Adani portfolio": 1,
+    "Adani Portfolio": 6
+   },
+   "total_occurrences": 7
+  },
+  "adani portfolio companies": {
+   "raw_variants": {
+    "Adani Portfolio companies": 2
+   },
+   "total_occurrences": 2
+  },
+  "adani ports and logistics": {
+   "raw_variants": {
+    "Adani Ports and Logistics": 5
+   },
+   "total_occurrences": 5
+  },
+  "adani ports and special economic zone ltd": {
+   "raw_variants": {
+    "Adani Ports and Special Economic Zone Ltd.": 1,
+    "Adani Ports and Special Economic Zone Ltd": 1
+   },
+   "total_occurrences": 2
+  },
+  "adani renewables": {
+   "raw_variants": {
+    "Adani Renewables": 2
+   },
+   "total_occurrences": 2
+  },
+  "adaniconnex": {
+   "raw_variants": {
+    "AdaniConneX": 1
+   },
+   "total_occurrences": 1
+  },
+  "ael": {
+   "raw_variants": {
+    "AEL": 1
+   },
+   "total_occurrences": 1
+  },
+  "agri silo business": {
+   "raw_variants": {
+    "agri silo business": 1
+   },
+   "total_occurrences": 1
+  },
+  "agri silos": {
+   "raw_variants": {
+    "agri silos": 1
+   },
+   "total_occurrences": 1
+  },
+  "agri-logistics": {
+   "raw_variants": {
+    "agri-logistics": 1
+   },
+   "total_occurrences": 1
+  },
+  "ahmedabad": {
+   "raw_variants": {
+    "Ahmedabad": 1
+   },
+   "total_occurrences": 1
+  },
+  "aictpl": {
+   "raw_variants": {
+    "AICTPL": 3
+   },
+   "total_occurrences": 3
+  },
+  "aictpl (ct-3)": {
+   "raw_variants": {
+    "AICTPL (CT-3)": 5
+   },
+   "total_occurrences": 5
+  },
+  "all": {
+   "raw_variants": {
+    "ALL": 1
+   },
+   "total_occurrences": 1
+  },
+  "all india": {
+   "raw_variants": {
+    "All India": 3
+   },
+   "total_occurrences": 3
+  },
+  "all india cargo": {
+   "raw_variants": {
+    "All India Cargo": 1
+   },
+   "total_occurrences": 1
+  },
+  "all india port": {
+   "raw_variants": {
+    "All India Port": 4
+   },
+   "total_occurrences": 4
+  },
+  "als": {
+   "raw_variants": {
+    "ALS": 2
+   },
+   "total_occurrences": 2
+  },
+  "ambuja cements": {
+   "raw_variants": {
+    "Ambuja Cements": 1
+   },
+   "total_occurrences": 1
+  },
+  "any port in india": {
+   "raw_variants": {
+    "any port in India": 1
+   },
+   "total_occurrences": 1
+  },
+  "apex india greenleaf award": {
+   "raw_variants": {
+    "APEX India Greenleaf Award": 2
+   },
+   "total_occurrences": 2
+  },
+  "apsez": {
+   "raw_variants": {
+    "Adani ports": 1,
+    "APSEZ": 239,
+    "Adani Ports": 5,
+    "Adani Ports & Special Economic Zone Ltd": 15
+   },
+   "total_occurrences": 260
+  },
+  "apsez consolidated": {
+   "raw_variants": {
+    "APSEZ Consolidated": 5
+   },
+   "total_occurrences": 5
+  },
+  "apsez india": {
+   "raw_variants": {
+    "APSEZ India": 3
+   },
+   "total_occurrences": 3
+  },
+  "apsez terminals": {
+   "raw_variants": {
+    "APSEZ terminals": 2,
+    "APSEZ Terminals": 2
+   },
+   "total_occurrences": 4
+  },
+  "apsez: krishnapatnam port": {
+   "raw_variants": {
+    "APSEZ: Krishnapatnam port": 1
+   },
+   "total_occurrences": 1
+  },
+  "apsezl": {
+   "raw_variants": {
+    "APSEZL": 1
+   },
+   "total_occurrences": 1
+  },
+  "apsz": {
+   "raw_variants": {
+    "APSZ": 1
+   },
+   "total_occurrences": 1
+  },
+  "ashdod port": {
+   "raw_variants": {
+    "Ashdod port": 2
+   },
+   "total_occurrences": 2
+  },
+  "atgl": {
+   "raw_variants": {
+    "ATGL": 1
+   },
+   "total_occurrences": 1
+  },
+  "automotive industries": {
+   "raw_variants": {
+    "automotive industries": 1
+   },
+   "total_occurrences": 1
+  },
+  "automotive industry": {
+   "raw_variants": {
+    "automotive industry": 1
+   },
+   "total_occurrences": 1
+  },
+  "birmingham": {
+   "raw_variants": {
+    "Birmingham": 1
+   },
+   "total_occurrences": 1
+  },
+  "bse limited": {
+   "raw_variants": {
+    "BSE Limited": 1
+   },
+   "total_occurrences": 1
+  },
+  "bulk logistics": {
+   "raw_variants": {
+    "bulk logistics": 1
+   },
+   "total_occurrences": 1
+  },
+  "care ratings": {
+   "raw_variants": {
+    "CARE ratings": 1
+   },
+   "total_occurrences": 1
+  },
+  "central government": {
+   "raw_variants": {
+    "central government": 1
+   },
+   "total_occurrences": 1
+  },
+  "china": {
+   "raw_variants": {
+    "China": 1
+   },
+   "total_occurrences": 1
+  },
+  "cma cgm figaro": {
+   "raw_variants": {
+    "CMA CGM Figaro": 1
+   },
+   "total_occurrences": 1
+  },
+  "cma-cgm": {
+   "raw_variants": {
+    "CMA-CGM": 4
+   },
+   "total_occurrences": 4
+  },
+  "coal": {
+   "raw_variants": {
+    "coal": 1
+   },
+   "total_occurrences": 1
+  },
+  "coal india": {
+   "raw_variants": {
+    "Coal India": 3
+   },
+   "total_occurrences": 3
+  },
+  "coastal segment": {
+   "raw_variants": {
+    "COASTAL segment": 1
+   },
+   "total_occurrences": 1
+  },
+  "colombo": {
+   "raw_variants": {
+    "Colombo": 3
+   },
+   "total_occurrences": 3
+  },
+  "colombo jv": {
+   "raw_variants": {
+    "Colombo JV": 1
+   },
+   "total_occurrences": 1
+  },
+  "colombo port": {
+   "raw_variants": {
+    "Colombo port": 3
+   },
+   "total_occurrences": 3
+  },
+  "colombo port project": {
+   "raw_variants": {
+    "Colombo port project": 1
+   },
+   "total_occurrences": 1
+  },
+  "colombo ports": {
+   "raw_variants": {
+    "Colombo ports": 1
+   },
+   "total_occurrences": 1
+  },
+  "colombo project": {
+   "raw_variants": {
+    "Colombo project": 1
+   },
+   "total_occurrences": 1
+  },
+  "colombo terminal": {
+   "raw_variants": {
+    "Colombo terminal": 5
+   },
+   "total_occurrences": 5
+  },
+  "colombo west international terminal (pvt) ltd": {
+   "raw_variants": {
+    "Colombo West International Terminal (Pvt) Ltd": 1
+   },
+   "total_occurrences": 1
+  },
+  "company": {
+   "raw_variants": {
+    "company": 33,
+    "Company": 9
+   },
+   "total_occurrences": 42
+  },
+  "company's container business": {
+   "raw_variants": {
+    "company's container business": 1
+   },
+   "total_occurrences": 1
+  },
+  "company's icds": {
+   "raw_variants": {
+    "company's ICDs": 1
+   },
+   "total_occurrences": 1
+  },
+  "company's ports": {
+   "raw_variants": {
+    "company's ports": 1
+   },
+   "total_occurrences": 1
+  },
+  "competitors": {
+   "raw_variants": {
+    "competitors": 1
+   },
+   "total_occurrences": 1
+  },
+  "concerned government": {
+   "raw_variants": {
+    "concerned government": 1
+   },
+   "total_occurrences": 1
+  },
+  "concor": {
+   "raw_variants": {
+    "CONCOR": 2
+   },
+   "total_occurrences": 2
+  },
+  "container": {
+   "raw_variants": {
+    "container": 1
+   },
+   "total_occurrences": 1
+  },
+  "container business": {
+   "raw_variants": {
+    "container business": 1
+   },
+   "total_occurrences": 1
+  },
+  "container logistics": {
+   "raw_variants": {
+    "container logistics": 1
+   },
+   "total_occurrences": 1
+  },
+  "control and command center": {
+   "raw_variants": {
+    "Control and Command Center": 1
+   },
+   "total_occurrences": 1
+  },
+  "country": {
+   "raw_variants": {
+    "country": 5
+   },
+   "total_occurrences": 5
+  },
+  "ct-3": {
+   "raw_variants": {
+    "CT-3": 1
+   },
+   "total_occurrences": 1
+  },
+  "ct-3, mundra": {
+   "raw_variants": {
+    "CT-3, Mundra": 1
+   },
+   "total_occurrences": 1
+  },
+  "ct2 container terminal": {
+   "raw_variants": {
+    "CT2 Container Terminal": 1,
+    "CT2 container terminal": 1
+   },
+   "total_occurrences": 2
+  },
+  "ct3": {
+   "raw_variants": {
+    "CT3": 1
+   },
+   "total_occurrences": 1
+  },
+  "ct3 terminal": {
+   "raw_variants": {
+    "CT3 terminal": 1
+   },
+   "total_occurrences": 1
+  },
+  "customers": {
+   "raw_variants": {
+    "customers": 1
+   },
+   "total_occurrences": 1
+  },
+  "cwc": {
+   "raw_variants": {
+    "CWC": 1
+   },
+   "total_occurrences": 1
+  },
+  "dadri concor": {
+   "raw_variants": {
+    "Dadri CONCOR": 1
+   },
+   "total_occurrences": 1
+  },
+  "dadri icd": {
+   "raw_variants": {
+    "Dadri ICD": 2
+   },
+   "total_occurrences": 2
+  },
+  "dahej": {
+   "raw_variants": {
+    "Dahej": 2
+   },
+   "total_occurrences": 2
+  },
+  "dahej port": {
+   "raw_variants": {
+    "Dahej port": 3,
+    "Dahej Port": 11
+   },
+   "total_occurrences": 14
+  },
+  "dahej terminal": {
+   "raw_variants": {
+    "Dahej terminal": 1
+   },
+   "total_occurrences": 1
+  },
+  "damra": {
+   "raw_variants": {
+    "Damra": 2
+   },
+   "total_occurrences": 2
+  },
+  "darbangha agrisilos": {
+   "raw_variants": {
+    "Darbangha Agrisilos": 1
+   },
+   "total_occurrences": 1
+  },
+  "darbhanga": {
+   "raw_variants": {
+    "Darbhanga": 1
+   },
+   "total_occurrences": 1
+  },
+  "dedicated freight corridor (dfc)": {
+   "raw_variants": {
+    "Dedicated Freight Corridor (DFC)": 1
+   },
+   "total_occurrences": 1
+  },
+  "dfc": {
+   "raw_variants": {
+    "DFC": 6
+   },
+   "total_occurrences": 6
+  },
+  "dhamra": {
+   "raw_variants": {
+    "Dhamra": 9
+   },
+   "total_occurrences": 9
+  },
+  "dhamra industrial zone": {
+   "raw_variants": {
+    "Dhamra Industrial Zone": 2
+   },
+   "total_occurrences": 2
+  },
+  "dhamra lng": {
+   "raw_variants": {
+    "Dhamra LNG": 3
+   },
+   "total_occurrences": 3
+  },
+  "dhamra lng terminal pvt ltd": {
+   "raw_variants": {
+    "Dhamra LNG Terminal Pvt Ltd": 1
+   },
+   "total_occurrences": 1
+  },
+  "dhamra port": {
+   "raw_variants": {
+    "Dhamra Port": 6,
+    "Dhamra port": 13
+   },
+   "total_occurrences": 19
+  },
+  "dighi": {
+   "raw_variants": {
+    "Dighi": 10
+   },
+   "total_occurrences": 10
+  },
+  "dighi port": {
+   "raw_variants": {
+    "Dighi port": 2,
+    "Dighi Port": 5
+   },
+   "total_occurrences": 7
+  },
+  "dighi project": {
+   "raw_variants": {
+    "Dighi project": 1
+   },
+   "total_occurrences": 1
+  },
+  "distribution business": {
+   "raw_variants": {
+    "distribution business": 1
+   },
+   "total_occurrences": 1
+  },
+  "domestic peer group": {
+   "raw_variants": {
+    "domestic peer group": 1
+   },
+   "total_occurrences": 1
+  },
+  "domestic ports": {
+   "raw_variants": {
+    "Domestic ports": 1,
+    "Domestic Ports": 2,
+    "domestic ports": 1
+   },
+   "total_occurrences": 4
+  },
+  "dow jones sustainability indexes": {
+   "raw_variants": {
+    "Dow Jones Sustainability Indexes": 6
+   },
+   "total_occurrences": 6
+  },
+  "dp world": {
+   "raw_variants": {
+    "DP World": 1
+   },
+   "total_occurrences": 1
+  },
+  "east coast": {
+   "raw_variants": {
+    "East Coast": 2
+   },
+   "total_occurrences": 2
+  },
+  "edgeconnex": {
+   "raw_variants": {
+    "EdgeConnex": 1
+   },
+   "total_occurrences": 1
+  },
+  "ennore": {
+   "raw_variants": {
+    "Ennore": 2
+   },
+   "total_occurrences": 2
+  },
+  "ennore container terminal": {
+   "raw_variants": {
+    "Ennore Container Terminal": 8
+   },
+   "total_occurrences": 8
+  },
+  "ennore container terminal pvt ltd": {
+   "raw_variants": {
+    "Ennore Container Terminal Pvt Ltd": 1
+   },
+   "total_occurrences": 1
+  },
+  "ennore terminal": {
+   "raw_variants": {
+    "Ennore terminal": 1
+   },
+   "total_occurrences": 1
+  },
+  "europe": {
+   "raw_variants": {
+    "Europe": 1
+   },
+   "total_occurrences": 1
+  },
+  "exceed green future environment, hr & csr awards & conference": {
+   "raw_variants": {
+    "Exceed Green Future Environment, HR & CSR Awards & Conference": 2
+   },
+   "total_occurrences": 2
+  },
+  "exim business": {
+   "raw_variants": {
+    "EXIM business": 1
+   },
+   "total_occurrences": 1
+  },
+  "exim segment": {
+   "raw_variants": {
+    "EXIM segment": 1
+   },
+   "total_occurrences": 1
+  },
+  "fertilizers and agri cargo": {
+   "raw_variants": {
+    "fertilizers and agri cargo": 1
+   },
+   "total_occurrences": 1
+  },
+  "gadot group": {
+   "raw_variants": {
+    "Gadot Group": 1
+   },
+   "total_occurrences": 1
+  },
+  "gangavaram": {
+   "raw_variants": {
+    "Gangavaram": 5
+   },
+   "total_occurrences": 5
+  },
+  "gangavaram port": {
+   "raw_variants": {
+    "Gangavaram Port": 6,
+    "Gangavaram port": 17
+   },
+   "total_occurrences": 23
+  },
+  "goa terminal": {
+   "raw_variants": {
+    "Goa terminal": 4
+   },
+   "total_occurrences": 4
+  },
+  "goa terminals": {
+   "raw_variants": {
+    "Goa terminals": 1
+   },
+   "total_occurrences": 1
+  },
+  "gopalpur": {
+   "raw_variants": {
+    "Gopalpur": 3
+   },
+   "total_occurrences": 3
+  },
+  "gopalpur port": {
+   "raw_variants": {
+    "Gopalpur Port": 1
+   },
+   "total_occurrences": 1
+  },
+  "government": {
+   "raw_variants": {
+    "government": 2
+   },
+   "total_occurrences": 2
+  },
+  "government of orissa": {
+   "raw_variants": {
+    "government of Orissa": 1
+   },
+   "total_occurrences": 1
+  },
+  "gpwis": {
+   "raw_variants": {
+    "GPWIS": 3
+   },
+   "total_occurrences": 3
+  },
+  "gpwis business": {
+   "raw_variants": {
+    "GPWIS business": 1
+   },
+   "total_occurrences": 1
+  },
+  "group": {
+   "raw_variants": {
+    "Group": 1,
+    "group": 1
+   },
+   "total_occurrences": 2
+  },
+  "gujarat": {
+   "raw_variants": {
+    "Gujarat": 1
+   },
+   "total_occurrences": 1
+  },
+  "gujarat government": {
+   "raw_variants": {
+    "Gujarat government": 1
+   },
+   "total_occurrences": 1
+  },
+  "haifa": {
+   "raw_variants": {
+    "Haifa": 21
+   },
+   "total_occurrences": 21
+  },
+  "haifa assets": {
+   "raw_variants": {
+    "Haifa assets": 1
+   },
+   "total_occurrences": 1
+  },
+  "haifa port": {
+   "raw_variants": {
+    "Haifa port": 2,
+    "Haifa Port": 6
+   },
+   "total_occurrences": 8
+  },
+  "haifa port company": {
+   "raw_variants": {
+    "Haifa Port Company": 1
+   },
+   "total_occurrences": 1
+  },
+  "harbour services segment": {
+   "raw_variants": {
+    "Harbour Services segment": 1
+   },
+   "total_occurrences": 1
+  },
+  "haryana": {
+   "raw_variants": {
+    "Haryana": 1
+   },
+   "total_occurrences": 1
+  },
+  "hazira": {
+   "raw_variants": {
+    "Hazira": 5
+   },
+   "total_occurrences": 5
+  },
+  "hazira port": {
+   "raw_variants": {
+    "Hazira port": 15,
+    "Hazira Port": 2
+   },
+   "total_occurrences": 17
+  },
+  "hazira-dahej combination": {
+   "raw_variants": {
+    "Hazira-Dahej combination": 1
+   },
+   "total_occurrences": 1
+  },
+  "iavl": {
+   "raw_variants": {
+    "IAVL": 1
+   },
+   "total_occurrences": 1
+  },
+  "ib valley": {
+   "raw_variants": {
+    "IB Valley": 1
+   },
+   "total_occurrences": 1
+  },
+  "icd": {
+   "raw_variants": {
+    "ICD": 3
+   },
+   "total_occurrences": 3
+  },
+  "icd in virochannager": {
+   "raw_variants": {
+    "ICD in Virochannager": 1
+   },
+   "total_occurrences": 1
+  },
+  "icd loni": {
+   "raw_variants": {
+    "ICD Loni": 1
+   },
+   "total_occurrences": 1
+  },
+  "icra": {
+   "raw_variants": {
+    "ICRA": 1
+   },
+   "total_occurrences": 1
+  },
+  "imec (india-middle east-europe economic corridor)": {
+   "raw_variants": {
+    "IMEC (India-Middle East-Europe Economic Corridor)": 1
+   },
+   "total_occurrences": 1
+  },
+  "india": {
+   "raw_variants": {
+    "India": 24
+   },
+   "total_occurrences": 24
+  },
+  "india market": {
+   "raw_variants": {
+    "India market": 1
+   },
+   "total_occurrences": 1
+  },
+  "india portfolio": {
+   "raw_variants": {
+    "India portfolio": 2
+   },
+   "total_occurrences": 2
+  },
+  "india's port sector": {
+   "raw_variants": {
+    "India's port sector": 1
+   },
+   "total_occurrences": 1
+  },
+  "indian companies": {
+   "raw_variants": {
+    "Indian companies": 2
+   },
+   "total_occurrences": 2
+  },
+  "indian major ports": {
+   "raw_variants": {
+    "Indian major ports": 1
+   },
+   "total_occurrences": 1
+  },
+  "indian oil adani ventures ltd": {
+   "raw_variants": {
+    "Indian Oil Adani Ventures Ltd": 1
+   },
+   "total_occurrences": 1
+  },
+  "indian port": {
+   "raw_variants": {
+    "Indian port": 1
+   },
+   "total_occurrences": 1
+  },
+  "indian ports": {
+   "raw_variants": {
+    "Indian ports": 4
+   },
+   "total_occurrences": 4
+  },
+  "indianoil": {
+   "raw_variants": {
+    "IndianOil": 1
+   },
+   "total_occurrences": 1
+  },
+  "industry": {
+   "raw_variants": {
+    "industry": 1
+   },
+   "total_occurrences": 1
+  },
+  "inline logistics": {
+   "raw_variants": {
+    "inline logistics": 1
+   },
+   "total_occurrences": 1
+  },
+  "integrated transport utility platform (itup)": {
+   "raw_variants": {
+    "Integrated Transport Utility Platform (ITUP)": 1
+   },
+   "total_occurrences": 1
+  },
+  "intermediaries": {
+   "raw_variants": {
+    "intermediaries": 1
+   },
+   "total_occurrences": 1
+  },
+  "international operations": {
+   "raw_variants": {
+    "international operations": 1
+   },
+   "total_occurrences": 1
+  },
+  "iocl": {
+   "raw_variants": {
+    "IOCL": 1
+   },
+   "total_occurrences": 1
+  },
+  "israel haifa": {
+   "raw_variants": {
+    "Israel Haifa": 1
+   },
+   "total_occurrences": 1
+  },
+  "jnpt": {
+   "raw_variants": {
+    "JNPT": 8
+   },
+   "total_occurrences": 8
+  },
+  "john keells": {
+   "raw_variants": {
+    "John Keells": 3
+   },
+   "total_occurrences": 3
+  },
+  "joint venture": {
+   "raw_variants": {
+    "joint venture": 1,
+    "Joint Venture": 1
+   },
+   "total_occurrences": 2
+  },
+  "joint venture company": {
+   "raw_variants": {
+    "joint venture company": 1
+   },
+   "total_occurrences": 1
+  },
+  "joint ventures": {
+   "raw_variants": {
+    "joint ventures": 1
+   },
+   "total_occurrences": 1
+  },
+  "kamarajar port": {
+   "raw_variants": {
+    "Kamarajar Port": 3
+   },
+   "total_occurrences": 3
+  },
+  "kandla": {
+   "raw_variants": {
+    "Kandla": 2
+   },
+   "total_occurrences": 2
+  },
+  "karaikal": {
+   "raw_variants": {
+    "Karaikal": 8
+   },
+   "total_occurrences": 8
+  },
+  "karaikal assets": {
+   "raw_variants": {
+    "Karaikal assets": 1
+   },
+   "total_occurrences": 1
+  },
+  "karaikal port": {
+   "raw_variants": {
+    "Karaikal port": 16,
+    "Karaikal Port": 6
+   },
+   "total_occurrences": 22
+  },
+  "karaikal ports": {
+   "raw_variants": {
+    "Karaikal ports": 1
+   },
+   "total_occurrences": 1
+  },
+  "kattapalli": {
+   "raw_variants": {
+    "Kattapalli": 1
+   },
+   "total_occurrences": 1
+  },
+  "kattupalli": {
+   "raw_variants": {
+    "Kattupalli": 2
+   },
+   "total_occurrences": 2
+  },
+  "kattupalli port": {
+   "raw_variants": {
+    "Kattupalli Port": 11,
+    "Kattupalli port": 6
+   },
+   "total_occurrences": 17
+  },
+  "krishnapatnam": {
+   "raw_variants": {
+    "Krishnapatnam": 16
+   },
+   "total_occurrences": 16
+  },
+  "krishnapatnam industrial zone": {
+   "raw_variants": {
+    "Krishnapatnam Industrial Zone": 2
+   },
+   "total_occurrences": 2
+  },
+  "krishnapatnam port": {
+   "raw_variants": {
+    "Krishnapatnam Port": 10,
+    "Krishnapatnam port": 6
+   },
+   "total_occurrences": 16
+  },
+  "kudgi power plant": {
+   "raw_variants": {
+    "Kudgi power plant": 1
+   },
+   "total_occurrences": 1
+  },
+  "kuwait": {
+   "raw_variants": {
+    "Kuwait": 1
+   },
+   "total_occurrences": 1
+  },
+  "logistic business": {
+   "raw_variants": {
+    "logistic business": 2
+   },
+   "total_occurrences": 2
+  },
+  "logistics": {
+   "raw_variants": {
+    "Logistics": 1
+   },
+   "total_occurrences": 1
+  },
+  "logistics business": {
+   "raw_variants": {
+    "logistics business": 11,
+    "Logistics Business": 1
+   },
+   "total_occurrences": 12
+  },
+  "logistics business segment": {
+   "raw_variants": {
+    "logistics business segment": 1
+   },
+   "total_occurrences": 1
+  },
+  "logistics portfolio": {
+   "raw_variants": {
+    "logistics portfolio": 2
+   },
+   "total_occurrences": 2
+  },
+  "logistics segment": {
+   "raw_variants": {
+    "Logistics Segment": 2,
+    "Logistics segment": 2
+   },
+   "total_occurrences": 4
+  },
+  "logistics side": {
+   "raw_variants": {
+    "logistics side": 1
+   },
+   "total_occurrences": 1
+  },
+  "loni": {
+   "raw_variants": {
+    "Loni": 1
+   },
+   "total_occurrences": 1
+  },
+  "loni icd": {
+   "raw_variants": {
+    "Loni ICD": 6
+   },
+   "total_occurrences": 6
+  },
+  "loni icds": {
+   "raw_variants": {
+    "Loni ICDs": 1
+   },
+   "total_occurrences": 1
+  },
+  "mahanadi coalfields (mcl)": {
+   "raw_variants": {
+    "Mahanadi Coalfields (MCL)": 1
+   },
+   "total_occurrences": 1
+  },
+  "maharashtra": {
+   "raw_variants": {
+    "Maharashtra": 1
+   },
+   "total_occurrences": 1
+  },
+  "maharashtra government": {
+   "raw_variants": {
+    "Maharashtra government": 1
+   },
+   "total_occurrences": 1
+  },
+  "major indian ports": {
+   "raw_variants": {
+    "Major Indian ports": 2
+   },
+   "total_occurrences": 2
+  },
+  "major ports": {
+   "raw_variants": {
+    "major ports": 10,
+    "Major Ports": 1
+   },
+   "total_occurrences": 11
+  },
+  "major ports in india": {
+   "raw_variants": {
+    "major ports in India": 3
+   },
+   "total_occurrences": 3
+  },
+  "mandra": {
+   "raw_variants": {
+    "Mandra": 2
+   },
+   "total_occurrences": 2
+  },
+  "marine services business segment": {
+   "raw_variants": {
+    "Marine services business segment": 1
+   },
+   "total_occurrences": 1
+  },
+  "maritime awards": {
+   "raw_variants": {
+    "Maritime Awards": 1
+   },
+   "total_occurrences": 1
+  },
+  "mcl": {
+   "raw_variants": {
+    "MCL": 1
+   },
+   "total_occurrences": 1
+  },
+  "mexico": {
+   "raw_variants": {
+    "Mexico": 1
+   },
+   "total_occurrences": 1
+  },
+  "mmlps": {
+   "raw_variants": {
+    "MMLPs": 2
+   },
+   "total_occurrences": 2
+  },
+  "moody's": {
+   "raw_variants": {
+    "MOODY'S": 1
+   },
+   "total_occurrences": 1
+  },
+  "mormugao": {
+   "raw_variants": {
+    "Mormugao": 1
+   },
+   "total_occurrences": 1
+  },
+  "mormugao port": {
+   "raw_variants": {
+    "Mormugao Port": 1
+   },
+   "total_occurrences": 1
+  },
+  "mormugao terminal": {
+   "raw_variants": {
+    "Mormugao terminal": 2
+   },
+   "total_occurrences": 2
+  },
+  "msc": {
+   "raw_variants": {
+    "MSC": 12
+   },
+   "total_occurrences": 12
+  },
+  "mt huang shan 16": {
+   "raw_variants": {
+    "MT HUANG SHAN 16": 1
+   },
+   "total_occurrences": 1
+  },
+  "multi modal logistics parks": {
+   "raw_variants": {
+    "Multi Modal Logistics Parks": 1
+   },
+   "total_occurrences": 1
+  },
+  "multi-modal logistics parks (mmlps)": {
+   "raw_variants": {
+    "Multi-Modal Logistics Parks (MMLPs)": 1
+   },
+   "total_occurrences": 1
+  },
+  "mundra": {
+   "raw_variants": {
+    "Mundra": 25
+   },
+   "total_occurrences": 25
+  },
+  "mundra liquid terminal": {
+   "raw_variants": {
+    "Mundra Liquid Terminal": 2
+   },
+   "total_occurrences": 2
+  },
+  "mundra port": {
+   "raw_variants": {
+    "Mundra Port": 24,
+    "Mundra port": 16
+   },
+   "total_occurrences": 40
+  },
+  "mundra sez": {
+   "raw_variants": {
+    "Mundra SEZ": 1
+   },
+   "total_occurrences": 1
+  },
+  "mv hyundai singapore": {
+   "raw_variants": {
+    "MV Hyundai Singapore": 1
+   },
+   "total_occurrences": 1
+  },
+  "mv msc hamburg": {
+   "raw_variants": {
+    "MV MSC Hamburg": 3
+   },
+   "total_occurrences": 3
+  },
+  "mv msc livorno": {
+   "raw_variants": {
+    "MV MSC Livorno": 1
+   },
+   "total_occurrences": 1
+  },
+  "myanmar": {
+   "raw_variants": {
+    "Myanmar": 1
+   },
+   "total_occurrences": 1
+  },
+  "myanmar project": {
+   "raw_variants": {
+    "Myanmar project": 2
+   },
+   "total_occurrences": 2
+  },
+  "national stock exchange of india limited": {
+   "raw_variants": {
+    "National Stock Exchange of India Limited": 1
+   },
+   "total_occurrences": 1
+  },
+  "ncr region": {
+   "raw_variants": {
+    "NCR region": 1
+   },
+   "total_occurrences": 1
+  },
+  "non-mundra": {
+   "raw_variants": {
+    "Non-Mundra": 1
+   },
+   "total_occurrences": 1
+  },
+  "non-mundra ports": {
+   "raw_variants": {
+    "Non-Mundra ports": 2
+   },
+   "total_occurrences": 2
+  },
+  "non-sez": {
+   "raw_variants": {
+    "Non-SEZ": 2
+   },
+   "total_occurrences": 2
+  },
+  "north india": {
+   "raw_variants": {
+    "North India": 1
+   },
+   "total_occurrences": 1
+  },
+  "north indian powerhouses": {
+   "raw_variants": {
+    "North Indian powerhouses": 1
+   },
+   "total_occurrences": 1
+  },
+  "ntpc": {
+   "raw_variants": {
+    "NTPC": 1
+   },
+   "total_occurrences": 1
+  },
+  "ocean sparkle": {
+   "raw_variants": {
+    "Ocean Sparkle": 1
+   },
+   "total_occurrences": 1
+  },
+  "oman": {
+   "raw_variants": {
+    "Oman": 2
+   },
+   "total_occurrences": 2
+  },
+  "osl": {
+   "raw_variants": {
+    "OSL": 1
+   },
+   "total_occurrences": 1
+  },
+  "overseas portfolio": {
+   "raw_variants": {
+    "overseas portfolio": 1
+   },
+   "total_occurrences": 1
+  },
+  "paradip port": {
+   "raw_variants": {
+    "Paradip port": 3
+   },
+   "total_occurrences": 3
+  },
+  "pipavav": {
+   "raw_variants": {
+    "Pipavav": 2
+   },
+   "total_occurrences": 2
+  },
+  "port": {
+   "raw_variants": {
+    "Port": 5,
+    "port": 3
+   },
+   "total_occurrences": 8
+  },
+  "port business": {
+   "raw_variants": {
+    "port business": 1
+   },
+   "total_occurrences": 1
+  },
+  "port industries": {
+   "raw_variants": {
+    "port industries": 1
+   },
+   "total_occurrences": 1
+  },
+  "ports": {
+   "raw_variants": {
+    "ports": 5,
+    "Ports": 2
+   },
+   "total_occurrences": 7
+  },
+  "ports and logistics vertical": {
+   "raw_variants": {
+    "Ports and Logistics Vertical": 1
+   },
+   "total_occurrences": 1
+  },
+  "ports business": {
+   "raw_variants": {
+    "ports business": 1,
+    "Ports business": 1,
+    "Ports Business": 1
+   },
+   "total_occurrences": 3
+  },
+  "ports segment": {
+   "raw_variants": {
+    "Ports Segment": 2,
+    "Ports segment": 1
+   },
+   "total_occurrences": 3
+  },
+  "powerhouses": {
+   "raw_variants": {
+    "powerhouses": 1
+   },
+   "total_occurrences": 1
+  },
+  "private ports": {
+   "raw_variants": {
+    "private ports": 1
+   },
+   "total_occurrences": 1
+  },
+  "promoter": {
+   "raw_variants": {
+    "promoter": 1
+   },
+   "total_occurrences": 1
+  },
+  "qatar": {
+   "raw_variants": {
+    "Qatar": 1
+   },
+   "total_occurrences": 1
+  },
+  "qcfi": {
+   "raw_variants": {
+    "QCFI": 1
+   },
+   "total_occurrences": 1
+  },
+  "s&p": {
+   "raw_variants": {
+    "S&P": 1
+   },
+   "total_occurrences": 1
+  },
+  "s&p djsi": {
+   "raw_variants": {
+    "S&P DJSI": 2
+   },
+   "total_occurrences": 2
+  },
+  "s&p global ratings": {
+   "raw_variants": {
+    "S&P Global Ratings": 1
+   },
+   "total_occurrences": 1
+  },
+  "salaya port": {
+   "raw_variants": {
+    "Salaya port": 1
+   },
+   "total_occurrences": 1
+  },
+  "samastipur": {
+   "raw_variants": {
+    "Samastipur": 1
+   },
+   "total_occurrences": 1
+  },
+  "samstipur agrisilos": {
+   "raw_variants": {
+    "Samstipur Agrisilos": 1
+   },
+   "total_occurrences": 1
+  },
+  "sanghi industries limited": {
+   "raw_variants": {
+    "Sanghi Industries Limited": 1
+   },
+   "total_occurrences": 1
+  },
+  "saudi aramco": {
+   "raw_variants": {
+    "Saudi Aramco": 1
+   },
+   "total_occurrences": 1
+  },
+  "science-based targets initiative (sbti)": {
+   "raw_variants": {
+    "Science-Based Targets Initiative (SBTI)": 1
+   },
+   "total_occurrences": 1
+  },
+  "sebi": {
+   "raw_variants": {
+    "SEBI": 2
+   },
+   "total_occurrences": 2
+  },
+  "sez": {
+   "raw_variants": {
+    "SEZ": 3
+   },
+   "total_occurrences": 3
+  },
+  "sez & port development segment": {
+   "raw_variants": {
+    "SEZ & Port Development Segment": 2,
+    "SEZ & Port Development segment": 1
+   },
+   "total_occurrences": 3
+  },
+  "sez business": {
+   "raw_variants": {
+    "SEZ business": 1
+   },
+   "total_occurrences": 1
+  },
+  "shipping lines": {
+   "raw_variants": {
+    "shipping lines": 2
+   },
+   "total_occurrences": 2
+  },
+  "silo business": {
+   "raw_variants": {
+    "silo business": 1
+   },
+   "total_occurrences": 1
+  },
+  "slpa": {
+   "raw_variants": {
+    "SLPA": 1
+   },
+   "total_occurrences": 1
+  },
+  "sonipat region": {
+   "raw_variants": {
+    "Sonipat region": 1
+   },
+   "total_occurrences": 1
+  },
+  "south india": {
+   "raw_variants": {
+    "South India": 1
+   },
+   "total_occurrences": 1
+  },
+  "southern ports": {
+   "raw_variants": {
+    "Southern ports": 1
+   },
+   "total_occurrences": 1
+  },
+  "southern powerhouses": {
+   "raw_variants": {
+    "southern powerhouses": 1
+   },
+   "total_occurrences": 1
+  },
+  "sri lanka": {
+   "raw_variants": {
+    "Sri Lanka": 4
+   },
+   "total_occurrences": 4
+  },
+  "sri lanka one": {
+   "raw_variants": {
+    "Sri Lanka one": 1
+   },
+   "total_occurrences": 1
+  },
+  "sri lanka port": {
+   "raw_variants": {
+    "Sri Lanka port": 1
+   },
+   "total_occurrences": 1
+  },
+  "sri lanka port authority": {
+   "raw_variants": {
+    "Sri Lanka Port Authority": 1
+   },
+   "total_occurrences": 1
+  },
+  "sri lankan port authority": {
+   "raw_variants": {
+    "Sri Lankan Port Authority": 1
+   },
+   "total_occurrences": 1
+  },
+  "state government": {
+   "raw_variants": {
+    "state government": 1
+   },
+   "total_occurrences": 1
+  },
+  "subsidiaries": {
+   "raw_variants": {
+    "subsidiaries": 3
+   },
+   "total_occurrences": 3
+  },
+  "subsidiary": {
+   "raw_variants": {
+    "subsidiary": 2
+   },
+   "total_occurrences": 2
+  },
+  "suez canal": {
+   "raw_variants": {
+    "Suez Canal": 1
+   },
+   "total_occurrences": 1
+  },
+  "supreme court": {
+   "raw_variants": {
+    "Supreme Court": 1
+   },
+   "total_occurrences": 1
+  },
+  "sustainalytics": {
+   "raw_variants": {
+    "SUSTAINALYTICS": 4
+   },
+   "total_occurrences": 4
+  },
+  "t3 terminal": {
+   "raw_variants": {
+    "T3 terminal": 1
+   },
+   "total_occurrences": 1
+  },
+  "tamil nadu": {
+   "raw_variants": {
+    "Tamil Nadu": 1
+   },
+   "total_occurrences": 1
+  },
+  "tanzania": {
+   "raw_variants": {
+    "Tanzania": 1
+   },
+   "total_occurrences": 1
+  },
+  "target": {
+   "raw_variants": {
+    "Target": 1
+   },
+   "total_occurrences": 1
+  },
+  "terminals": {
+   "raw_variants": {
+    "Terminals": 1
+   },
+   "total_occurrences": 1
+  },
+  "the company": {
+   "raw_variants": {
+    "The company": 126,
+    "the company": 19
+   },
+   "total_occurrences": 145
+  },
+  "the group": {
+   "raw_variants": {
+    "the group": 2
+   },
+   "total_occurrences": 2
+  },
+  "the ports": {
+   "raw_variants": {
+    "the ports": 1
+   },
+   "total_occurrences": 1
+  },
+  "total energies": {
+   "raw_variants": {
+    "Total Energies": 2
+   },
+   "total_occurrences": 2
+  },
+  "transmission business": {
+   "raw_variants": {
+    "transmission business": 1
+   },
+   "total_occurrences": 1
+  },
+  "trucking business": {
+   "raw_variants": {
+    "trucking business": 2
+   },
+   "total_occurrences": 2
+  },
+  "tuna": {
+   "raw_variants": {
+    "Tuna": 3
+   },
+   "total_occurrences": 3
+  },
+  "tuna port": {
+   "raw_variants": {
+    "Tuna Port": 1
+   },
+   "total_occurrences": 1
+  },
+  "tuna terminal": {
+   "raw_variants": {
+    "Tuna Terminal": 4
+   },
+   "total_occurrences": 4
+  },
+  "u. s. international development finance corporation": {
+   "raw_variants": {
+    "U. S. International Development Finance Corporation": 1
+   },
+   "total_occurrences": 1
+  },
+  "u.s. government": {
+   "raw_variants": {
+    "U.S. government": 1
+   },
+   "total_occurrences": 1
+  },
+  "unions": {
+   "raw_variants": {
+    "unions": 1
+   },
+   "total_occurrences": 1
+  },
+  "unit": {
+   "raw_variants": {
+    "Unit": 1
+   },
+   "total_occurrences": 1
+  },
+  "us": {
+   "raw_variants": {
+    "US": 1
+   },
+   "total_occurrences": 1
+  },
+  "us, dfc": {
+   "raw_variants": {
+    "US, DFC": 1
+   },
+   "total_occurrences": 1
+  },
+  "valvada": {
+   "raw_variants": {
+    "Valvada": 1
+   },
+   "total_occurrences": 1
+  },
+  "valvada icd": {
+   "raw_variants": {
+    "Valvada ICD": 3
+   },
+   "total_occurrences": 3
+  },
+  "valvada icds": {
+   "raw_variants": {
+    "Valvada ICDs": 1
+   },
+   "total_occurrences": 1
+  },
+  "virochannagar mmlp": {
+   "raw_variants": {
+    "Virochannagar MMLP": 3
+   },
+   "total_occurrences": 3
+  },
+  "vizhinjam": {
+   "raw_variants": {
+    "Vizhinjam": 6
+   },
+   "total_occurrences": 6
+  },
+  "vizhinjam port": {
+   "raw_variants": {
+    "Vizhinjam Port": 4,
+    "Vizhinjam port": 2
+   },
+   "total_occurrences": 6
+  },
+  "vizhinjam ports": {
+   "raw_variants": {
+    "Vizhinjam ports": 1
+   },
+   "total_occurrences": 1
+  },
+  "vizhinjam project": {
+   "raw_variants": {
+    "Vizhinjam project": 1
+   },
+   "total_occurrences": 1
+  },
+  "vizhinjam transhipment terminal": {
+   "raw_variants": {
+    "Vizhinjam transhipment terminal": 1
+   },
+   "total_occurrences": 1
+  },
+  "wct": {
+   "raw_variants": {
+    "WCT": 2
+   },
+   "total_occurrences": 2
+  },
+  "west bengal government": {
+   "raw_variants": {
+    "West Bengal government": 1
+   },
+   "total_occurrences": 1
+  },
+  "west bengal greenfield project": {
+   "raw_variants": {
+    "West Bengal greenfield project": 1
+   },
+   "total_occurrences": 1
+  },
+  "west bengal tajpur port project": {
+   "raw_variants": {
+    "West Bengal Tajpur Port Project": 1
+   },
+   "total_occurrences": 1
+  },
+  "west coast": {
+   "raw_variants": {
+    "West Coast": 2
+   },
+   "total_occurrences": 2
+  },
+  "west coast ports": {
+   "raw_variants": {
+    "West Coast ports": 1
+   },
+   "total_occurrences": 1
+  }
+ }
+}

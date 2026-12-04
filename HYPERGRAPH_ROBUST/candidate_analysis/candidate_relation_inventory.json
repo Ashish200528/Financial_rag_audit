@@ -1,0 +1,38 @@
+{
+  "relation_types_defined": {
+    "H1_SAME_FINANCIAL_FACT": "transcript<->ppt; same quarter; shared canonical metric; compatible entity; from Stage4 links OR independent exact (quarter,metric,value,unit) match",
+    "H2_TEMPORAL_TRAJECTORY": "same canonical metric + same canonical entity across >=2 distinct FY24 quarters",
+    "H3_ENTITY_DIMENSION_TRAJECTORY": "same canonical metric + same canonical entity + same dimension across >=2 quarters"
+  },
+  "acceptance_rules": [
+    "1 compatible canonical metric",
+    "2 compatible entity/dimension",
+    "3 compatible fiscal year (all FY24)",
+    "4 valid quarter relationship",
+    "5 compatible units",
+    "6 no contradictory evidence",
+    "7 full provenance",
+    "8 >=2 distinct quarters for trajectories",
+    "cross-modal extra: modality difference + same quarter + same canon metric + compatible entity + existing same-fact link OR documented exact-match rule"
+  ],
+  "counts": {
+    "H1_SAME_FINANCIAL_FACT": {
+      "candidates": 115,
+      "accepted": 17,
+      "rejected": 98,
+      "from_stage4_links": 111,
+      "from_exact_value_match": 4
+    },
+    "H2_TEMPORAL_TRAJECTORY": {
+      "candidate_groups_ge2q": 240,
+      "accepted": 191,
+      "rejected_ge2q": 49,
+      "single_quarter_groups_not_candidates": 1277
+    },
+    "H3_ENTITY_DIMENSION_TRAJECTORY": {
+      "accepted": 272,
+      "rejected_ge2q": 66,
+      "single_quarter_groups_not_candidates": 2319
+    }
+  }
+}

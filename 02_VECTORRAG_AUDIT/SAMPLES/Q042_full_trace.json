@@ -1,0 +1,155 @@
+{
+  "question_id": "Q042",
+  "question": "What were the primary drivers behind the margin expansion in your Domestic Ports business, concurrent with the segment's significant growth over the past decade?",
+  "gold_evidence_count": 20,
+  "gold_chunk_ids": [
+    "ADANIPORTS_Q4_CHUNK_0007",
+    "ADANIPORTS_Q4_CHUNK_0120",
+    "ADANIPORTS_Q4_CHUNK_0010",
+    "ADANIPORTS_Q1_CHUNK_0011",
+    "ADANIPORTS_Q4_CHUNK_0028"
+  ],
+  "gold_slide_ids": [
+    "ADANIPORTS-ppt_Q4-Page_23",
+    "ADANIPORTS-ppt_Q4-Page_18",
+    "ADANIPORTS-ppt_Q1-Page_2",
+    "ADANIPORTS-ppt_Q4-Page_15",
+    "ADANIPORTS-ppt_Q4-Page_82",
+    "ADANIPORTS-ppt_Q4-Page_51",
+    "ADANIPORTS-ppt_Q4-Page_57",
+    "ADANIPORTS-ppt_Q1-Page_4",
+    "ADANIPORTS-ppt_Q1-Page_37",
+    "ADANIPORTS-ppt_Q4-Page_3",
+    "ADANIPORTS-ppt_Q4-Page_32",
+    "ADANIPORTS-ppt_Q4-Page_17",
+    "ADANIPORTS-ppt_Q4-Page_4",
+    "ADANIPORTS-ppt_Q4-Page_43",
+    "ADANIPORTS-ppt_Q4-Page_2"
+  ],
+  "retrieved_chunk_ids": [
+    "ADANIPORTS_FY24_Q4_PPT_S023_C0000",
+    "ADANIPORTS_FY24_Q3_EC_P003_C0021",
+    "ADANIPORTS_FY24_Q2_PPT_S024_C0000",
+    "ADANIPORTS_FY24_Q1_PPT_S024_C0000",
+    "ADANIPORTS_FY24_Q3_PPT_S026_C0000"
+  ],
+  "retrieved_chunks_detailed": [
+    {
+      "chunk_id": "ADANIPORTS_FY24_Q4_PPT_S023_C0000",
+      "original_id": "ADANIPORTS-ppt_Q4-Page_23",
+      "score": 0.7120309007710738,
+      "is_gold_hit": true,
+      "text": "### APSEZ: EBITDA margin expansion across both ports and logistics business\n\n**1. Explicit Financial Metrics & KPIs**\n*   **Company Name:** adani Ports and Logistics\n*   **Domestic Ports CAGR:** 22%\n*   **Logistics CAGR:** 43%\n*   **Ports EBITDA Growth:** Grown at 22% CAGR during the decade, with EBITDA margin expansion of 400 bps.\n*   **Logistics EBITDA Growth:** Increased at CAGR of 43% during past 5 years, with EBITDA margin expansion of 10%.\n*   **Footnote:** EBITDA is excluding forex gain/loss; Logistics segment reporting was not done during FY13.\n*   **Slide Number:** 17\n\n**Domestic Ports EBITDA (Rs Cr)**\n| Fiscal Year | EBITDA (Rs Cr) |\n|-------------|----------------|\n| FY14        | 2,061          |\n| FY19        | 6,053          |\n| FY24        | 14,907         |\n\n**Logistics EBITDA (Rs Cr)**\n| Fiscal Year | EBITDA (Rs Cr) |\n|-------------|----------------|\n| FY19        | 90             |\n| FY24        | 540            |\n\n**Domestic Ports EBITDA Margin %**\n| Fiscal Year | EBITDA Margin % |\n|-------------|-----------------|\n| FY14        | 67%             |\n| FY19        | 68%             |\n| FY24        | 71%             |\n\n**Logistics EBITDA Margin %**\n| Fiscal Year | EBITDA Margin % |\n|-------------|-----------------|\n| FY19        | 16%             |\n| FY24        | 26%             |\n\n**2. Visual Trend & Chart Analysis**\n*   **Domestic Ports EBITDA (Rs Cr):** This bar chart shows the growth of Domestic Ports EBITDA over time. The y-axis represents EBITDA in Rs Cr, and the x-axis represents the fiscal years FY14, FY19, and FY24. The chart illustrates a consistent upward trend, with EBITDA growing from 2,061 in FY14 to 14,907 in FY24. An arrow indicates a 22% Compound Annual Growth Rate (CAGR) over the period.\n\n*   **Logistics EBITDA (Rs Cr):** This bar chart displays the growth of Logistics EBITDA. The y-axis is EBITDA in Rs Cr, and the x-axis shows the fiscal years FY19 and FY24. The chart indicates significant growth, with EBITDA increasing from 90 in FY19 to 540 in FY24. An arrow highlights a 43% CAGR for this period.\n\n*   **Domestic Ports EBITDA Margin %:** This bar chart presents the EBITDA margin percentage for Domestic Ports. The y-axis is the margin percentage, and the x-axis covers FY14, FY19, and FY24. The bars show a gradual expansion of the margin, from 67% in FY14 to 71% in FY24.\n\n*   **Logistics EBITDA Margin %:** This bar chart shows the EBITDA margin percentage for the Logistics business. The y-axis represents the margin percentage, and the x-axis covers FY19 and FY24. The chart demonstrates a significant margin expansion, increasing from 16% in FY19 to 26% in FY24.\n\n**3. Causal & Multi-Entity Relationships**\n*   Ports EBITDA has grown at 22% CAGR during the decade, with EBITDA margin expansion of 400 bps.\n*   Logistics EBITDA has increased at CAGR of 43% during past 5 years, with EBITDA margin expansion of 10%.",
+      "metadata": {
+        "doc_id": "ADANIPORTS_FY24_Q4_PPT",
+        "company": "ADANIPORTS",
+        "year": "FY24",
+        "quarter": "Q4",
+        "document_type": "presentation",
+        "speaker": "Presentation Document",
+        "topic": "Financial & Operational Highlights",
+        "linked_slide_ids": [
+          "ADANIPORTS-ppt_Q4-Page_23"
+        ]
+      }
+    },
+    {
+      "chunk_id": "ADANIPORTS_FY24_Q3_EC_P003_C0021",
+      "original_id": "ADANIPORTS_Q3_CHUNK_0021",
+      "score": 0.7014564207824292,
+      "is_gold_hit": false,
+      "text": "Okay. Okay. I just wanted some color on what are the key drivers driving the phenomenal cargo growth in volume terms, say, if you can touch upon drivers for coal, containers, gas and liquid and probably also give an outlook on how do you think this will progress in the next one year?",
+      "metadata": {
+        "doc_id": "ADANIPORTS_FY24_Q3_EC",
+        "company": "ADANIPORTS",
+        "year": "FY24",
+        "quarter": "Q3",
+        "document_type": "earnings_call",
+        "speaker": "Bharani Vijayakumar",
+        "topic": "General Commentary",
+        "original_chunk_id": "ADANIPORTS_Q3_CHUNK_0021",
+        "source_lineage": [
+          "ADANIPORTS-tran_Q3-p3-s31",
+          "ADANIPORTS-tran_Q3-p3-s32",
+          "ADANIPORTS-tran_Q3-p3-s33"
+        ],
+        "linked_slide_ids": []
+      }
+    },
+    {
+      "chunk_id": "ADANIPORTS_FY24_Q2_PPT_S024_C0000",
+      "original_id": "ADANIPORTS-ppt_Q2-Page_24",
+      "score": 0.6987417839743634,
+      "is_gold_hit": false,
+      "text": "### APSEZ: EBITDA margin expansion across both ports and logistics business\n\n**1. Explicit Financial Metrics & KPIs**\n*   **Ports Business Metrics:**\n    *   EBITDA CAGR (during the decade): 20%\n    *   EBITDA margin expansion: 200 bps\n    *   **Ports EBITDA (Rs Cr)**\n| Fiscal Year | EBITDA (Rs Cr) |\n| :--- | :--- |\n| FY13 | 1,865 |\n| FY18 | 5,144 |\n| FY23 | 12,039 |\n\n    *   **Ports EBITDA Margin %**\n| Fiscal Year | EBITDA Margin % |\n| :--- | :--- |\n| FY13 | 68% |\n| FY18 | 70% |\n| FY23 | 70% |\n\n*   **Logistics Business Metrics:**\n    *   EBITDA CAGR (during past 5 years): 45%\n    *   EBITDA margin expansion: 20%\n    *   **Logistics EBITDA (Rs Cr)**\n| Fiscal Year | EBITDA (Rs Cr) |\n| :--- | :--- |\n| FY18 | 76 |\n| FY23 | 487 |\n\n    *   **Logistics EBITDA Margin %**\n| Fiscal Year | EBITDA Margin % |\n| :--- | :--- |\n| FY18 | 9% |\n| FY23 | 28% |\n\n*   **Slide Footnotes:**\n    *   \"EBITDA is excluding forex gain/loss; Logistics segment reporting was not done during FY13\"\n\n**2. Visual Trend & Chart Analysis**\n*   **Ports EBITDA (Rs Cr):** This bar chart shows the growth of Ports EBITDA in Rupees Crore for fiscal years FY13, FY18, and FY23. The y-axis ranges from 0 to 14,000. The chart displays a consistent upward trend, starting at 1,865 in FY13, rising to 5,144 in FY18, and reaching 12,039 in FY23. An arrow indicates a 20% Compound Annual Growth Rate (CAGR) over the period.\n\n*   **Logistics EBITDA (Rs Cr):** This bar chart illustrates the growth of Logistics EBITDA in Rupees Crore for FY18 and FY23. The y-axis ranges from 0 to 600. The chart shows significant growth from 76 in FY18 to 487 in FY23. An arrow highlights a 45% CAGR over this 5-year period.\n\n*   **Ports EBITDA Margin %:** This bar chart presents the Ports EBITDA Margin as a percentage for FY13, FY18, and FY23. The y-axis ranges from 67% to 70%. The margin increased from 68% in FY13 to 70% in FY18 and remained stable at 70% in FY23.\n\n*   **Logistics EBITDA Margin %:** This bar chart shows the Logistics EBITDA Margin as a percentage for FY18 and FY23. The y-axis ranges from 0% to 30%. The chart indicates a substantial margin expansion, growing from 9% in FY18 to 28% in FY23.\n\n**3. Causal & Multi-Entity Relationships**\n*   N/A",
+      "metadata": {
+        "doc_id": "ADANIPORTS_FY24_Q2_PPT",
+        "company": "ADANIPORTS",
+        "year": "FY24",
+        "quarter": "Q2",
+        "document_type": "presentation",
+        "speaker": "Presentation Document",
+        "topic": "Financial & Operational Highlights",
+        "linked_slide_ids": [
+          "ADANIPORTS-ppt_Q2-Page_24"
+        ]
+      }
+    },
+    {
+      "chunk_id": "ADANIPORTS_FY24_Q1_PPT_S024_C0000",
+      "original_id": "ADANIPORTS-ppt_Q1-Page_24",
+      "score": 0.6956772118271357,
+      "is_gold_hit": false,
+      "text": "### APSEZ: EBITDA margin expansion across both ports and logistics business\n\n**1. Explicit Financial Metrics & KPIs**\n*   **Ports EBITDA (Rs Cr)**\n    *   FY13: 1,865\n    *   FY18: 5,144\n    *   FY23: 12,039\n    *   CAGR: 20%\n*   **Logistics EBITDA (Rs Cr)**\n    *   FY18: 76\n    *   FY23: 487\n    *   CAGR: 45%\n*   **Ports EBITDA Margin %**\n    *   FY13: 68%\n    *   FY18: 70%\n    *   FY23: 70%\n*   **Logistics EBITDA Margin %**\n    *   FY18: 9%\n    *   FY23: 28%\n*   **Summary Points:**\n    *   Ports EBITDA has grown at 20% CAGR during the decade, with EBITDA margin expansion of 200 bps.\n    *   Logistics EBITDA has increased at CAGR of 45% during past 5 years, with EBITDA margin expansion of 20%.\n*   **Footnote:** EBITDA is excluding forex gain/loss; Logistics segment reporting was not done during FY13.\n*   **Page Number:** 18\n\n**2. Visual Trend & Chart Analysis**\n*   **Chart 1: Ports EBITDA (Rs Cr)**\n    *   This is a bar chart showing Ports EBITDA in Rs Cr for the fiscal years FY13, FY18, and FY23.\n    *   The Y-axis ranges from 0 to 14,000.\n    *   The chart shows a strong upward trend, growing from 1,865 in FY13 to 5,144 in FY18, and further to 12,039 in FY23.\n    *   An upward sloping arrow indicates a 20% CAGR over the period.\n\n*   **Chart 2: Logistics EBITDA (Rs Cr)**\n    *   This is a bar chart showing Logistics EBITDA in Rs Cr for fiscal years FY18 and FY23.\n    *   The Y-axis ranges from 0 to 600.\n    *   The chart shows a significant increase from 76 in FY18 to 487 in FY23.\n    *   An upward sloping arrow indicates a 45% CAGR over the period.\n\n*   **Chart 3: Ports EBITDA Margin %**\n    *   This is a bar chart displaying the Ports EBITDA Margin percentage for FY13, FY18, and FY23.\n    *   The Y-axis ranges from 67% to 70%.\n    *   The chart shows the margin increasing from 68% in FY13 to 70% in FY18, where it remained in FY23.\n\n*   **Chart 4: Logistics EBITDA Margin %**\n    *   This is a bar chart showing the Logistics EBITDA Margin percentage for FY18 and FY23.\n    *   The Y-axis ranges from 0% to 30%.\n    *   The chart shows a substantial margin expansion from 9% in FY18 to 28% in FY23.\n\n**3. Causal & Multi-Entity Relationships**\n*   The footnote states, \"Logistics segment reporting was not done during FY13,\" which explains the absence of FY13 data for the logistics business.\n*   The slide states that \"Ports EBITDA has grown at 20% CAGR during the decade, with EBITDA margin expansion of 200 bps\".\n*   The slide also states that \"Logistics EBITDA has increased at CAGR of 45% during past 5 years, with EBITDA margin expansion of 20%\".",
+      "metadata": {
+        "doc_id": "ADANIPORTS_FY24_Q1_PPT",
+        "company": "ADANIPORTS",
+        "year": "FY24",
+        "quarter": "Q1",
+        "document_type": "presentation",
+        "speaker": "Presentation Document",
+        "topic": "Financial & Operational Highlights",
+        "linked_slide_ids": [
+          "ADANIPORTS-ppt_Q1-Page_24"
+        ]
+      }
+    },
+    {
+      "chunk_id": "ADANIPORTS_FY24_Q3_PPT_S026_C0000",
+      "original_id": "ADANIPORTS-ppt_Q3-Page_26",
+      "score": 0.6954016149958528,
+      "is_gold_hit": false,
+      "text": "### APSEZ: EBITDA margin expansion across both ports and logistics business\n\n**1. Explicit Financial Metrics & KPIs**\n*   **Ports EBITDA (Rs Cr)**\n    *   FY13: 1,865\n    *   FY18: 5,144\n    *   FY23: 12,039\n    *   CAGR: 20%\n*   **Logistics EBITDA (Rs Cr)**\n    *   FY18: 76\n    *   FY23: 487\n    *   CAGR: 45%\n*   **Ports EBITDA Margin %**\n    *   FY13: 68%\n    *   FY18: 70%\n    *   FY23: 70%\n*   **Logistics EBITDA Margin %**\n    *   FY18: 9%\n    *   FY23: 28%\n*   **Key Highlights from Text**\n    *   Ports EBITDA has grown at 20% CAGR during the decade.\n    *   Ports EBITDA margin expansion of 200 bps.\n    *   Logistics EBITDA has increased at CAGR of 45% during the past 5 years.\n    *   Logistics EBITDA margin expansion of 20%.\n*   **Footnote:** EBITDA is excluding forex gain/loss; Logistics segment reporting was not done during FY13.\n*   **Page Number:** 20\n\n**2. Visual Trend & Chart Analysis**\nThe slide presents four bar charts to illustrate the performance of APSEZ's Ports and Logistics businesses.\n\n*   **Ports EBITDA (Rs Cr):** This chart shows the growth of Ports EBITDA over the fiscal years FY13, FY18, and FY23. The vertical axis represents EBITDA in Rs Cr. The bars show a clear upward trend, increasing from Rs 1,865 Cr in FY13 to Rs 5,144 Cr in FY18, and further to Rs 12,039 Cr in FY23. An arrow points from the FY13 bar to the FY23 bar, indicating a 20% CAGR over this period.\n\n*   **Logistics EBITDA (Rs Cr):** This chart displays the growth of Logistics EBITDA between FY18 and FY23. The vertical axis represents EBITDA in Rs Cr. The bars show significant growth from Rs 76 Cr in FY18 to Rs 487 Cr in FY23. An arrow indicates a 45% CAGR between these two periods.\n\n*   **Ports EBITDA Margin %:** This chart tracks the Ports EBITDA margin for FY13, FY18, and FY23. The vertical axis is the margin percentage. The margin increased from 68% in FY13 to 70% in FY18, and remained stable at 70% in FY23.\n\n*   **Logistics EBITDA Margin %:** This chart shows the Logistics EBITDA margin for FY18 and FY23. The vertical axis is the margin percentage. The margin expanded significantly from 9% in FY18 to 28% in FY23.\n\n**3. Causal & Multi-Entity Relationships**\n*   Ports EBITDA has grown at 20% CAGR during the decade, with EBITDA margin expansion of 200 bps.\n*   Logistics EBITDA has increased at CAGR of 45% during past 5 years, with EBITDA margin expansion of 20%.",
+      "metadata": {
+        "doc_id": "ADANIPORTS_FY24_Q3_PPT",
+        "company": "ADANIPORTS",
+        "year": "FY24",
+        "quarter": "Q3",
+        "document_type": "presentation",
+        "speaker": "Presentation Document",
+        "topic": "Financial & Operational Highlights",
+        "linked_slide_ids": [
+          "ADANIPORTS-ppt_Q3-Page_26"
+        ]
+      }
+    }
+  ],
+  "hits_in_top5": [
+    "ADANIPORTS-ppt_Q4-Page_23"
+  ],
+  "precision_at_5": 0.2,
+  "recall_at_5": 0.05,
+  "hit_rate_at_5": 1.0,
+  "mrr_at_5": 1.0,
+  "prompt_tokens": 3900,
+  "context_tokens": 3323,
+  "output_tokens": 257,
+  "generated_answer": "Answer: The provided evidence indicates that the Domestic Ports business experienced an EBITDA margin expansion of 400 bps over the decade, concurrent with a 22% CAGR in Ports EBITDA (ADANIPORTS_FY24_Q4_PPT_S023_C0000). Other evidence states a 200 bps EBITDA margin expansion with a 20% CAGR in Ports EBITDA over the decade (ADANIPORTS_FY24_Q2_PPT_S024_C0000, ADANIPORTS_FY24_Q1_PPT_S024_C0000, ADANIPORTS_FY24_Q3_PPT_S026_C0000). However, the evidence does not specify the primary drivers behind this margin expansion.\n\nEvidence Sufficiency: Insufficient. The provided evidence states the extent of the margin expansion but does not explain the underlying drivers.\n\nSupporting Evidence: ADANIPORTS_FY24_Q4_PPT_S023_C0000, ADANIPORTS_FY24_Q2_PPT_S024_C0000, ADANIPORTS_FY24_Q1_PPT_S024_C0000, ADANIPORTS_FY24_Q3_PPT_S026_C0000",
+  "ground_truth_answer": "The expansion of the Domestic Ports EBITDA margin was driven by better sweating of assets, with capacity utilization increasing from 56% in FY23 to 67% in FY24. This improved utilization, along with \"improved realization and operating efficiencies,\" contributed to a ~150 basis point margin expansion in FY24. The company's business model of providing end-to-end service, strategic partnerships, and leveraging its \"string of ports\" network is also credited with yielding these results. This integrated model enables strategies that can double port income by handling both inbound and outbound logistics for a single customer. Over the decade from FY14 to FY24, these factors contributed to the Domestic Ports EBITDA margin expanding by 400 basis points from 67% to 71%.",
+  "evidence_sufficiency": "Insufficient",
+  "faithfulness": 1.0,
+  "answer_relevancy": 0.0,
+  "answer_correctness": 0.282120605367416,
+  "bertscore_f1": 0.8146,
+  "bge_cosine_similarity": 0.8268
+}
